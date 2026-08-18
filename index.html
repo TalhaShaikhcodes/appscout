@@ -64,18 +64,19 @@
       <nav class="nav-links">
         <a href="#insights">Insights</a><a href="#matrix">Matrix</a><a href="#apps">100 Apps</a><a href="#agent">Agent</a><a href="#verification">Verification</a><a href="#audit">Audit</a><a href="#demo" style="color:var(--accent)">Run Agent</a>
       </nav>
+      <a href="https://github.com/TalhaShaikhcodes/appscout" target="_blank" rel="noopener" style="display:none" id="navGh"></a>
     </div>
   </div>
 
   <main>
     <header class="hero wrap">
-      <div class="eyebrow"><span class="dot"></span> Product Ops case study · 100 apps</div>
+      <div class="eyebrow"><span class="dot"></span> Composio AI Product Ops Take-Home · 100 apps</div>
       <h1>Evidence-first research for deciding what to build next.</h1>
       <p>I built AppScout to research 100 apps at scale across authentication, developer access, API surface, MCP availability, and buildability — then verify the results through semantic checks, deterministic QA, and human review.</p>
       <div class="actions">
         <a class="btn primary" href="#insights">Explore findings</a>
-        <a class="btn" id="repoLink" href="#">Source repo</a>
         <a class="btn primary" href="run-agent.html">Run the agent</a>
+        <a class="btn" href="https://github.com/TalhaShaikhcodes/appscout" target="_blank" rel="noopener">View source on GitHub</a>
       </div>
       <div class="metrics">
         <div class="metric"><div class="big" id="mApps">—</div><small>apps researched</small></div>
@@ -204,6 +205,30 @@
 
     <section id="agent"><div class="wrap">
       <div class="section-head"><div><h2>The agent behind the dataset</h2></div><p>One agent researches. Two automated layers verify. Humans validate the edge cases.</p></div>
+      <!-- Composio context -->
+      <div class="card" style="margin-bottom:20px;padding:20px;border-color:rgba(117,183,255,.25);background:rgba(117,183,255,.04)">
+        <div style="display:flex;align-items:flex-start;gap:16px;flex-wrap:wrap">
+          <div style="flex:1;min-width:240px">
+            <div style="font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent2);font-weight:700;margin-bottom:6px">Built for Composio</div>
+            <div style="font-weight:700;font-size:16px;margin-bottom:6px">Composio's tool layer made the research loop reproducible.</div>
+            <p style="margin:0;color:var(--muted);font-size:13px;line-height:1.6">AppScout was built as a solution to the <strong style="color:var(--text)">Composio AI Product Ops Intern take-home assignment</strong>. The research agent uses Composio's search and fetch tooling as its web-retrieval layer — discovering relevant sources and reading their content before Gemini synthesises structured app research.</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;min-width:200px">
+            <div style="display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:#0d1115">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="4.5" stroke="#75b7ff" stroke-width="1.4"/><line x1="10.2" y1="10.2" x2="14" y2="14" stroke="#75b7ff" stroke-width="1.4" stroke-linecap="round"/></svg>
+              <div><div style="font-size:12px;font-weight:600">Search Web</div><div style="font-size:11px;color:var(--muted)">Find candidate sources</div></div>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:#0d1115">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><rect x="2" y="3" width="12" height="10" rx="2" stroke="#75b7ff" stroke-width="1.4"/><line x1="5" y1="7" x2="11" y2="7" stroke="#75b7ff" stroke-width="1.2" stroke-linecap="round"/></svg>
+              <div><div style="font-size:12px;font-weight:600">Fetch URL</div><div style="font-size:11px;color:var(--muted)">Read source content</div></div>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:#0d1115">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 4h10M3 8h7M3 12h5" stroke="#9ee37d" stroke-width="1.4" stroke-linecap="round"/></svg>
+              <div><div style="font-size:12px;font-weight:600">Gemini synthesis</div><div style="font-size:11px;color:var(--muted)">Structured evidence extraction</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
 
       <!-- ── Architecture diagram ─────────────────────────────── -->
       <style>
@@ -483,7 +508,7 @@
         <div class="k">The operating insight</div>
         <h2 style="font-size:46px;letter-spacing:-.05em;margin:10px 0 12px">Most integration opportunities aren't blocked by missing APIs. They're blocked by friction.</h2>
         <p class="muted" style="max-width:760px;font-size:17px">AppScout turns developer access, API capability, MCP readiness and verification confidence into a repeatable toolkit-prioritization signal.</p>
-        <div class="actions" style="margin-top:18px"><a class="btn primary" href="#apps">Explore the dataset</a><a class="btn" id="repoLink2" href="#">GitHub repository</a></div>
+        <div class="actions" style="margin-top:18px"><a class="btn primary" href="run-agent.html">Run the live agent</a><a class="btn" href="https://github.com/TalhaShaikhcodes/appscout" target="_blank" rel="noopener">View source on GitHub</a></div>
       </div>
     </div></section>
 
@@ -504,7 +529,17 @@
 
   </main>
 
-  <footer class="footer"><div class="wrap"><div style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap"><div><strong style="color:var(--text)">AppScout</strong><div>Evidence-first app research for AI tool builders.</div></div><div>Built for the Composio AI Product Ops take-home.</div></div></div></footer>
+  <footer class="footer"><div class="wrap"><div style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center">
+    <div>
+      <strong style="color:var(--text)">AppScout</strong>
+      <div>Evidence-first app research for AI tool builders.</div>
+      <div style="margin-top:4px;font-size:12px">Built for the <a href="https://composio.dev" target="_blank" rel="noopener" style="color:var(--accent)">Composio</a> AI Product Ops research challenge.</div>
+    </div>
+    <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center">
+      <a href="run-agent.html" style="color:var(--accent);font-weight:600;font-size:13px">Run the agent &#8594;</a>
+      <a href="https://github.com/TalhaShaikhcodes/appscout" target="_blank" rel="noopener" style="font-size:13px;color:var(--muted)">GitHub</a>
+    </div>
+  </div></div></footer>
 
 <!-- App detail modal -->
 <div id="modal" style="display:none;position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.72);backdrop-filter:blur(6px);align-items:center;justify-content:center;padding:24px">
