@@ -1,0 +1,47 @@
+{
+  "app": "Stripe",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Stripe authenticates API requests using API keys with HTTP basic or bearer token auth.",
+      "status": "supported",
+      "reason": "Official documentation at https://docs.stripe.com/api/authentication confirms that Stripe authenticates requests using API keys via HTTP Basic Auth (with the API key as the username) or via bearer token / authorization header.",
+      "source_url": "https://docs.stripe.com/api/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Stripe account and instantly generate test-mode API keys without payment or sales approval.",
+      "status": "supported",
+      "reason": "The Stripe API documentation confirms that test-mode secret keys are available immediately upon signing up and accessing the Stripe Dashboard, requiring no upfront payment or sales approval.",
+      "source_url": "https://docs.stripe.com/api/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Stripe provides a broad and detailed REST API covering payments, customers, subscriptions, and more.",
+      "status": "supported",
+      "reason": "Official documentation at https://docs.stripe.com/api confirms that the Stripe API is a RESTful, JSON-based resource-oriented API with broad feature coverage.",
+      "source_url": "https://docs.stripe.com/api",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Stripe officially provides an MCP server for AI tool integrations.",
+      "status": "supported",
+      "reason": "Official documentation at https://docs.stripe.com/mcp explicitly details Stripe's official Model Context Protocol (MCP) server accessible at https://mcp.stripe.com.",
+      "source_url": "https://docs.stripe.com/mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Stripe provides world-class documentation, self-serve free test API keys, straightforward HTTP basic/bearer token authentication, and an official MCP server.",
+      "status": "supported",
+      "reason": "All underlying claims regarding authentication, credential access, API breadth, and official MCP support are fully verified by official documentation.",
+      "source_url": "https://docs.stripe.com/api",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

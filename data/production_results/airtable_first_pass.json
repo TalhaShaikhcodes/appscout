@@ -1,0 +1,46 @@
+{
+  "app": "Airtable",
+  "category": "Productivity and Project Management",
+  "description": "A low-code platform for building collaborative databases and relational workflows, providing a robust REST API for managing bases, tables, records, and comments.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can create free accounts and generate personal access tokens or register OAuth apps directly from their Airtable account settings without contacting sales."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://airtable.com/developers/web/api/introduction"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://support.airtable.com/articles/9897799762-using-the-airtable-mcp-server"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Airtable provides a rich REST API with self-serve token/OAuth credential creation, comprehensive documentation, and an official hosted Model Context Protocol (MCP) server."
+  },
+  "evidence": [
+    {
+      "claim": "Airtable supports personal access tokens and OAuth access tokens for API authentication.",
+      "url": "https://airtable.com/developers/web/api/authentication",
+      "source_type": "official_docs",
+      "excerpt": "Airtable supports two token types: personal access tokens for individual integrations and OAuth access tokens for third-party applications."
+    },
+    {
+      "claim": "Airtable provides an official hosted Model Context Protocol server.",
+      "url": "https://support.airtable.com/articles/9897799762-using-the-airtable-mcp-server",
+      "source_type": "official_support",
+      "excerpt": "Airtable provides an official, hosted Model Context Protocol (MCP) server at https://mcp.airtable.com/mcp."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Airtable is fully buildable, has broad REST API coverage, completely self-serve token/OAuth access, and an official hosted MCP server."
+}

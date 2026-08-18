@@ -1,0 +1,52 @@
+{
+  "app": "Close",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Close API authentication using API keys is performed via HTTP Basic Auth.",
+      "agent_value": "api_key, oauth2",
+      "status": "supported",
+      "reason": "Official developer documentation explicitly supports API Keys via HTTP Basic Auth and OAuth 2.0.",
+      "source_url": "https://developer.close.com/api/overview",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Close CRM provides a 14-day free trial that includes full access to their API.",
+      "agent_value": "self_serve_trial",
+      "status": "supported",
+      "reason": "Official site confirms a 14-day free trial with no credit card required, which gives access to platform capabilities including API usage during evaluation.",
+      "source_url": "https://close.com/crm-trial",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Close provides an extensive REST API with broad breadth.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Official developer documentation demonstrates a comprehensive REST API covering Leads, Contacts, Opportunities, Activities, Custom Fields, Webhooks, and Event Logs with an OpenAPI specification.",
+      "source_url": "https://developer.close.com/api/overview",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Close has no MCP integration found.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "No Model Context Protocol integration or mention is present in official documentation or standard registries.",
+      "source_url": "https://developer.close.com/api/overview",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Close provides a robust REST API and self-serve trial credentials with straightforward API key authentication, resulting in a ready_with_friction verdict due to paid subscription requirements for production.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "Verified authentication, API breadth, and credential access model all align with the ready_with_friction verdict.",
+      "source_url": "https://developer.close.com/api/overview",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,55 @@
+{
+  "app": "fanbasis",
+  "overall_status": "needs_review",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Authentication methods are unknown or not documented.",
+      "agent_value": "unknown",
+      "status": "contradicted",
+      "reason": "Fanbasis (Commas) uses API key authentication passed via the `x-api-key` header.",
+      "source_url": "https://commasdocs.com/",
+      "corrected_value": "api_key"
+    },
+    {
+      "field": "credential_access",
+      "claim": "No public developer documentation or credential sign-up mechanisms are available.",
+      "agent_value": "unknown",
+      "status": "contradicted",
+      "reason": "Developer documentation and API keys are available via the Fanbasis/Commas platform dashboard and docs.",
+      "source_url": "https://commasdocs.com/",
+      "corrected_value": "self_serve_free"
+    },
+    {
+      "field": "api",
+      "claim": "No public developer API available.",
+      "agent_value": "None",
+      "status": "contradicted",
+      "reason": "Fanbasis provides a public REST API for checkout sessions, customers, products, transactions, refunds, and webhooks under `/public-api/`.",
+      "source_url": "https://commasdocs.com/",
+      "corrected_value": "rest"
+    },
+    {
+      "field": "mcp",
+      "claim": "No MCP integration found.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "No official or community Model Context Protocol server was found for Fanbasis.",
+      "source_url": "https://commasdocs.com/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Buildability is blocked due to no public developer API.",
+      "agent_value": "blocked",
+      "status": "contradicted",
+      "reason": "A public REST API with API key authentication is fully documented and available, making integration viable.",
+      "source_url": "https://commasdocs.com/",
+      "corrected_value": "viable"
+    }
+  ],
+  "issues": [
+    "The original research record incorrectly stated that Fanbasis had no public API or developer documentation.",
+    "Fanbasis (also known as Commas) provides a well-documented public REST API with API key authentication."
+  ]
+}

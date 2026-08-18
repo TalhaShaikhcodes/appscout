@@ -1,0 +1,45 @@
+{
+  "app": "Waterfall.io",
+  "category": "Data, SEO and Scraping",
+  "description": "B2B data waterfall enrichment platform that aggregates multiple data providers into a single API for contact and company enrichment.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "contact_sales",
+    "details": "Waterfall.io does not offer self-serve developer signup or free trials; developers must book a demo or contact sales to obtain API access and pricing."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "narrow",
+    "documentation_url": "https://docs.waterfall.io/v1/introduction"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Waterfall.io has a documented REST API, but requires contacting sales for access and lacks self-serve credentials or an MCP server, introducing onboarding friction."
+  },
+  "evidence": [
+    {
+      "claim": "Waterfall.io API authentication uses an API key passed via the x-api-key header.",
+      "url": "https://docs.waterfall.io/v1/authentication",
+      "source_type": "official_docs",
+      "excerpt": "Authentication is handled by passing your API key in the x-api-key request header."
+    },
+    {
+      "claim": "Developers must book a call or contact sales to obtain API access as there is no self-serve signup.",
+      "url": "https://www.waterfall.io/book-a-call",
+      "source_type": "official_docs",
+      "excerpt": "Book a demo or contact our sales team to get started with Waterfall."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "API documentation exists on Mintlify, but credential access requires sales outreach."
+}

@@ -1,0 +1,45 @@
+{
+  "app": "SE Ranking",
+  "category": "Data, SEO and Scraping",
+  "description": "All-in-one SEO platform providing REST APIs for keyword rank tracking, competitor analysis, website auditing, and backlink monitoring.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "paid_required",
+    "details": "SE Ranking API access requires a paid subscription or separate API plan add-on to generate and use API keys."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://seranking.com/api/"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Technically buildable with a broad REST API and standard API key authentication, but has onboarding friction because a paid subscription plan is required to access API credentials."
+  },
+  "evidence": [
+    {
+      "claim": "SE Ranking API uses API key authentication for requests.",
+      "url": "https://seranking.com/api/",
+      "source_type": "official_docs",
+      "excerpt": "SE Ranking API Authentication Documentation"
+    },
+    {
+      "claim": "API access requires an active paid subscription plan.",
+      "url": "https://seranking.com/api/",
+      "source_type": "official_docs",
+      "excerpt": "SE Ranking API Pricing and Subscription Requirements"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "SE Ranking provides a broad REST API authenticated via API keys, requiring a paid subscription plan."
+}

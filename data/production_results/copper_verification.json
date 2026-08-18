@@ -1,0 +1,52 @@
+{
+  "app": "Copper",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Copper API supports API keys via custom request headers and OAuth 2.0.",
+      "agent_value": "api_key, oauth2",
+      "status": "supported",
+      "reason": "The official documentation explicitly confirms both API keys and OAuth 2.0 as supported authentication methods.",
+      "source_url": "https://developer.copper.com/introduction/authentication.html",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Copper offers a 14-day free trial that grants access to features including the Developer API.",
+      "agent_value": "self_serve_trial",
+      "status": "supported",
+      "reason": "Official pricing and trial information confirms a free trial is available without a credit card to test features including the developer API.",
+      "source_url": "https://www.copper.com/pricing-starter",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Copper provides a robust REST API with broad breadth.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "The developer documentation confirms the existence and usage of the Copper Developer API.",
+      "source_url": "https://developer.copper.com/introduction/authentication.html",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Copper has no official Model Context Protocol (MCP) integration.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "There is no evidence or claim of an official Model Context Protocol server provided by Copper.",
+      "source_url": "https://developer.copper.com/introduction/authentication.html",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Copper provides a robust REST API and free trial credentials with standard API key and OAuth 2.0 support, but requires a paid plan for continued access.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The buildability verdict correctly reflects standard auth mechanisms, developer trial availability, and subscription requirements for ongoing access.",
+      "source_url": "https://developer.copper.com/introduction/authentication.html",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

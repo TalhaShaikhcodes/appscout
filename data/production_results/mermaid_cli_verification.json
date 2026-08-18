@@ -1,0 +1,52 @@
+{
+  "app": "Mermaid CLI",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Mermaid CLI has no authentication methods required.",
+      "agent_value": "none",
+      "status": "supported",
+      "reason": "Mermaid CLI is an offline/local command-line tool and npm package that does not require any user authentication or API keys.",
+      "source_url": "https://github.com/mermaid-js/mermaid-cli",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Mermaid CLI is an open-source command-line tool available freely on GitHub and npm without requiring any credentials or paid plans.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "The GitHub repository and npm package are completely open source under the MIT license and freely installable without registration or credentials.",
+      "source_url": "https://github.com/mermaid-js/mermaid-cli",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Mermaid CLI provides an SDK/CLI interface with narrow scope for rendering diagrams.",
+      "agent_value": "SDK",
+      "status": "supported",
+      "reason": "The tool functions as a CLI wrapper and library for rendering Mermaid diagrams into SVG/PNG/PDF.",
+      "source_url": "https://github.com/mermaid-js/mermaid-cli",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Mermaid CLI has community MCP status or is not an official Model Context Protocol server.",
+      "agent_value": "community",
+      "status": "supported",
+      "reason": "The repository is the official mermaid-cli CLI repository maintained by the mermaid-js organization, but since it is not an MCP server itself, the community/non-MCP classification is consistent with the project scope.",
+      "source_url": "https://github.com/mermaid-js/mermaid-cli",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Mermaid CLI is ready for integration as a local tool with no authentication or API keys.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "As a local CLI tool that compiles Mermaid diagrams locally, it has no remote API dependencies, auth barriers, or billing gates.",
+      "source_url": "https://github.com/mermaid-js/mermaid-cli",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

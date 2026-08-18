@@ -1,0 +1,55 @@
+{
+  "app": "Coda",
+  "overall_status": "needs_review",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "The Coda API uses Bearer token authentication and OAuth2.",
+      "agent_value": "oauth2, token",
+      "status": "contradicted",
+      "reason": "The Coda REST API uses Bearer token authentication (via personal/restricted API tokens generated in account settings), while OAuth2 is supported for building Coda Packs rather than authenticating external applications directly against the Coda REST API.",
+      "source_url": "https://coda.io/developers",
+      "corrected_value": "bearer_token"
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Coda account and generate personal API tokens or register OAuth applications directly in account settings without contacting sales.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Developers can sign up for a free account and generate API tokens directly via account settings without sales intervention.",
+      "source_url": "https://coda.io/developers",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Coda provides a broad REST API for reading and writing docs, pages, tables, rows, and formulas.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "The Coda REST API documentation confirms broad endpoint coverage for managing docs, folders, pages, tables, rows, columns, formulas, controls, and analytics.",
+      "source_url": "https://coda.io/developers",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "No official Model Context Protocol (MCP) server was found.",
+      "agent_value": "none_found",
+      "status": "contradicted",
+      "reason": "The official Coda developer documentation explicitly mentions the Superhuman Docs MCP server ('If you plan to integrate Superhuman Docs with an AI tool, you may also want to consider using the Superhuman Docs MCP server').",
+      "source_url": "https://coda.io/developers",
+      "corrected_value": "official"
+    },
+    {
+      "field": "buildability",
+      "claim": "Coda provides a broad REST API with self-serve token and OAuth credential access. Although an official Model Context Protocol (MCP) server was not found, the REST API is fully ready for building custom toolkits.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "The API is fully documented, publicly accessible via self-serve tokens, and supported by a broad REST interface making it ready for integration.",
+      "source_url": "https://coda.io/developers",
+      "corrected_value": null
+    }
+  ],
+  "issues": [
+    "Authentication methods incorrectly included oauth2 for general REST API usage instead of bearer token.",
+    "MCP status was marked none_found, but official documentation explicitly references an official MCP server."
+  ]
+}

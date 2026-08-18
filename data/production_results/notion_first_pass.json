@@ -1,0 +1,46 @@
+{
+  "app": "Notion",
+  "category": "Productivity and Project Management",
+  "description": "A connected workspace for notes, docs, wikis, and project management that provides APIs to read and write pages, databases, and blocks.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can create free Notion accounts and generate internal integration tokens or register public OAuth integrations directly from their workspace settings without contacting sales."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developers.notion.com/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://developers.notion.com/guides/mcp/get-started-with-mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Notion provides a robust REST API with self-serve token/OAuth credential creation, comprehensive documentation, and an official hosted Model Context Protocol (MCP) server."
+  },
+  "evidence": [
+    {
+      "claim": "Notion API authenticates requests using internal integration tokens, personal access tokens, or OAuth 2.0 public connections passed via the Authorization header.",
+      "url": "https://developers.notion.com/reference/authentication",
+      "source_type": "official_docs",
+      "excerpt": "The Notion API authenticates requests using a bearer token passed in the Authorization header. Notion supports three models for obtaining these tokens: Internal connections use a static API token scoped to a single workspace, ideal for team automations. Personal access tokens (PATs) act as the user who created them, suitable for scripts and CLI tools. Public connections use the OAuth 2.0 protocol..."
+    },
+    {
+      "claim": "Notion provides an official hosted remote MCP server.",
+      "url": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+      "source_type": "official_docs",
+      "excerpt": "Notion offers a hosted, official remote MCP server at https://mcp.notion.com/mcp. This is the recommended, actively maintained solution for connecting AI tools to your Notion workspace via OAuth."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Notion provides complete self-serve developer access via its workspace integrations settings. Both standard REST APIs and official hosted MCP servers are fully documented and supported."
+}

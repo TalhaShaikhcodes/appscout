@@ -1,0 +1,52 @@
+{
+  "app": "Linear",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Linear GraphQL API authenticates requests using personal API keys or OAuth 2.0.",
+      "agent_value": "[\"oauth2\", \"api_key\"]",
+      "status": "supported",
+      "reason": "The official developer documentation explicitly confirms that the Linear API supports personal API keys and OAuth2 authentication.",
+      "source_url": "https://linear.app/developers/graphql",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Linear account and generate personal API keys or create OAuth applications directly from their workspace settings without contacting sales.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Linear's developer documentation specifies that personal API keys can be managed directly via Security & access account settings, and developers can create apps/OAuth tokens without sales friction.",
+      "source_url": "https://linear.app/developers/graphql",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Linear provides a comprehensive GraphQL API with broad breadth.",
+      "agent_value": "[\"GraphQL\"]",
+      "status": "supported",
+      "reason": "The official documentation verifies the GraphQL API endpoint (https://api.linear.app/graphql) which supports full schema introspection, queries, mutations, webhooks, and an official SDK.",
+      "source_url": "https://linear.app/developers/graphql",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Linear provides an official, centrally hosted Model Context Protocol server.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official documentation at https://linear.app/docs/mcp confirms that Linear provides a centrally hosted, official Model Context Protocol server at https://mcp.linear.app/mcp.",
+      "source_url": "https://linear.app/docs/mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Linear provides a comprehensive GraphQL API with self-serve credential creation, robust documentation, and an official hosted Model Context Protocol (MCP) server.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components (authentication, self-serve credentials, comprehensive GraphQL API, and official hosted MCP server) are fully verified by official documentation.",
+      "source_url": "https://linear.app/developers/graphql",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

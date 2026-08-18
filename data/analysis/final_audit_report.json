@@ -1,0 +1,1932 @@
+{
+  "_report_version": "2.0",
+  "_important": "Three QA layers are reported SEPARATELY. They measure different things and must NOT be combined into a single accuracy number.",
+  "semantic_verification": {
+    "_layer": "semantic_verification",
+    "_note": "Semantic verification coverage is NOT accuracy. 'supported' means the verifier found corroborating evidence. Corrections and contradictions are expected and valuable signal.",
+    "apps_verified": 100,
+    "total_expected": 100,
+    "semantic_verification_coverage_pct": 100.0,
+    "overall_app_statuses": {
+      "verified": 89,
+      "needs_review": 11,
+      "failed": 0,
+      "unknown": 0
+    },
+    "field_check_totals": 500,
+    "field_status_counts": {
+      "supported": 477,
+      "corrected": 0,
+      "contradicted": 22,
+      "insufficient": 1,
+      "missing": 0,
+      "failed": 0,
+      "rate_limited": 0
+    },
+    "field_status_percentages": {
+      "supported": 95.4,
+      "corrected": 0.0,
+      "contradicted": 4.4,
+      "insufficient": 0.2,
+      "missing": 0.0,
+      "failed": 0.0,
+      "rate_limited": 0.0
+    },
+    "app_level_results": [
+      {
+        "app": "Ahrefs",
+        "overall_status": "needs_review",
+        "check_counts": {
+          "supported": 4,
+          "corrected": 0,
+          "contradicted": 1,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": [
+          "The research record incorrectly claims that no MCP integration exists ('none_found'), whereas Ahrefs provides an official hosted MCP server."
+        ]
+      },
+      {
+        "app": "Aircall",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Airtable",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Amazon Selling Partner",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Apify",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Asana",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Attio",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "BigCommerce",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Binance",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Brex",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Bright Data",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Clay",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "ClickUp",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Close",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Cloudflare",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Coda",
+        "overall_status": "needs_review",
+        "check_counts": {
+          "supported": 3,
+          "corrected": 0,
+          "contradicted": 2,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": [
+          "Authentication methods incorrectly included oauth2 for general REST API usage instead of bearer token.",
+          "MCP status was marked none_found, but official documentation explicitly references an official MCP server."
+        ]
+      },
+      {
+        "app": "Consensus",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Copper",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Datadog",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "DataForSEO",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "DealCloud",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Devin",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Discord",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Ecwid",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "fanbasis",
+        "overall_status": "needs_review",
+        "check_counts": {
+          "supported": 1,
+          "corrected": 0,
+          "contradicted": 4,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": [
+          "The original research record incorrectly stated that Fanbasis had no public API or developer documentation.",
+          "Fanbasis (also known as Commas) provides a well-documented public REST API with API key authentication."
+        ]
+      },
+      {
+        "app": "Fathom",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Firecrawl",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Freshdesk",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Front",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "GitHub",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Gladly",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "GoHighLevel",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Google Ads",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Gorgias",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Grain",
+        "overall_status": "needs_review",
+        "check_counts": {
+          "supported": 2,
+          "corrected": 0,
+          "contradicted": 2,
+          "insufficient": 1,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": [
+          "Official MCP server claim is not supported by the documentation.",
+          "Credential access model lacks explicit self-serve documentation proof."
+        ]
+      },
+      {
+        "app": "Gumroad",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Harvest",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Help Scout",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 3,
+          "corrected": 0,
+          "contradicted": 2,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": [
+          "Authentication methods in the research record incorrectly listed api_key alongside oauth2; official docs only document OAuth 2.0.",
+          "Buildability reason incorrectly referenced api_key support."
+        ]
+      },
+      {
+        "app": "higgsfield",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "HubSpot",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Intercom",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "iPayX",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 4,
+          "corrected": 0,
+          "contradicted": 1,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": [
+          "Authentication methods list was incomplete in the research record because advanced tools like full_forensic_report require a bearer token/API key."
+        ]
+      },
+      {
+        "app": "Jira",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Klaviyo",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Lark",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Linear",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "LinkedIn Ads",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "LiveAgent",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Magento",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Mailchimp",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Mermaid CLI",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Meta Ads",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Monday.com",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "MongoDB Atlas",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "MrScraper",
+        "overall_status": "needs_review",
+        "check_counts": {
+          "supported": 4,
+          "corrected": 0,
+          "contradicted": 1,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": [
+          "The research record incorrectly stated that no MCP server was found, but official documentation confirms an official MCP Server feature."
+        ]
+      },
+      {
+        "app": "Neo4j",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Netlify",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "NotebookLM",
+        "overall_status": "needs_review",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Notion",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Otter AI",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Paygent Connect",
+        "overall_status": "needs_review",
+        "check_counts": {
+          "supported": 2,
+          "corrected": 0,
+          "contradicted": 3,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": [
+          "The researcher hallucinated or confused Paygent Connect with a traditional Japanese payment gateway, whereas the documentation URL points to an AI agent cost-control/billing SaaS platform named Paygent (paygent.to) which has self-serve API key generation via POST /products.",
+          "Authentication was incorrectly classified as generic 'token'/'other' instead of 'bearer_token'.",
+          "Credential access was incorrectly classified as 'contact_sales' instead of 'self_serve_free'.",
+          "Buildability verdict incorrectly marked as 'blocked'."
+        ]
+      },
+      {
+        "app": "Pinterest",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Pipedrive",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "PitchBook",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Plaid",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Plain",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Podio",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Pumble",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Pylon",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "QuickBooks",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Ramp",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Reducto",
+        "overall_status": "needs_review",
+        "check_counts": {
+          "supported": 4,
+          "corrected": 0,
+          "contradicted": 1,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": [
+          "The research record missed the official Reducto Model Context Protocol (MCP) server documented at https://docs.reducto.ai/mcp-server.md."
+        ]
+      },
+      {
+        "app": "Salesforce Commerce Cloud",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Salesforce",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "SE Ranking",
+        "overall_status": "needs_review",
+        "check_counts": {
+          "supported": 4,
+          "corrected": 0,
+          "contradicted": 1,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": [
+          "The research record incorrectly stated that no MCP server was found ('none_found'), but SE Ranking offers an official hosted MCP server."
+        ]
+      },
+      {
+        "app": "SendGrid",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Sentry",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Sherlock",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Shopify",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Slack",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Smartsheet",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Snowflake",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Squarespace",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 4,
+          "corrected": 0,
+          "contradicted": 1,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": [
+          "Authentication methods in the research record only listed tokens, omitting OAuth 2.0 support."
+        ]
+      },
+      {
+        "app": "Stripe",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Supabase",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "systeme.io",
+        "overall_status": "needs_review",
+        "check_counts": {
+          "supported": 3,
+          "corrected": 0,
+          "contradicted": 2,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": [
+          "The research record missed the official Systeme.io MCP server documentation at https://developer.systeme.io/docs/mcp-server.md, incorrectly marking mcp status as none_found.",
+          "Buildability reason incorrectly claims no official MCP server found."
+        ]
+      },
+      {
+        "app": "Telegram",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Threads",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Twenty",
+        "overall_status": "needs_review",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": [
+          "MCP server is a community contribution rather than officially maintained, which aligns with the research record's classification but should be noted for integration planning."
+        ]
+      },
+      {
+        "app": "Twilio",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Vercel",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Vonage",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Waterfall.io",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "WhatsApp Business",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "WooCommerce",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 4,
+          "corrected": 0,
+          "contradicted": 1,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": [
+          "The research record incorrectly listed 'oauth2' under auth_methods; official docs specify HTTP Basic Auth and OAuth 1.0a."
+        ]
+      },
+      {
+        "app": "Xero",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "YouTube Transcript",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Zendesk",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Zoho Cliq",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      },
+      {
+        "app": "Zoho CRM",
+        "overall_status": "verified",
+        "check_counts": {
+          "supported": 5,
+          "corrected": 0,
+          "contradicted": 0,
+          "insufficient": 0,
+          "missing": 0,
+          "failed": 0,
+          "rate_limited": 0
+        },
+        "issues": []
+      }
+    ]
+  },
+  "deterministic_qa": {
+    "_layer": "deterministic_qa",
+    "_note": "Deterministic pass rate is NOT accuracy. It measures rule-based integrity: schema validity, URL liveness, and logical consistency of field combinations.",
+    "total_apps": 100,
+    "deterministic_passes": 94,
+    "hard_failures": 6,
+    "warnings_only_apps": 22,
+    "deterministic_pass_rate_pct": 94.0,
+    "url_liveness": {
+      "total_urls_checked": 233,
+      "dead_urls": 8,
+      "access_denied_urls": 5,
+      "live_urls": 220
+    },
+    "hard_failure_details": [
+      {
+        "app": "Podio",
+        "errors": [
+          "Evidence URL appears dead: https://support.sharefile.com/s/article/Podio-MCP-Server-Integration-Guide-ShareFile-1778762090571"
+        ]
+      },
+      {
+        "app": "Copper",
+        "errors": [
+          "Credential access is marked self_serve_trial but evidence indicates API access is plan-gated or admin-controlled beyond the trial period.",
+          "Evidence URL appears dead: https://www.copper.com/pricing-starter"
+        ]
+      },
+      {
+        "app": "Meta Ads",
+        "errors": [
+          "Evidence URL appears dead: https://github.com/richardpowellus/meta-ads-mcp-server"
+        ]
+      },
+      {
+        "app": "Magento",
+        "errors": [
+          "Evidence URL appears dead: https://developer.adobe.com/commerce/webservices/rest/introduction/",
+          "Evidence URL appears dead: https://developer.adobe.com/commerce/webservices/get-started/"
+        ]
+      },
+      {
+        "app": "Squarespace",
+        "errors": [
+          "Evidence URL appears dead: https://developers.squarespace.com/quickstart",
+          "Evidence URL appears dead: https://support.squarespace.com/hc/en-us/articles/360000732808-API-keys"
+        ]
+      },
+      {
+        "app": "Ecwid",
+        "errors": [
+          "Evidence URL appears dead: https://support.ecwid.com/hc/en-us/articles/207100149-Ecwid-REST-API"
+        ]
+      }
+    ],
+    "warning_details": [
+      {
+        "app": "Freshdesk",
+        "warnings": [
+          "Evidence URL returned access-denied (403): https://developer.freshdesk.com/api/",
+          "Evidence URL returned access-denied (403): https://developer.freshdesk.com/api/"
+        ]
+      },
+      {
+        "app": "Front",
+        "warnings": [
+          "Ready verdict used with self_serve_trial credential access; consider ready_with_friction."
+        ]
+      },
+      {
+        "app": "Discord",
+        "warnings": [
+          "Third-party evidence source: https://mcp.directory/blog/discord-mcp-complete-guide-2026"
+        ]
+      },
+      {
+        "app": "Vonage",
+        "warnings": [
+          "Ready verdict used with self_serve_trial credential access; consider ready_with_friction."
+        ]
+      },
+      {
+        "app": "GoHighLevel",
+        "warnings": [
+          "Evidence URL returned access-denied (403): https://ghlfocus.com/gohighlevel-api-v2-token-vs-oauth/",
+          "Third-party evidence source: https://ghlfocus.com/gohighlevel-api-v2-token-vs-oauth/"
+        ]
+      },
+      {
+        "app": "Monday.com",
+        "warnings": [
+          "Non-canonical source used for an official claim: https://github.com/mondaycom/mcp"
+        ]
+      },
+      {
+        "app": "Smartsheet",
+        "warnings": [
+          "Credential access is self_serve_free but evidence lacks an explicit free-access signal."
+        ]
+      },
+      {
+        "app": "Harvest",
+        "warnings": [
+          "Ready verdict used with self_serve_trial credential access; consider ready_with_friction."
+        ]
+      },
+      {
+        "app": "Binance",
+        "warnings": [
+          "Credential access is self_serve_free but evidence lacks an explicit free-access signal.",
+          "Non-canonical source used for an official claim: https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md"
+        ]
+      },
+      {
+        "app": "Paygent Connect",
+        "warnings": [
+          "Non-canonical source used for an official claim: https://docs.paygent.to/reference/api-reference/"
+        ]
+      },
+      {
+        "app": "iPayX",
+        "warnings": [
+          "Credential access is self_serve_free but evidence lacks an explicit free-access signal."
+        ]
+      },
+      {
+        "app": "Brex",
+        "warnings": [
+          "Credential access is self_serve_free but evidence lacks an explicit free-access signal."
+        ]
+      },
+      {
+        "app": "Ramp",
+        "warnings": [
+          "Non-canonical source used for an official claim: https://github.com/ramp-public/ramp-mcp"
+        ]
+      },
+      {
+        "app": "PitchBook",
+        "warnings": [
+          "Third-party evidence source: https://dlthub.com/context/source/pitchbook-api",
+          "Evidence URL returned access-denied (403): https://pitchbook.com/contact"
+        ]
+      },
+      {
+        "app": "NotebookLM",
+        "warnings": [
+          "Third-party evidence source: https://webaistack.com/mastering-the-notebook-lm-api-a-comprehensive-guide-for-developers-and-data-scientists/"
+        ]
+      },
+      {
+        "app": "Fathom",
+        "warnings": [
+          "Credential access is self_serve_free but evidence lacks an explicit free-access signal."
+        ]
+      },
+      {
+        "app": "Reducto",
+        "warnings": [
+          "Credential access is self_serve_free but evidence lacks an explicit free-access signal."
+        ]
+      },
+      {
+        "app": "Devin",
+        "warnings": [
+          "Ready verdict used with self_serve_trial credential access; consider ready_with_friction."
+        ]
+      },
+      {
+        "app": "higgsfield",
+        "warnings": [
+          "Credential access is self_serve_free but evidence lacks an explicit free-access signal."
+        ]
+      },
+      {
+        "app": "Mermaid CLI",
+        "warnings": [
+          "Evidence URL returned access-denied (403): https://www.npmjs.com/package/@mermaid-js/mermaid-cli",
+          "Third-party evidence source: https://www.npmjs.com/package/@mermaid-js/mermaid-cli"
+        ]
+      },
+      {
+        "app": "YouTube Transcript",
+        "warnings": [
+          "Credential access is self_serve_free but evidence lacks an explicit free-access signal."
+        ]
+      },
+      {
+        "app": "Grain",
+        "warnings": [
+          "Credential access is self_serve_free but evidence lacks an explicit free-access signal."
+        ]
+      }
+    ]
+  },
+  "human_audit": {
+    "_layer": "human_audit",
+    "_note": "78.1% is the human-audited accuracy on a TARGETED, risk-weighted 21-app sample. It MUST NOT be extrapolated as unbiased overall production accuracy.",
+    "audited_apps": 21,
+    "total_field_checks": 105,
+    "correct_fields": 82,
+    "incorrect_fields": 23,
+    "human_audited_accuracy_pct": 78.1,
+    "verified_apps": 12,
+    "apps_with_value_errors": 9,
+    "field_level_accuracy": {
+      "authentication": {
+        "correct": 19,
+        "incorrect": 2,
+        "total": 21,
+        "accuracy_pct": 90.48
+      },
+      "credential_access": {
+        "correct": 15,
+        "incorrect": 6,
+        "total": 21,
+        "accuracy_pct": 71.43
+      },
+      "api": {
+        "correct": 19,
+        "incorrect": 2,
+        "total": 21,
+        "accuracy_pct": 90.48
+      },
+      "mcp": {
+        "correct": 16,
+        "incorrect": 5,
+        "total": 21,
+        "accuracy_pct": 76.19
+      },
+      "buildability": {
+        "correct": 13,
+        "incorrect": 8,
+        "total": 21,
+        "accuracy_pct": 61.9
+      }
+    },
+    "evidence_quality": {
+      "original": {
+        "good": 5,
+        "total": 21,
+        "quality_pct": 23.81
+      },
+      "after_correction": {
+        "good": 17,
+        "total": 21,
+        "quality_pct": 80.95
+      },
+      "records_corrected": 13
+    },
+    "final_status_distribution": {
+      "corrected_evidence": 5,
+      "corrected": 8,
+      "verified": 5,
+      "verified_with_evidence_note": 2,
+      "needs_review": 1
+    },
+    "app_reports": [
+      {
+        "app": "Podio",
+        "overall_correct": true,
+        "field_correct": 5,
+        "field_total": 5,
+        "evidence_original_good": false,
+        "evidence_after_correction_good": true,
+        "final_status": "corrected_evidence"
+      },
+      {
+        "app": "Copper",
+        "overall_correct": false,
+        "field_correct": 2,
+        "field_total": 5,
+        "evidence_original_good": false,
+        "evidence_after_correction_good": true,
+        "final_status": "corrected"
+      },
+      {
+        "app": "Meta Ads",
+        "overall_correct": true,
+        "field_correct": 5,
+        "field_total": 5,
+        "evidence_original_good": false,
+        "evidence_after_correction_good": true,
+        "final_status": "corrected_evidence"
+      },
+      {
+        "app": "Magento",
+        "overall_correct": false,
+        "field_correct": 2,
+        "field_total": 5,
+        "evidence_original_good": false,
+        "evidence_after_correction_good": true,
+        "final_status": "corrected"
+      },
+      {
+        "app": "Squarespace",
+        "overall_correct": false,
+        "field_correct": 3,
+        "field_total": 5,
+        "evidence_original_good": false,
+        "evidence_after_correction_good": true,
+        "final_status": "corrected"
+      },
+      {
+        "app": "Ecwid",
+        "overall_correct": false,
+        "field_correct": 3,
+        "field_total": 5,
+        "evidence_original_good": false,
+        "evidence_after_correction_good": true,
+        "final_status": "corrected"
+      },
+      {
+        "app": "Coda",
+        "overall_correct": false,
+        "field_correct": 3,
+        "field_total": 5,
+        "evidence_original_good": false,
+        "evidence_after_correction_good": true,
+        "final_status": "corrected"
+      },
+      {
+        "app": "systeme.io",
+        "overall_correct": true,
+        "field_correct": 5,
+        "field_total": 5,
+        "evidence_original_good": true,
+        "evidence_after_correction_good": true,
+        "final_status": "verified"
+      },
+      {
+        "app": "Aircall",
+        "overall_correct": false,
+        "field_correct": 4,
+        "field_total": 5,
+        "evidence_original_good": false,
+        "evidence_after_correction_good": true,
+        "final_status": "corrected"
+      },
+      {
+        "app": "QuickBooks",
+        "overall_correct": true,
+        "field_correct": 5,
+        "field_total": 5,
+        "evidence_original_good": false,
+        "evidence_after_correction_good": true,
+        "final_status": "corrected_evidence"
+      },
+      {
+        "app": "Sherlock",
+        "overall_correct": true,
+        "field_correct": 5,
+        "field_total": 5,
+        "evidence_original_good": false,
+        "evidence_after_correction_good": false,
+        "final_status": "verified_with_evidence_note"
+      },
+      {
+        "app": "Vercel",
+        "overall_correct": true,
+        "field_correct": 5,
+        "field_total": 5,
+        "evidence_original_good": true,
+        "evidence_after_correction_good": true,
+        "final_status": "verified"
+      },
+      {
+        "app": "NotebookLM",
+        "overall_correct": false,
+        "field_correct": 1,
+        "field_total": 5,
+        "evidence_original_good": false,
+        "evidence_after_correction_good": false,
+        "final_status": "needs_review"
+      },
+      {
+        "app": "fanbasis",
+        "overall_correct": false,
+        "field_correct": 1,
+        "field_total": 5,
+        "evidence_original_good": false,
+        "evidence_after_correction_good": false,
+        "final_status": "corrected"
+      },
+      {
+        "app": "Pipedrive",
+        "overall_correct": true,
+        "field_correct": 5,
+        "field_total": 5,
+        "evidence_original_good": true,
+        "evidence_after_correction_good": true,
+        "final_status": "verified"
+      },
+      {
+        "app": "Zendesk",
+        "overall_correct": true,
+        "field_correct": 5,
+        "field_total": 5,
+        "evidence_original_good": true,
+        "evidence_after_correction_good": true,
+        "final_status": "verified"
+      },
+      {
+        "app": "Close",
+        "overall_correct": false,
+        "field_correct": 3,
+        "field_total": 5,
+        "evidence_original_good": false,
+        "evidence_after_correction_good": true,
+        "final_status": "corrected"
+      },
+      {
+        "app": "Pinterest",
+        "overall_correct": true,
+        "field_correct": 5,
+        "field_total": 5,
+        "evidence_original_good": true,
+        "evidence_after_correction_good": true,
+        "final_status": "verified"
+      },
+      {
+        "app": "GoHighLevel",
+        "overall_correct": true,
+        "field_correct": 5,
+        "field_total": 5,
+        "evidence_original_good": false,
+        "evidence_after_correction_good": true,
+        "final_status": "corrected_evidence"
+      },
+      {
+        "app": "Xero",
+        "overall_correct": true,
+        "field_correct": 5,
+        "field_total": 5,
+        "evidence_original_good": false,
+        "evidence_after_correction_good": false,
+        "final_status": "verified_with_evidence_note"
+      },
+      {
+        "app": "Twilio",
+        "overall_correct": true,
+        "field_correct": 5,
+        "field_total": 5,
+        "evidence_original_good": false,
+        "evidence_after_correction_good": true,
+        "final_status": "corrected_evidence"
+      }
+    ]
+  },
+  "cross_layer": {
+    "deterministic_error_detection": {
+      "human_value_error_apps": 9,
+      "detected_by_deterministic_verifier": 4,
+      "missed_by_deterministic_verifier": 5,
+      "deterministic_error_detection_rate_pct": 44.44,
+      "_note": "Detection rate measures how many human-discovered value errors were independently flagged by the deterministic verifier. This is NOT an accuracy metric."
+    }
+  }
+}

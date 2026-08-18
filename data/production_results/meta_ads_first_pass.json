@@ -1,0 +1,52 @@
+{
+  "app": "Meta Ads",
+  "category": "Marketing, Ads, Email and Social",
+  "description": "Meta Marketing API enables developers to programmatically manage Facebook and Instagram ad campaigns, ad sets, creatives, insights, and targeting.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can self-register for a Meta Developer account, create an app, and obtain standard-access tokens for testing and managing their own ad accounts without payment."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developers.facebook.com/docs/marketing-apis/"
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://github.com/richardpowellus/meta-ads-mcp-server"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Technically buildable with a comprehensive REST API, but involves significant onboarding friction due to Meta's strict app review requirements, business verification, and permission scopes needed for public or cross-account production use."
+  },
+  "evidence": [
+    {
+      "claim": "Meta Marketing API requires an access token on every call, obtained via Meta App configuration or the Graph API Explorer.",
+      "url": "https://developers.facebook.com/docs/marketing-api/get-started/authentication/",
+      "source_type": "official_docs",
+      "excerpt": "Meta Marketing API requires an access_token on every call."
+    },
+    {
+      "claim": "Standard Access is granted automatically, allowing you to build workflows and manage ad accounts owned by individuals with a role on your app.",
+      "url": "https://developers.facebook.com/docs/marketing-api/get-started/authorization/",
+      "source_type": "official_docs",
+      "excerpt": "Standard Access is granted automatically, allowing you to build workflows and manage ad accounts owned by individuals with a role on your app."
+    },
+    {
+      "claim": "Community MCP servers exist for Meta Ads, such as richardpowellus/meta-ads-mcp-server.",
+      "url": "https://github.com/richardpowellus/meta-ads-mcp-server",
+      "source_type": "community_github",
+      "excerpt": "richardpowellus/meta-ads-mcp-server"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Meta Ads (Marketing API) has broad REST API endpoints, self-serve developer signup with standard access, but stringent App Review / business verification requirements for production scale."
+}

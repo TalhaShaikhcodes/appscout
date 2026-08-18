@@ -1,0 +1,53 @@
+{
+  "app": "Google Ads",
+  "category": "Marketing, Ads, Email and Social",
+  "description": "Comprehensive advertising management platform allowing developers to programmatically manage campaigns, ads, keywords, reporting, and account settings.",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "self_serve_trial",
+    "details": "Developers can self-register and obtain test account access and developer tokens immediately upon sign-up with default test limits. Production access requires additional review or higher access level application."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developers.google.com/google-ads/api/docs/get-started/overview"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Technically buildable with broad REST APIs and an official MCP server, but has onboarding friction due to requiring both OAuth 2.0 credentials and a Google Ads developer token with access-level rate limits."
+  },
+  "evidence": [
+    {
+      "claim": "To authenticate with the Google Ads API, you must provide both an OAuth 2.0 access token and a developer token in your request headers.",
+      "url": "https://developers.google.com/google-ads/api/rest/auth",
+      "source_type": "official_docs",
+      "excerpt": "To authenticate with the Google Ads API, you must provide both an OAuth 2.0 access token and a developer token in your request headers."
+    },
+    {
+      "claim": "Test Account Access is granted by default upon sign-up and is restricted to test accounts with operation limits.",
+      "url": "https://developers.google.com/google-ads/api/docs/access-levels",
+      "source_type": "official_docs",
+      "excerpt": "Test Account Access is granted by default upon sign-up and is restricted to test accounts with a 15,000 operation limit."
+    },
+    {
+      "claim": "Google maintains an official Google Ads Model Context Protocol (MCP) server repository and integration guide.",
+      "url": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server",
+      "source_type": "official_docs",
+      "excerpt": "Google Ads MCP server: Developer integration guide"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Google Ads API provides broad coverage via REST/GAQL and official SDKs/MCP server, though authentication requires managing both OAuth2 tokens and a developer token."
+}

@@ -1,0 +1,45 @@
+{
+  "app": "Xero",
+  "category": "Finance and Fintech",
+  "description": "Cloud-based accounting software platform offering comprehensive financial reporting, invoicing, billing, and accounting APIs.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Xero developer account to create apps and obtain OAuth 2.0 credentials without upfront payment."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer.xero.com/documentation/api/accounting/overview"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://github.com/XeroAPI/xero-mcp-server"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Xero provides a broad REST API, self-service free developer credential access, standard OAuth 2.0 authentication, and an official open-source MCP server."
+  },
+  "evidence": [
+    {
+      "claim": "Xero uses OAuth 2.0 for API authentication.",
+      "url": "https://developer.xero.com/faq/oauth2",
+      "source_type": "official_docs",
+      "excerpt": "OAuth 2.0 FAQs — Xero Developer"
+    },
+    {
+      "claim": "Xero provides an official open-source MCP server.",
+      "url": "https://github.com/XeroAPI/xero-mcp-server",
+      "source_type": "official_github",
+      "excerpt": "XeroAPI/xero-mcp-server"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Xero has fully documented REST APIs, self-service free onboarding, OAuth 2.0 authentication, and an official first-party MCP server."
+}

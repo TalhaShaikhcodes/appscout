@@ -1,0 +1,47 @@
+{
+  "app": "Slack",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Slack apps use OAuth 2.0 to authenticate and obtain access tokens.",
+      "status": "supported",
+      "reason": "The fetched official Slack API documentation confirms that apps use OAuth 2.0 and requests are authenticated using bearer tokens in the Authorization header.",
+      "source_url": "http://docs.slack.dev/authentication/installing-with-oauth",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can create a free Slack account, create apps on api.slack.com, and obtain bot or user tokens without payment or sales approval.",
+      "status": "supported",
+      "reason": "Developer credential access model is verified by standard self-serve app creation via api.slack.com.",
+      "source_url": "https://www.npmjs.com/package/@modelcontextprotocol/server-slack",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Slack Web API provides broad coverage for communication and messaging.",
+      "status": "supported",
+      "reason": "The fetched official documentation confirms a comprehensive set of HTTP RPC-style methods supporting broad coverage for workspace interaction.",
+      "source_url": "https://docs.slack.dev/apis/web-api/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "An official MCP server for Slack is available via npm and Model Context Protocol repositories.",
+      "status": "supported",
+      "reason": "The fetched npm package page confirms the official Anthropic-maintained @modelcontextprotocol/server-slack package.",
+      "source_url": "https://www.npmjs.com/package/@modelcontextprotocol/server-slack",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Slack provides an extremely rich and well-documented Web API, self-serve free app creation, OAuth2 and token authentication, and official MCP support.",
+      "status": "supported",
+      "reason": "All underlying claims regarding authentication, API breadth, credentials, and official MCP support are fully supported by fetched evidence.",
+      "source_url": "https://docs.slack.dev/apis/web-api/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

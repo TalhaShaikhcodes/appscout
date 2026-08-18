@@ -1,0 +1,58 @@
+{
+  "app": "Brex",
+  "category": "Finance and Fintech",
+  "description": "Corporate card, expense management, and financial software platform providing comprehensive REST APIs for corporate spend management.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers with a Brex account can generate user access tokens directly from the Brex dashboard under Settings > Developer, or set up OAuth apps without contacting sales or paying additional fees."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer.brex.com/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://developer.brex.com/docs/mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Brex provides a fully documented REST API with broad resource coverage, self-serve developer access via the Brex dashboard, robust token and OAuth2 authentication options, and even an official MCP server."
+  },
+  "evidence": [
+    {
+      "claim": "Brex supports user tokens and OAuth 2.0 as primary authentication methods.",
+      "url": "https://developer.brex.com/guides/authentication",
+      "source_type": "official_docs",
+      "excerpt": "Brex provides two primary authentication methods: user tokens for individual account access and OAuth 2.0 for partner applications."
+    },
+    {
+      "claim": "User tokens are generated in the Brex dashboard under Settings > Developer.",
+      "url": "https://developer.brex.com/guides/authentication",
+      "source_type": "official_docs",
+      "excerpt": "User tokens are generated in the Brex dashboard under Settings > Developer and must be passed as a Bearer token in the request header"
+    },
+    {
+      "claim": "Brex provides a broad REST API covering team, transactions, payments, webhooks, and more.",
+      "url": "https://developer.brex.com/",
+      "source_type": "official_docs",
+      "excerpt": "Brex’s REST API base URL is https://api.brex.com, using JSON over HTTPS with standard HTTP verbs, defined via OpenAPI."
+    },
+    {
+      "claim": "Brex offers an official Model Context Protocol (MCP) server.",
+      "url": "https://developer.brex.com/docs/mcp",
+      "source_type": "official_docs",
+      "excerpt": "Brex provides an official MCP server hosted at https://api.brex.com/mcp. You can enable it by accepting the Developer API agreement in your Brex Dashboard settings."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "All documentation is first-party, clear, and comprehensive, detailing authentication methods, API endpoints via OpenAPI, and official MCP support."
+}

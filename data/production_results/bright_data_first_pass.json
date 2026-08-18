@@ -1,0 +1,51 @@
+{
+  "app": "Bright Data",
+  "category": "Data, SEO and Scraping",
+  "description": "Web data platform providing proxies, web scraping infrastructure, datasets, and scraping APIs for developers and enterprises.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "self_serve_trial",
+    "details": "Developers can sign up for a free account, but personal accounts require payment verification (adding a credit card with no upfront charge) to unlock full API access and proxy networks, providing a trial credit."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://docs.brightdata.com/api-reference/authentication"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://docs.brightdata.com/ai/mcp-server/overview"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Bright Data has a broad REST API and official MCP server support, but requires payment verification (adding a payment method) for personal accounts to unlock proxy and API features, introducing onboarding friction."
+  },
+  "evidence": [
+    {
+      "claim": "Bright Data uses API keys for authentication, passed via the Authorization header as a Bearer token.",
+      "url": "https://docs.brightdata.com/api-reference/authentication",
+      "source_type": "official_docs",
+      "excerpt": "Bright Data uses API keys as secure tokens for authentication. Provide the key in the Authorization header as a Bearer token."
+    },
+    {
+      "claim": "Personal accounts require payment verification (adding a payment method) to unlock proxy networks and API features.",
+      "url": "https://docs.brightdata.com/general/account/billing-and-pricing/payment-verification",
+      "source_type": "official_docs",
+      "excerpt": "Personal email accounts require payment verification by adding a payment method to unlock proxy services and Web Unlocker."
+    },
+    {
+      "claim": "Bright Data provides an official Model Context Protocol (MCP) server for integrating scraping tools into AI assistants.",
+      "url": "https://docs.brightdata.com/ai/mcp-server/overview",
+      "source_type": "official_docs",
+      "excerpt": "The Bright Data MCP server allows AI assistants to access Bright Data scraping tools and proxy capabilities."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Bright Data provides robust documentation for API authentication, MCP servers, and account billing requirements. The requirement of payment verification for personal accounts justifies the 'self_serve_trial' classification and 'ready_with_friction' buildability verdict."
+}

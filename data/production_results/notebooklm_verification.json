@@ -1,0 +1,52 @@
+{
+  "app": "NotebookLM",
+  "overall_status": "needs_review",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Auth methods include other and token.",
+      "agent_value": "other, token",
+      "status": "supported",
+      "reason": "The unofficial tools and community MCP servers rely on browser session cookies, tokens, or OAuth/service accounts depending on access tier (consumer vs enterprise), matching the general auth classification.",
+      "source_url": "https://github.com/jacob-bd/notebooklm-mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Google does not provide a public official consumer API for NotebookLM. Programmatic access is limited to unofficial community-built libraries relying on browser session cookies and reverse-engineered endpoints.",
+      "agent_value": "unknown",
+      "status": "supported",
+      "reason": "Evidence confirms that there is no public consumer developer credential model, though an Enterprise API exists via Google Cloud Discovery Engine. The consumer tier remains dependent on community session extraction.",
+      "source_url": "https://webaistack.com/mastering-the-notebook-lm-api-a-comprehensive-guide-for-developers-and-data-scientists/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "API types are None/Other with narrow breadth and no direct documentation URL.",
+      "agent_value": "None, Other",
+      "status": "supported",
+      "reason": "No direct public consumer developer API documentation exists from Google, though an enterprise-only Discovery Engine endpoint exists.",
+      "source_url": "https://webaistack.com/mastering-the-notebook-lm-api-a-comprehensive-guide-for-developers-and-data-scientists/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Community-maintained MCP server exists via GitHub.",
+      "agent_value": "community",
+      "status": "supported",
+      "reason": "Verified that jacob-bd/notebooklm-mcp-cli provides a popular community-built MCP server for NotebookLM.",
+      "source_url": "https://github.com/jacob-bd/notebooklm-mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Buildability verdict is blocked due to lack of an official public developer API.",
+      "agent_value": "blocked",
+      "status": "supported",
+      "reason": "Building an official integration is blocked for general consumers due to the absence of a public consumer API, requiring brittle unofficial scraping or enterprise-gated Google Cloud solutions.",
+      "source_url": "https://webaistack.com/mastering-the-notebook-lm-api-a-comprehensive-guide-for-developers-and-data-scientists/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

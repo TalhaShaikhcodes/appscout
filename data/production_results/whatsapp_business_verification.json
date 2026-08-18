@@ -1,0 +1,52 @@
+{
+  "app": "WhatsApp Business",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "WhatsApp Business Cloud API requests authenticate using a Bearer token in the Authorization header.",
+      "agent_value": "oauth2, token",
+      "status": "supported",
+      "reason": "Official documentation explicitly demonstrates authentication using Authorization: Bearer <ACCESS_TOKEN> against the Graph API endpoints.",
+      "source_url": "https://developers.facebook.com/docs/whatsapp/cloud-api/reference/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can get started with the WhatsApp Cloud API for free via the Meta Developer portal.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official documentation confirms developers can sign up for a Meta Developer account, create an app, and generate temporary or system-user access tokens without upfront payment.",
+      "source_url": "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "WhatsApp Business Cloud API provides a broad REST interface for messaging, templates, media, analytics, and business management.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "The API type is REST (Graph API) and its breadth is broad, covering messages, templates, webhooks, media, and business account administration.",
+      "source_url": "https://developers.facebook.com/docs/whatsapp/cloud-api/reference/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Community-maintained Model Context Protocol servers exist for the WhatsApp Business Cloud API.",
+      "agent_value": "community",
+      "status": "supported",
+      "reason": "The cited GitHub repository confirms a community-driven MCP server integration for WhatsApp Business Cloud API.",
+      "source_url": "https://github.com/tkhattar14/whatsapp-business-mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "The WhatsApp Business Cloud API has a robust REST interface and self-serve credential access, but introduces meaningful onboarding friction due to Meta Business verification requirements, app configuration, and strict messaging template policies.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The verified auth, self-serve credentials, comprehensive REST API, and community MCP combine with documented Meta business onboarding and template requirements to make the buildability verdict correct.",
+      "source_url": "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

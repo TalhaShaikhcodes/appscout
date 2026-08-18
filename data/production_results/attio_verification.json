@@ -1,0 +1,52 @@
+{
+  "app": "Attio",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Attio supports OAuth 2.0, workspace-specific API keys, and app access tokens sent via Bearer headers.",
+      "agent_value": "oauth2, api_key, token",
+      "status": "supported",
+      "reason": "The official documentation confirms that Attio supports OAuth 2.0 and workspace-specific API keys, with tokens passed via Authorization Bearer headers.",
+      "source_url": "https://docs.attio.com/rest-api/guides/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Attio workspace without payment or approval to obtain workspace-specific API keys or set up OAuth apps.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official documentation confirms that API access is available on all plans including the free tier, enabling self-serve developer access.",
+      "source_url": "https://attio.com/help/reference/workspace-settings-billing/attio-plans-and-features",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Attio provides a comprehensive REST API and SDKs with broad breadth.",
+      "agent_value": "REST, SDK",
+      "status": "supported",
+      "reason": "The overview page and docs confirm the public REST API and developer platform resources.",
+      "source_url": "https://docs.attio.com/rest-api/overview",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Attio has no official Model Context Protocol integration.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "No official MCP server or integration was found in official documentation or repositories.",
+      "source_url": "https://docs.attio.com/rest-api/overview",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Attio is ready for integration development.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "Verified authentication methods, self-serve free workspace access, and public REST API support make the platform fully buildable.",
+      "source_url": "https://docs.attio.com/rest-api/overview",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

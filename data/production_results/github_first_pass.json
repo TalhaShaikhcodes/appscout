@@ -1,0 +1,48 @@
+{
+  "app": "GitHub",
+  "category": "Developer, Infra and Data platforms",
+  "description": "Developer platform and code hosting repository for version control, collaboration, CI/CD, and project management.",
+  "auth_methods": [
+    "oauth2",
+    "jwt",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can create a free GitHub account and generate personal access tokens or OAuth app credentials instantly without payment or administrative approval."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "GraphQL"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://docs.github.com/rest"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://github.com/github/github-mcp-server"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "GitHub provides comprehensive REST and GraphQL APIs, self-serve free credential access, OAuth and token authentication, and an official MCP server, making it fully ready for AI-agent toolkits."
+  },
+  "evidence": [
+    {
+      "claim": "GitHub REST API requests authenticate using access tokens such as personal access tokens, GitHub App tokens, or OAuth tokens passed via headers.",
+      "url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+      "source_type": "official_docs",
+      "excerpt": "You must provide an access token when making requests to the REST API."
+    },
+    {
+      "claim": "GitHub maintains an official Model Context Protocol (MCP) server repository.",
+      "url": "https://github.com/github/github-mcp-server",
+      "source_type": "official_github",
+      "excerpt": "Official GitHub Model Context Protocol server repository."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "GitHub's robust APIs and official MCP server make it an ideal target for agent toolkits with zero blockers."
+}

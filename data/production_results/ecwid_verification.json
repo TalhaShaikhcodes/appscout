@@ -1,0 +1,52 @@
+{
+  "app": "Ecwid",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Ecwid REST API uses access tokens and OAuth 2.0 for authentication.",
+      "agent_value": "oauth2, token",
+      "status": "supported",
+      "reason": "Official documentation confirms OAuth 2.0 and Bearer token authentication are used for the Ecwid REST API.",
+      "source_url": "https://api-docs.ecwid.com/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can obtain credentials by signing up for a free Ecwid account.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Developers can self-register for a free Ecwid account and access store tokens and OAuth setup directly.",
+      "source_url": "https://api-docs.ecwid.com/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "E-commerce platform providing REST APIs for managing products, categories, orders, customers, and store settings with medium breadth.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "The API type is REST with medium breadth covering standard e-commerce resources.",
+      "source_url": "https://api-docs.ecwid.com/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "No MCP integration found for Ecwid.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "No official or community Model Context Protocol (MCP) server exists for Ecwid.",
+      "source_url": "https://api-docs.ecwid.com/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Fully ready with a clean REST API, self-serve free account onboarding, and documented token and OAuth2 authentication.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All prerequisites, authentication mechanisms, and API endpoints are publicly available and fully documented.",
+      "source_url": "https://api-docs.ecwid.com/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

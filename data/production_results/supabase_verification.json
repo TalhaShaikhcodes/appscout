@@ -1,0 +1,52 @@
+{
+  "app": "Supabase",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Supabase API requests authenticate using project API keys (anon or service_role) or JWT tokens.",
+      "agent_value": "api_key, jwt, token",
+      "status": "supported",
+      "reason": "Official documentation confirms that Supabase uses API keys (publishable, secret, anon, service_role) and JWT tokens for authentication.",
+      "source_url": "https://supabase.com/docs/guides/getting-started/api-keys",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Supabase account and obtain project API keys and JWTs instantly without cost or approval.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "The developer credential access model allows instant self-serve account and project creation with free tier access.",
+      "source_url": "https://supabase.com/docs/guides/getting-started/api-keys",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Supabase provides REST, GraphQL, and SDK access with broad API breadth.",
+      "agent_value": "REST, GraphQL, SDK",
+      "status": "supported",
+      "reason": "Supabase provides extensive auto-generated REST/PostgREST APIs, SDKs, and supports GraphQL extensions, offering broad coverage.",
+      "source_url": "https://supabase.com/docs",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Supabase provides an official Model Context Protocol (MCP) server for connecting AI tools to databases and projects.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official Supabase documentation explicitly documents the official hosted MCP server at mcp.supabase.com.",
+      "source_url": "https://supabase.com/docs/guides/ai-tools/mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Supabase is fully ready for AI-agent toolkits due to its robust APIs, authentication, and official MCP.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying primitives (authentication, credentials, API, and official MCP) are fully verified and ready.",
+      "source_url": "https://supabase.com/docs/guides/ai-tools/mcp",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

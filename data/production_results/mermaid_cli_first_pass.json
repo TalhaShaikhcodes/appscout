@@ -1,0 +1,45 @@
+{
+  "app": "Mermaid CLI",
+  "category": "AI, Research and Media-native",
+  "description": "Command-line interface for the Mermaid diagramming and charting tool, used to render diagrams from text definitions into images.",
+  "auth_methods": [
+    "none"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Mermaid CLI is an open-source command-line tool available freely on GitHub and npm without requiring any credentials or paid plans."
+  },
+  "api": {
+    "types": [
+      "SDK"
+    ],
+    "breadth": "narrow",
+    "documentation_url": "https://github.com/mermaid-js/mermaid-cli"
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://github.com/mermaid-js/mermaid-cli"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Mermaid CLI is an open-source, locally executable CLI tool with no authentication barriers or credential requirements, making it fully ready for integration."
+  },
+  "evidence": [
+    {
+      "claim": "Mermaid CLI is an open-source CLI tool maintained by the mermaid-js organization on GitHub.",
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "source_type": "official_github",
+      "excerpt": "Command line tool for mermaid. It takes a mermaid file as input and outputs a svg/png/pdf file."
+    },
+    {
+      "claim": "Mermaid CLI is freely available via npm without requiring any API keys or authentication.",
+      "url": "https://www.npmjs.com/package/@mermaid-js/mermaid-cli",
+      "source_type": "third_party",
+      "excerpt": "Command line tool for mermaid."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Mermaid CLI is a client-side command-line utility rather than a remote cloud API service, requiring no credentials or keys."
+}

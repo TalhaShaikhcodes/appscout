@@ -1,0 +1,47 @@
+{
+  "app": "GoHighLevel",
+  "category": "Marketing, Ads, Email and Social",
+  "description": "All-in-one sales and marketing platform providing CRM, email marketing, SMS, pipelines, and agency management via robust REST APIs and SDKs.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "paid_required",
+    "details": "GoHighLevel does not offer a free developer tier or free self-serve API access; a paid subscription plan is required to access the platform, developer center, and API credentials."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://highlevel.stoplight.io/docs/integrations"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://help.gohighlevel.com/support/solutions/articles/155000005741-how-to-setup-and-use-the-highlevel-mcp-server"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Technically fully buildable with extensive REST APIs, official SDKs, and an official MCP server, but has onboarding friction because a paid subscription is required to obtain API credentials."
+  },
+  "evidence": [
+    {
+      "claim": "GoHighLevel offers two primary authentication methods: Private Integration Tokens and OAuth 2.0.",
+      "url": "https://ghlfocus.com/gohighlevel-api-v2-token-vs-oauth/",
+      "source_type": "third_party",
+      "excerpt": "GoHighLevel offers two primary authentication methods for API v2: Private Integration Tokens and OAuth 2.0."
+    },
+    {
+      "claim": "The official HighLevel MCP server is available at https://services.leadconnectorhq.com/mcp/",
+      "url": "https://help.gohighlevel.com/support/solutions/articles/155000005741-how-to-setup-and-use-the-highlevel-mcp-server",
+      "source_type": "official_support",
+      "excerpt": "The official HighLevel MCP server is available at https://services.leadconnectorhq.com/mcp/"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "GoHighLevel is a broad marketing/CRM platform with official MCP and API support, though access requires a paid subscription plan."
+}

@@ -1,0 +1,52 @@
+{
+  "app": "Magento",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Adobe Commerce and Magento Open Source support REST and GraphQL APIs authenticated via tokens or OAuth.",
+      "agent_value": "['oauth2', 'token']",
+      "status": "supported",
+      "reason": "Official Adobe Commerce documentation confirms that REST and GraphQL APIs support token-based authentication (such as integration tokens and customer/admin bearer tokens) as well as OAuth authentication methods.",
+      "source_url": "https://developer.adobe.com/commerce/webapi/get-started/authentication/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can download Magento Open Source for free, host it locally or on a test server, and generate integration tokens or OAuth credentials directly via the admin panel.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Magento Open Source is freely downloadable and self-hostable, and integration credentials or tokens can be configured and generated directly through the Admin panel.",
+      "source_url": "https://developer.adobe.com/commerce/webapi/get-started/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Adobe Commerce (Magento) provides comprehensive REST and GraphQL APIs for managing e-commerce catalogs, orders, customers, and store configurations with broad breadth.",
+      "agent_value": "REST, GraphQL (broad)",
+      "status": "supported",
+      "reason": "Official developer documentation verifies comprehensive support for both REST and GraphQL APIs covering a broad range of e-commerce resources.",
+      "source_url": "https://developer.adobe.com/commerce/webapi/rest/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "No Model Context Protocol (MCP) server integration is officially or commonly provided by Adobe for Magento.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "Search confirms no official or prominent community Model Context Protocol (MCP) server exists specifically for Magento.",
+      "source_url": "https://developer.adobe.com/commerce/webapi/rest/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Fully ready with broad REST and GraphQL APIs, self-serve open-source availability for local testing, and robust token/OAuth authentication.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying technical requirements (authentication, free self-serve credential access, broad REST/GraphQL APIs) are verified and support a 'ready' buildability verdict.",
+      "source_url": "https://developer.adobe.com/commerce/webapi/get-started/authentication/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

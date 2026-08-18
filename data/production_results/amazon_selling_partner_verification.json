@@ -1,0 +1,52 @@
+{
+  "app": "Amazon Selling Partner",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Amazon SP-API uses Login with Amazon (LWA) OAuth 2.0 alongside AWS IAM SigV4 signing for request authentication.",
+      "agent_value": "oauth2, other",
+      "status": "supported",
+      "reason": "Evidence confirms the use of Login with Amazon (LWA) OAuth 2.0 access/refresh tokens alongside AWS IAM requests (SigV4 signing required for SP-API endpoints).",
+      "source_url": "https://developer-docs.amazon.com/sp-api/docs/connecting-to-the-selling-partner-api",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Accessing the Amazon Selling Partner API requires a professional Seller account, application registration in Seller Central, and rigorous security/admin approval before production credentials are issued.",
+      "agent_value": "admin_approval",
+      "status": "supported",
+      "reason": "Evidence directly supports that registration requires developer profile/app approval and a professional seller account or vendor setup.",
+      "source_url": "https://developer-docs.amazon.com/sp-api/docs/registering-as-a-developer",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Amazon Selling Partner API provides comprehensive REST endpoints for managing orders, listings, inventories, fulfillment, and reports on Amazon.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "The documentation confirms the use of REST endpoints and broad category coverage across catalog, orders, inventory, fulfillment, etc.",
+      "source_url": "https://developer-docs.amazon.com/sp-api/docs/connecting-to-the-selling-partner-api",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "No Model Context Protocol (MCP) server integration exists for Amazon Selling Partner API.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "No official or recognized community MCP server implementation exists for Amazon SP-API.",
+      "source_url": "https://developer-docs.amazon.com/sp-api/docs/connecting-to-the-selling-partner-api",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Technically buildable with broad REST APIs and Login with Amazon (LWA) OAuth 2.0, but has significant onboarding friction due to strict role-based access controls, AWS IAM signature requirements, and mandatory developer profile/app approval processes.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The verified authentication requirements, approval process, and REST API surface fully support a 'ready_with_friction' verdict.",
+      "source_url": "https://developer-docs.amazon.com/sp-api/docs/registering-as-a-developer",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

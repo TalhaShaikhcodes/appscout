@@ -1,0 +1,52 @@
+{
+  "app": "Smartsheet",
+  "category": "Productivity and Project Management",
+  "description": "Online project management and collaboration tool providing spreadsheets, reports, and dashboards with a robust REST API and Model Context Protocol (MCP) server.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can generate personal access tokens directly from the Smartsheet UI under Personal Settings or implement standard 3-legged OAuth 2.0 without requiring prior vendor approval or payment."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developers.smartsheet.com/api/smartsheet/openapi"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Smartsheet provides a well-documented REST API, self-service personal access tokens and OAuth 2.0 authentication, broad API coverage of project management features, and an official MCP server."
+  },
+  "evidence": [
+    {
+      "claim": "Smartsheet supports token-based authentication via personal access tokens and 3-legged OAuth 2.0.",
+      "url": "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication",
+      "source_type": "official_docs",
+      "excerpt": "The Smartsheet API uses access tokens for authentication, provided in the Authorization header as a Bearer token... generate a personal access token directly in the Smartsheet UI under Personal Settings, API Access... implement the 3-legged OAuth 2.0 flow."
+    },
+    {
+      "claim": "Developers can generate API access tokens directly through user settings.",
+      "url": "https://help.smartsheet.com/articles/2482389-generate-API-key",
+      "source_type": "official_support",
+      "excerpt": "Generate an API access token in your Smartsheet personal settings."
+    },
+    {
+      "claim": "Smartsheet provides an official MCP server for connecting AI clients to Smartsheet data.",
+      "url": "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server",
+      "source_type": "official_docs",
+      "excerpt": "Connect any MCP-compliant AI tool to your Smartsheet data with the new MCP server."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Smartsheet features a comprehensive OpenAPI-documented REST API, supports both personal access tokens and OAuth 2.0, allows immediate self-serve developer onboarding, and officially supports an MCP server."
+}

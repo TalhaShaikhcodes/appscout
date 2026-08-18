@@ -1,0 +1,52 @@
+{
+  "app": "SendGrid",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Twilio SendGrid v3 API uses an API Key passed as a Bearer token in the Authorization header.",
+      "agent_value": "api_key",
+      "status": "supported",
+      "reason": "Official documentation explicitly states that authentication is performed via API keys passed as Bearer tokens in the Authorization header.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can self-register for a free Twilio SendGrid account and generate API keys directly in the settings console without payment or vendor approval.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official documentation confirms that API keys can be self-generated directly within the Twilio SendGrid console UI under Settings > API Keys.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/api-keys",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "SendGrid provides a broad REST API and official SDKs.",
+      "agent_value": "REST, SDK",
+      "status": "supported",
+      "reason": "Official documentation and developer guides show a comprehensive REST API and official SDK support across multiple languages.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "No Model Context Protocol integration found.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "No official or community Model Context Protocol (MCP) server exists for SendGrid.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Fully ready with a comprehensive REST API, official SDKs, self-serve free account creation, and straightforward API key authentication.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "The buildability verdict correctly follows from the verified API breadth, self-serve credential access, and standard API key authentication methods.",
+      "source_url": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/authentication",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

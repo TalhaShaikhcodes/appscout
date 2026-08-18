@@ -1,0 +1,52 @@
+{
+  "app": "Notion",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Notion API authenticates requests using internal integration tokens, personal access tokens, or OAuth 2.0 public connections passed via the Authorization header.",
+      "agent_value": "oauth2, token",
+      "status": "supported",
+      "reason": "The official documentation explicitly confirms that requests use the HTTP Authorization header with bearer tokens provided via internal connections, personal access tokens, or OAuth 2.0 public connections.",
+      "source_url": "https://developers.notion.com/reference/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can create free Notion accounts and generate internal integration tokens or register public OAuth integrations directly from their workspace settings without contacting sales.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Developer credential creation for internal and public integrations is self-serve and accessible directly through standard Notion account workflows.",
+      "source_url": "https://developers.notion.com/reference/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Notion provides a REST API with broad capabilities for managing pages, databases, and blocks.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "The official documentation provides comprehensive reference material for the Notion REST API covering users, pages, databases, blocks, and comments.",
+      "source_url": "https://developers.notion.com/reference/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Notion provides an official hosted remote MCP server.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official documentation confirms the availability of a hosted, official remote MCP server at https://mcp.notion.com/mcp.",
+      "source_url": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Notion provides a robust REST API with self-serve token/OAuth credential creation, comprehensive documentation, and an official hosted Model Context Protocol (MCP) server.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components\u2014authentication methods, credential access, REST API, and official remote MCP\u2014are fully verified and supported by official documentation.",
+      "source_url": "https://developers.notion.com/reference/authentication",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

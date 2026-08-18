@@ -1,0 +1,59 @@
+{
+  "app": "HubSpot",
+  "category": "CRM and Sales",
+  "description": "Comprehensive customer relationship management (CRM) platform providing sales, marketing, and customer service APIs.",
+  "auth_methods": [
+    "oauth2",
+    "bearer_token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free HubSpot account and create free developer test accounts or private apps without payment or sales contact."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "GraphQL"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developers.hubspot.com/docs/api-reference/latest/overview"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://developers.hubspot.com/ai-tools/mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "HubSpot offers a robust, well-documented REST and GraphQL API, self-serve free test accounts, standard OAuth2/Bearer token authentication, and official MCP support."
+  },
+  "evidence": [
+    {
+      "claim": "HubSpot supports OAuth 2.0 and Bearer tokens for API authentication.",
+      "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview",
+      "source_type": "official_docs",
+      "excerpt": "HubSpot provides three primary authentication methods for its APIs: OAuth 2.0, static access tokens (private apps), and service keys..."
+    },
+    {
+      "claim": "Developers can sign up for a free account to obtain API access and create test accounts.",
+      "url": "https://developers.hubspot.com/developer-platform-basics",
+      "source_type": "official_docs",
+      "excerpt": "You do not need a paid subscription to develop on HubSpot; you can sign up for a free HubSpot account to access developer tools."
+    },
+    {
+      "claim": "HubSpot provides both REST and GraphQL APIs covering a broad range of CRM and platform resources.",
+      "url": "https://developers.hubspot.com/docs/api-reference/latest/overview",
+      "source_type": "official_docs",
+      "excerpt": "The REST API uses a date-based versioning scheme and operates from the root path https://api.hubapi.com/."
+    },
+    {
+      "claim": "HubSpot officially provides a Model Context Protocol (MCP) server for AI tool integrations.",
+      "url": "https://developers.hubspot.com/ai-tools/mcp",
+      "source_type": "official_docs",
+      "excerpt": "HubSpot provides two official Model Context Protocol (MCP) servers: a Remote Server for connecting AI tools to CRM data and a local Developer MCP server..."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "All key areas are strongly supported by first-party HubSpot developer documentation."
+}

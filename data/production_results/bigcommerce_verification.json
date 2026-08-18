@@ -1,0 +1,52 @@
+{
+  "app": "BigCommerce",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "BigCommerce supports OAuth 2.0 and API/store-level tokens for authentication.",
+      "agent_value": "oauth2, token",
+      "status": "supported",
+      "reason": "Evidence confirms that BigCommerce uses OAuth-based API accounts in three flavors (store-level, app-level, and account-level), utilizing access tokens and client credentials.",
+      "source_url": "https://developer.bigcommerce.com/docs/start/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can obtain credentials by creating a trial or sandbox store.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Developers can self-register for trial or sandbox store accounts and create store-level or app-level credentials directly via the control panel/developer portal.",
+      "source_url": "https://developer.bigcommerce.com/docs/start/about",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Comprehensive e-commerce platform providing REST and GraphQL APIs for managing catalogs, customers, orders, checkouts, and storefronts.",
+      "agent_value": "REST, GraphQL",
+      "status": "supported",
+      "reason": "Documentation and reference tables explicitly verify the presence of both REST Store Management/Storefront APIs and GraphQL Admin/Storefront/Account APIs with broad coverage.",
+      "source_url": "https://developer.bigcommerce.com/docs/start/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "No Model Context Protocol integration found.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "There is no official or prominent community MCP server documented or found for BigCommerce.",
+      "source_url": "https://developer.bigcommerce.com/docs/start/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Fully ready with broad REST and GraphQL APIs, self-serve store creation, and well-documented OAuth 2.0 / token authentication.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All prerequisites, authentication methods, and robust API surfaces are fully documented and accessible for integration development.",
+      "source_url": "https://developer.bigcommerce.com/docs/start/authentication",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

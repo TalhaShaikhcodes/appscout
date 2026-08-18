@@ -1,0 +1,52 @@
+{
+  "app": "Brex",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Brex supports user tokens and OAuth 2.0 as primary authentication methods.",
+      "agent_value": "[\"oauth2\", \"token\"]",
+      "status": "supported",
+      "reason": "Official developer documentation confirms that user tokens and OAuth 2.0 (especially supported via partner apps and MCP) are the standard authentication methods.",
+      "source_url": "https://developer.brex.com/guides/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers with a Brex account can generate user access tokens directly from the Brex dashboard under Settings > Developer, or set up OAuth apps without contacting sales or paying additional fees.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official documentation details self-serve developer access where admins can generate tokens directly under Settings > Developer after accepting the developer agreement.",
+      "source_url": "https://developer.brex.com/guides/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Brex provides a broad REST API covering accounting, budgets, expenses, fields, onboarding, payments, team, transactions, travel, and webhooks.",
+      "agent_value": "{\"types\": [\"REST\"], \"breadth\": \"broad\"}",
+      "status": "supported",
+      "reason": "Official overview documentation details comprehensive REST endpoints covering all major spend management areas using OpenAPI specifications.",
+      "source_url": "https://developer.brex.com/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Brex provides an official Model Context Protocol (MCP) server hosted at https://api.brex.com/mcp.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official Brex documentation details their native MCP server implementation with instructions for Claude, ChatGPT, Cursor, and other clients.",
+      "source_url": "https://developer.brex.com/docs/mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Brex provides a fully documented REST API with broad resource coverage, self-serve developer access, robust authentication options, and an official MCP server.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All foundational integration components (auth, credential access, REST API, and official MCP) are verified as fully documented, self-serve, and production-ready.",
+      "source_url": "https://developer.brex.com/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

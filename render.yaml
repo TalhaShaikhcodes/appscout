@@ -1,0 +1,29 @@
+# AppScout — Render Web Service configuration
+# Deploy as a single Python web service serving both the static case-study
+# and the live Run Agent API.
+#
+# Environment variables (set in Render dashboard — NOT here):
+#   GOOGLE_API_KEY    — Google AI (Gemini) API key
+#   COMPOSIO_API_KEY  — Composio API key
+#
+# Do NOT put secret values in this file.
+
+services:
+  - type: web
+    name: appscout
+    runtime: python
+    repo: https://github.com/YOUR_GITHUB_USERNAME/appscout   # update before deploy
+    branch: main
+    rootDir: .
+    buildCommand: pip install -r requirements.txt
+    startCommand: python src/demo_server.py
+    healthCheckPath: /health
+    envVars:
+      - key: GOOGLE_API_KEY
+        sync: false          # set value in Render dashboard
+      - key: COMPOSIO_API_KEY
+        sync: false          # set value in Render dashboard
+      - key: HOST
+        value: "0.0.0.0"
+      # PORT is injected automatically by Render — do not set here
+    autoDeploy: true

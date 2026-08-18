@@ -1,0 +1,46 @@
+{
+  "app": "Monday.com",
+  "category": "Productivity and Project Management",
+  "description": "A work operating system that allows teams to build custom workflows, manage projects, and collaborate via a powerful GraphQL API.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free monday.com account, generate personal API tokens, and register OAuth apps directly from the developer section without contacting sales."
+  },
+  "api": {
+    "types": [
+      "GraphQL"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer.monday.com/api-reference/docs/getting-started"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://developer.monday.com/api-reference/docs/mondaycom-mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Monday.com provides a comprehensive GraphQL API with self-serve token and OAuth credential access, robust documentation, and an officially maintained Model Context Protocol (MCP) server."
+  },
+  "evidence": [
+    {
+      "claim": "Monday.com API uses token-based and OAuth authentication for its GraphQL endpoint.",
+      "url": "https://developer.monday.com/api-reference/docs/authentication",
+      "source_type": "official_docs",
+      "excerpt": "The monday.com API uses token-based authentication for its GraphQL endpoint at https://api.monday.com/v2. Every request must include your API token in the Authorization header."
+    },
+    {
+      "claim": "Monday.com provides an official Model Context Protocol (MCP) server hosted and maintained by the vendor.",
+      "url": "https://github.com/mondaycom/mcp",
+      "source_type": "official_github",
+      "excerpt": "mondaycom/mcp"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Monday.com has complete developer documentation, fully self-serve API access, a GraphQL API, and official MCP support."
+}

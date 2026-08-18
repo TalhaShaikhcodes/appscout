@@ -1,0 +1,52 @@
+{
+  "app": "Klaviyo",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Klaviyo supports private API keys and OAuth2 for server-side authentication.",
+      "agent_value": "api_key, oauth2",
+      "status": "supported",
+      "reason": "Official documentation confirms support for both private API keys and OAuth for server-side API requests, plus public keys for client-side API requests.",
+      "source_url": "https://developers.klaviyo.com/en/docs/authenticate_",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can self-register for a free test account to experiment with the APIs.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official developer documentation provides guidance on creating test accounts and self-generating API keys and OAuth integrations.",
+      "source_url": "https://developers.klaviyo.com/en/docs/get_started",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Klaviyo provides REST APIs and SDKs with broad breadth.",
+      "agent_value": "REST, SDK",
+      "status": "supported",
+      "reason": "Comprehensive REST APIs and official SDK libraries are documented across the developer platform covering profiles, segments, campaigns, events, and metrics.",
+      "source_url": "https://developers.klaviyo.com/en/reference/api_overview",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "No Model Context Protocol (MCP) server integration found.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "No official or community Model Context Protocol server exists for Klaviyo in the current ecosystem.",
+      "source_url": "https://developers.klaviyo.com/en/docs/get_started",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Fully buildable with comprehensive REST APIs, official SDKs, self-serve free account creation, and well-documented API key / OAuth2 authentication.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All prerequisites including auth, credentials, API endpoints, and SDK support are verified and functional for developers.",
+      "source_url": "https://developers.klaviyo.com/en/docs/authenticate_",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

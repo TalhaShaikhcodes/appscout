@@ -1,0 +1,52 @@
+{
+  "app": "Discord",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Discord API requests are authenticated using the Authorization HTTP header with Bot tokens or OAuth2 Bearer tokens.",
+      "agent_value": "[\"oauth2\", \"token\"]",
+      "status": "supported",
+      "reason": "Official documentation confirms that API requests are authenticated using the Authorization HTTP header with Bot tokens or OAuth2 Bearer tokens.",
+      "source_url": "https://docs.discord.com/developers/reference",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Discord provides self-serve developer access to create applications and bots via the Discord Developer Portal.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official documentation confirms that developers can create apps and bots for free via the Discord Developer Portal without upfront payment or partner approval.",
+      "source_url": "https://docs.discord.com/developers/quick-start/getting-started",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Discord provides a comprehensive, well-documented REST API.",
+      "agent_value": "{\"types\": [\"REST\"], \"breadth\": \"broad\", \"documentation_url\": \"https://docs.discord.com/developers/reference\"}",
+      "status": "supported",
+      "reason": "Official documentation establishes that Discord exposes a broad and well-documented REST API with comprehensive versioning and endpoint coverage.",
+      "source_url": "https://docs.discord.com/developers/reference",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "No official MCP server exists for Discord; instead, community-maintained MCP servers provide integration.",
+      "agent_value": "community",
+      "status": "supported",
+      "reason": "Third-party registry/guide confirms there is no official Discord MCP server, and community-maintained servers provide integration.",
+      "source_url": "https://mcp.directory/blog/discord-mcp-complete-guide-2026",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Discord provides a comprehensive, well-documented REST API and Bot/OAuth2 token authentication system with free self-serve developer portal access, making it fully ready for building an agent toolkit.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All verified components (authentication, self-serve credentials, REST API surface, and community MCP support) confirm that Discord is ready for building an agent toolkit.",
+      "source_url": "https://docs.discord.com/developers/reference",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

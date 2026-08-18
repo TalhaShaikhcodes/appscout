@@ -1,0 +1,47 @@
+{
+  "app": "Magento",
+  "category": "Ecommerce",
+  "description": "Adobe Commerce (Magento) provides comprehensive REST and GraphQL APIs for managing e-commerce catalogs, orders, customers, and store configurations.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can download Magento Open Source for free, host it locally or on a test server, and generate integration tokens or OAuth credentials directly via the admin panel."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "GraphQL"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer.adobe.com/commerce/webservices/rest/introduction/"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Fully ready with broad REST and GraphQL APIs, self-serve open-source availability for local testing, and robust token/OAuth authentication."
+  },
+  "evidence": [
+    {
+      "claim": "Adobe Commerce and Magento Open Source support REST and GraphQL APIs authenticated via tokens or OAuth.",
+      "url": "https://developer.adobe.com/commerce/webservices/rest/introduction/",
+      "source_type": "official_docs",
+      "excerpt": "Adobe Commerce REST API Introduction"
+    },
+    {
+      "claim": "Integration tokens can be generated directly within the Magento Admin panel.",
+      "url": "https://developer.adobe.com/commerce/webservices/get-started/",
+      "source_type": "official_docs",
+      "excerpt": "Get Started with Commerce Web Services"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Magento / Adobe Commerce provides broad REST and GraphQL support with token/OAuth authentication and free self-serve local setup."
+}

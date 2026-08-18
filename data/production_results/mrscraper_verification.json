@@ -1,0 +1,54 @@
+{
+  "app": "MrScraper",
+  "overall_status": "needs_review",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "MrScraper API uses API key authentication for requests.",
+      "agent_value": "[\"api_key\"]",
+      "status": "supported",
+      "reason": "The documentation explicitly references API token/key creation and authentication under Token Plan and API Reference.",
+      "source_url": "https://docs.mrscraper.com/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free trial account and obtain an API key directly from their account profile/settings without contacting sales.",
+      "agent_value": "{\"classification\": \"self_serve_trial\", \"details\": \"Developers can sign up for a free trial account and obtain an API key directly from their account profile/settings without contacting sales.\"}",
+      "status": "supported",
+      "reason": "The website provides a self-serve 'Get started for free' option and documentation for token creation.",
+      "source_url": "https://mrscraper.com/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "MrScraper provides a medium-breadth REST API with documentation at docs.mrscraper.com.",
+      "agent_value": "{\"types\": [\"REST\"], \"breadth\": \"medium\", \"documentation_url\": \"https://docs.mrscraper.com/\"}",
+      "status": "supported",
+      "reason": "The documentation confirms a comprehensive REST API and SDKs for Python, Node.js, and CLI.",
+      "source_url": "https://docs.mrscraper.com/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "MrScraper has no Model Context Protocol (MCP) server support (status: none_found).",
+      "agent_value": "{\"status\": \"none_found\", \"official\": false, \"url\": null}",
+      "status": "contradicted",
+      "reason": "The official documentation explicitly lists an 'MCP Server' section under Developer Tools ('Let AI agents fetch and extract web data through the Model Context Protocol').",
+      "source_url": "https://docs.mrscraper.com/",
+      "corrected_value": "{\"status\": \"official\", \"official\": true, \"url\": \"https://docs.mrscraper.com/\"}"
+    },
+    {
+      "field": "buildability",
+      "claim": "Technically buildable with a REST API and API key authentication, but has onboarding friction due to trial limitations and paid plan requirements for continued API usage.",
+      "agent_value": "{\"verdict\": \"ready_with_friction\", \"blocker\": null, \"reason\": \"Technically buildable with a REST API and API key authentication, but has onboarding friction due to trial limitations and paid plan requirements for continued API usage.\"}",
+      "status": "supported",
+      "reason": "The buildability verdict appropriately reflects the self-serve trial onboarding and standard SaaS API consumption model supported by the platform.",
+      "source_url": "https://docs.mrscraper.com/",
+      "corrected_value": null
+    }
+  ],
+  "issues": [
+    "The research record incorrectly stated that no MCP server was found, but official documentation confirms an official MCP Server feature."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "app": "Airtable",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Airtable supports personal access tokens and OAuth access tokens for API authentication.",
+      "agent_value": "['oauth2', 'token']",
+      "status": "supported",
+      "reason": "The official documentation confirms that Airtable supports personal access tokens and OAuth access tokens, using the HTTP Authorization bearer token header.",
+      "source_url": "https://airtable.com/developers/web/api/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can create free accounts and generate personal access tokens or register OAuth apps directly from their Airtable account settings without contacting sales.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Developer credential access is self-serve, allowing free account creation and token/OAuth app generation directly via account settings.",
+      "source_url": "https://airtable.com/developers/web/api/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Airtable provides a rich REST API with broad coverage for managing bases, tables, records, and comments.",
+      "agent_value": "{'types': ['REST'], 'breadth': 'broad', 'documentation_url': 'https://airtable.com/developers/web/api/introduction'}",
+      "status": "supported",
+      "reason": "The official Airtable web API documentation confirms broad REST API coverage for bases, tables, records, and related items.",
+      "source_url": "https://airtable.com/developers/web/api/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Airtable provides an official Model Context Protocol server.",
+      "agent_value": "{'status': 'official', 'official': True, 'url': 'https://support.airtable.com/articles/9897799762-using-the-airtable-mcp-server'}",
+      "status": "supported",
+      "reason": "The official Airtable support documentation confirms the existence and usage of the official Airtable Model Context Protocol (MCP) server.",
+      "source_url": "https://support.airtable.com/articles/9897799762-using-the-airtable-mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Airtable provides a rich REST API with self-serve token/OAuth credential creation, comprehensive documentation, and an official Model Context Protocol (MCP) server.",
+      "agent_value": "{'verdict': 'ready', 'blocker': None, 'reason': '...'}",
+      "status": "supported",
+      "reason": "The buildability verdict is fully supported by the verified API surface, authentication methods, self-serve credentials, and official MCP support.",
+      "source_url": "https://support.airtable.com/articles/9897799762-using-the-airtable-mcp-server",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

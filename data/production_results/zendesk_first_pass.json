@@ -1,0 +1,58 @@
+{
+  "app": "Zendesk",
+  "category": "Support and Helpdesk",
+  "description": "Customer service software and ticketing platform providing customer support, sales, and other customer communication products.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_trial",
+    "details": "Developers can sign up for a free 14-day trial account or request a sponsored developer account to obtain usable credentials and access the API, though production access requires a paid subscription."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer.zendesk.com/api-reference/"
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://github.com/markusvankempen/zendesk-mcp"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Fully functional and comprehensive REST API with OAuth2 and token auth, but requires a paid subscription or trial account (no free API-only tier)."
+  },
+  "evidence": [
+    {
+      "claim": "Zendesk supports OAuth for API authentication and API tokens using Basic auth.",
+      "url": "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+      "source_type": "official_docs",
+      "excerpt": "Zendesk supports OAuth for API authentication (recommended) and API tokens..."
+    },
+    {
+      "claim": "Zendesk offers a free 14-day trial account for development, which can be converted to a sponsored account.",
+      "url": "https://developer.zendesk.com/documentation/api-basics/getting-started/getting-a-trial-or-sponsored-account-for-development/",
+      "source_type": "official_docs",
+      "excerpt": "Zendesk offers a free 14-day trial account for development, which you can use to access the Zendesk platform via the API; you can convert that trial into a sponsored Zendesk Support account"
+    },
+    {
+      "claim": "Zendesk provides a broad REST API covering tickets, users, organizations, search, and more.",
+      "url": "https://developer.zendesk.com/api-reference/",
+      "source_type": "official_docs",
+      "excerpt": "API Reference Home | Zendesk Developer Docs"
+    },
+    {
+      "claim": "Community-maintained MCP servers exist for Zendesk, such as markusvankempen/zendesk-mcp.",
+      "url": "https://github.com/markusvankempen/zendesk-mcp",
+      "source_type": "community_github",
+      "excerpt": "markusvankempen/zendesk-mcp"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Zendesk's developer API is mature and well-documented with extensive breadth across tickets, users, and organizations. While free API-only agent licenses do not exist, developers can easily spin up trial accounts or apply for sponsored developer accounts."
+}

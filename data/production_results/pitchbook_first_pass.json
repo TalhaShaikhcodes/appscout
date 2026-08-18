@@ -1,0 +1,45 @@
+{
+  "app": "PitchBook",
+  "category": "Finance and Fintech",
+  "description": "Financial data and software provider covering private and public equity, M&A, venture capital, and private debt markets.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "contact_sales",
+    "details": "PitchBook API (Direct Data) access is enterprise-gated, requiring a paid subscription and direct contact with PitchBook sales or account management to obtain API credentials and credit allocations."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://pitchbook.com/"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "An API exists with broad coverage of private market data, but credentials require contacting sales and purchasing an enterprise-tier paid contract, creating onboarding and cost friction for an agent toolkit."
+  },
+  "evidence": [
+    {
+      "claim": "PitchBook provides a REST API that authenticates using an API token in the request header.",
+      "url": "https://dlthub.com/context/source/pitchbook-api",
+      "source_type": "third_party",
+      "excerpt": "PitchBook’s REST API (base URL https://api.pitchbook.com) authenticates by sending an API key in the Authorization header on every request: Authorization: PB-Token {API_KEY}."
+    },
+    {
+      "claim": "PitchBook API access requires contacting sales and purchasing an enterprise plan.",
+      "url": "https://pitchbook.com/contact",
+      "source_type": "official_docs",
+      "excerpt": "PitchBook API access is a paid, licensed “Direct Data” contract. To get credentials, you must contact PitchBook sales/Direct Data to purchase API credits and obtain an API key."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "PitchBook does not provide self-serve developer signup; access requires contacting sales and entering a commercial agreement."
+}

@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Run the Agent — AppScout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"/>
+  <style>
+    :root{
+      --bg:#0b0d10;--panel:#11151a;--text:#f5f7fa;--muted:#a7afb9;--line:#242a32;
+      --accent:#9ee37d;--accent2:#75b7ff;--warn:#f2c866;--danger:#ef4444;
+      --r:12px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--text);font:15px/1.6 Inter,ui-sans-serif,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+    a{color:inherit;text-decoration:none}
+
+    /* topbar */
+    .topbar{height:54px;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 24px;gap:14px;background:rgba(11,13,16,.92);backdrop-filter:blur(12px);position:sticky;top:0;z-index:20;flex-shrink:0}
+    .back{display:flex;align-items:center;gap:5px;color:var(--muted);font-size:13px;transition:color .15s}
+    .back:hover{color:var(--text)}
+    .topbar-sep{color:var(--line);font-size:18px}
+    .topbar-title{font-weight:700;font-size:14px;letter-spacing:-.02em}
+    .live-badge{margin-left:auto;background:rgba(158,227,125,.12);color:var(--accent);border:1px solid rgba(158,227,125,.3);border-radius:999px;padding:3px 10px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+
+    /* ── PICKER VIEW ── */
+    #pickerView{max-width:880px;margin:0 auto;padding:36px 24px;width:100%;flex:1}
+    .picker-head{margin-bottom:24px}
+    .picker-head h1{font-size:28px;font-weight:800;letter-spacing:-.04em;margin-bottom:6px}
+    .picker-head p{color:var(--muted);font-size:14px}
+    .picker-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+    .pi{background:#0d1115;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:9px 12px;font-size:13px;outline:none;width:100%;transition:border-color .15s}
+    .pi:focus{border-color:var(--accent2)}
+    .pi-search{position:relative}
+    .pi-search input{padding-left:34px}
+    .pi-search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);opacity:.45;pointer-events:none}
+    .result-count{font-size:11px;color:var(--muted);margin-bottom:8px}
+    .app-list-wrap{border:1px solid var(--line);border-radius:var(--r);overflow-y:auto;max-height:340px;background:#0d1115}
+    .app-list{list-style:none}
+    .app-item{display:flex;align-items:center;gap:10px;padding:10px 14px;cursor:pointer;border-bottom:1px solid rgba(255,255,255,.04);transition:background .12s}
+    .app-item:last-child{border-bottom:none}
+    .app-item:hover{background:rgba(255,255,255,.04)}
+    .app-item.sel{background:rgba(158,227,125,.07);border-left:2px solid var(--accent)}
+    .fav{width:24px;height:24px;border-radius:7px;object-fit:contain;background:#181e26;flex-shrink:0}
+    .fav-fb{width:24px;height:24px;border-radius:7px;background:#181e26;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:8px;font-weight:700;color:var(--muted);flex-shrink:0}
+    .app-info .name{font-size:13px;font-weight:500}
+    .app-info .cat{font-size:11px;color:var(--muted)}
+
+    /* selected preview + run button */
+    .sel-preview{border:1px solid var(--accent);border-radius:var(--r);padding:14px 16px;background:rgba(158,227,125,.05);display:none;margin-bottom:12px}
+    .sel-preview.show{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+    .sel-app-info{display:flex;align-items:center;gap:10px}
+    .sel-name{font-weight:700;font-size:15px}
+    .sel-cat{font-size:12px;color:var(--muted)}
+    .run-btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#0c1209;font-weight:700;font-size:13px;padding:11px 20px;border-radius:10px;border:none;cursor:pointer;opacity:.4;transition:opacity .15s,transform .1s;white-space:nowrap}
+    .run-btn:not(:disabled){opacity:1}
+    .run-btn:not(:disabled):hover{transform:translateY(-1px)}
+    .run-btn:disabled{cursor:default}
+
+    /* ── PIPELINE VIEW ── */
+    #pipelineView{display:none;flex:1;flex-direction:column}
+
+    /* app header strip */
+    .app-strip{border-bottom:1px solid var(--line);padding:14px 28px;display:flex;align-items:center;gap:14px;background:var(--panel);flex-shrink:0}
+    .strip-fav{width:32px;height:32px;border-radius:9px;object-fit:contain;border:1px solid var(--line);background:#181e26}
+    .strip-fav-fb{width:32px;height:32px;border-radius:9px;background:#181e26;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--muted)}
+    .strip-name{font-weight:700;font-size:16px;letter-spacing:-.02em}
+    .strip-cat{font-size:12px;color:var(--muted)}
+    .run-other-btn{margin-left:auto;background:none;border:1px solid var(--line);color:var(--muted);border-radius:9px;padding:7px 14px;font-size:12px;cursor:pointer;transition:border-color .15s,color .15s;display:none}
+    .run-other-btn:hover{border-color:var(--accent2);color:var(--text)}
+    .run-other-btn.show{display:inline-flex}
+
+    /* two-column pipeline layout */
+    .pipeline-body{display:grid;grid-template-columns:280px 1fr;flex:1;overflow:hidden}
+    .steps-col{border-right:1px solid var(--line);overflow-y:auto;padding:20px 0;background:var(--panel)}
+    .result-col{overflow-y:auto;padding:24px}
+
+    /* step rows */
+    .step{display:flex;align-items:flex-start;gap:12px;padding:12px 20px;cursor:default;border-left:3px solid transparent;transition:background .15s,border-color .15s;position:relative}
+    .step.clickable{cursor:pointer}
+    .step.clickable:hover{background:rgba(255,255,255,.03)}
+    .step.active-step{border-left-color:var(--accent);background:rgba(158,227,125,.05)}
+    .step.selected-step{border-left-color:var(--accent2);background:rgba(117,183,255,.05)}
+    .step-icon{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0;margin-top:1px;transition:background .2s,box-shadow .2s}
+    .step-icon.pending{background:#1a2026;border:1px solid var(--line);color:var(--muted)}
+    .step-icon.running{background:#1e2d1e;border:1.5px solid var(--accent);color:var(--accent);animation:steppulse 1s ease-in-out infinite alternate}
+    .step-icon.done{background:var(--accent);color:#0c1209}
+    .step-icon.failed{background:var(--danger);color:#fff}
+    @keyframes steppulse{from{box-shadow:0 0 0 0 rgba(158,227,125,.5)}to{box-shadow:0 0 0 8px rgba(158,227,125,0)}}
+    .step-label{font-size:13px;font-weight:600;transition:color .15s}
+    .step-label.pending{color:var(--muted)}
+    .step-label.running{color:var(--text)}
+    .step-label.done{color:var(--accent)}
+    .step-label.failed{color:var(--danger)}
+    .step-sub{font-size:11px;color:var(--muted);margin-top:2px;line-height:1.4}
+    .step-sum{font-size:11px;color:var(--accent2);margin-top:3px}
+    /* running bar under active step */
+    .step-progress{position:absolute;bottom:0;left:3px;right:0;height:2px;background:linear-gradient(90deg,var(--accent),transparent);opacity:0;animation:none}
+    .step.active-step .step-progress{opacity:1;animation:scanline 1.6s ease-in-out infinite}
+    @keyframes scanline{0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+
+    /* result col content */
+    .result-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;color:var(--muted);text-align:center}
+    .result-section{border:1px solid var(--line);border-radius:var(--r);background:var(--panel);overflow:hidden;margin-bottom:16px}
+    .result-header{padding:12px 18px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:700}
+    .result-body{padding:16px 18px}
+
+    /* field comparison */
+    .frow{display:grid;grid-template-columns:120px 1fr 72px;gap:10px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.04);font-size:12px;align-items:start}
+    .frow:last-child{border-bottom:none}
+    .fname{color:var(--muted);text-transform:capitalize}
+    .corrected{font-size:11px;color:var(--warn);margin-top:2px}
+    .elink{display:block;font-size:11px;color:var(--accent2);margin-top:2px;word-break:break-all;opacity:.8}
+    .elink:hover{opacity:1}
+
+    /* badges */
+    .badge{display:inline-block;padding:2px 7px;border-radius:999px;font-size:10px;font-weight:700}
+    .b-ok{background:rgba(16,185,129,.15);color:#10b981}
+    .b-warn{background:rgba(242,200,102,.15);color:var(--warn)}
+    .b-fail{background:rgba(239,68,68,.15);color:var(--danger)}
+    .b-muted{background:rgba(167,175,185,.1);color:var(--muted)}
+
+    /* final summary */
+    .final-wrap{border:1px solid var(--accent);border-radius:var(--r);background:rgba(158,227,125,.04);overflow:hidden;margin-bottom:16px}
+    .final-header{padding:14px 18px;border-bottom:1px solid rgba(158,227,125,.15)}
+    .final-app-row{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+    .final-fav{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);object-fit:contain}
+    .final-name{font-size:20px;font-weight:800;letter-spacing:-.03em}
+    .final-cat{font-size:12px;color:var(--muted)}
+    .meta-pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+    .meta-pill{padding:4px 10px;border-radius:999px;font-size:11px;font-weight:600;border:1px solid var(--line);color:var(--muted)}
+    .compare-tbl{width:100%;border-collapse:collapse;font-size:12px}
+    .compare-tbl th{padding:7px 12px;background:#0d1115;color:var(--muted);font-weight:600;text-align:left;border-bottom:1px solid var(--line)}
+    .compare-tbl td{padding:8px 12px;border-bottom:1px solid rgba(255,255,255,.04);vertical-align:top}
+    .compare-tbl tr:last-child td{border-bottom:none}
+
+    /* raw expand */
+    details{margin-top:8px}
+    summary{font-size:11px;color:var(--muted);cursor:pointer;padding:4px 0;user-select:none}
+    pre{font-size:10px;background:#0d1115;border:1px solid var(--line);border-radius:8px;padding:10px;overflow:auto;max-height:200px;color:var(--muted);margin-top:6px;white-space:pre-wrap;word-break:break-all}
+
+    /* error */
+    .err-banner{border:1px solid rgba(239,68,68,.3);background:rgba(239,68,68,.06);border-radius:var(--r);padding:14px 18px;font-size:13px;color:#ffb7b7;margin-bottom:12px}
+
+    /* offline */
+    .offline-note{border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;font-size:12px;color:var(--muted);max-width:360px;margin:24px auto 0}
+    .offline-note code{display:block;margin-top:6px;padding:5px 8px;background:#0d1115;border-radius:6px;font-size:11px;color:var(--text)}
+
+    /* responsive */
+    @media(max-width:700px){
+      .picker-grid{grid-template-columns:1fr}
+      .pipeline-body{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+      .steps-col{border-right:none;border-bottom:1px solid var(--line);max-height:260px}
+      .sel-preview.show{flex-direction:column;align-items:flex-start}
+    }
+  </style>
+</head>
+<body>
+
+<!-- topbar -->
+<div class="topbar">
+  <a href="index.html" class="back">
+    <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    AppScout
+  </a>
+  <span class="topbar-sep">|</span>
+  <span class="topbar-title">Run the Agent</span>
+  <span class="live-badge">⚡ Live demo</span>
+</div>
+
+<!-- ══ PICKER VIEW ══════════════════════════════════════════ -->
+<div id="pickerView">
+  <div class="picker-head">
+    <h1>Choose an app</h1>
+    <p>Select any of the 100 researched apps and run the full pipeline — research → semantic verification → deterministic QA.</p>
+  </div>
+
+  <div class="picker-grid">
+    <select id="catPicker" class="pi">
+      <option value="">All categories</option>
+    </select>
+    <div class="pi-search">
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.4"/><line x1="10.5" y1="10.5" x2="14" y2="14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+      <input id="appSearch" class="pi" type="text" placeholder="Search 100 apps…" autocomplete="off" style="width:100%;padding-left:34px"/>
+    </div>
+  </div>
+
+  <div id="resultCount" class="result-count"></div>
+  <div class="app-list-wrap">
+    <ul class="app-list" id="appList">
+      <li style="padding:12px;color:var(--muted);font-size:13px">Loading…</li>
+    </ul>
+  </div>
+
+  <div id="selPreview" class="sel-preview" style="margin-top:14px">
+    <div class="sel-app-info">
+      <div id="selFav"></div>
+      <div>
+        <div id="selName" class="sel-name"></div>
+        <div id="selCat" class="sel-cat"></div>
+      </div>
+    </div>
+    <button id="runBtn" class="run-btn" disabled>Run full pipeline →</button>
+  </div>
+
+  <div id="offlineNote" style="display:none" class="offline-note">
+    <strong>Demo server not detected</strong>
+    <div style="margin-top:4px">Start the backend to run live pipelines:</div>
+    <code>.venv\Scripts\python.exe src\demo_server.py</code>
+    <div style="margin-top:6px">Then open <strong>http://localhost:8080</strong></div>
+  </div>
+</div>
+
+<!-- ══ PIPELINE VIEW ════════════════════════════════════════ -->
+<div id="pipelineView">
+
+  <!-- selected app strip -->
+  <div class="app-strip">
+    <div id="stripFav"></div>
+    <div>
+      <div id="stripName" class="strip-name"></div>
+      <div id="stripCat" class="strip-cat"></div>
+    </div>
+    <button class="run-other-btn" id="runOtherBtn" onclick="resetToPicker()">Run another app</button>
+  </div>
+
+  <div class="pipeline-body">
+    <!-- LEFT: step tracker -->
+    <div class="steps-col" id="stepsCol"></div>
+
+    <!-- RIGHT: result panel -->
+    <div class="result-col" id="resultCol">
+      <div class="result-empty" id="resultEmpty">
+        <div style="font-size:28px;margin-bottom:10px">⚡</div>
+        <div style="font-weight:600;margin-bottom:4px">Pipeline starting…</div>
+        <div style="font-size:13px">Results will appear here as each step completes.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+'use strict';
+
+// ── helpers ──────────────────────────────────────────────────
+const $ = id => document.getElementById(id);
+const esc = s => String(s??'').replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]));
+const lbl = v => String(v||'').replace(/_/g,' ').replace(/\b\w/g,m=>m.toUpperCase());
+
+// ── state ────────────────────────────────────────────────────
+const ST = {
+  apps: [],
+  filtered: [],
+  selected: null,
+  runId: null,
+  poll: null,
+  pollCount: 0,
+  stageData: {},       // key → {summary, raw}
+  selectedStep: null,  // which step is shown on right
+  run: null,           // latest run snapshot
+};
+
+const STAGES = [
+  { key:'research',                   label:'Research',              pending:'Waiting…',                  running:'Searching official documentation and synthesising claims…' },
+  { key:'semantic_verification',      label:'Semantic verification', pending:'Waiting…',                  running:'Cross-checking each claim against current evidence…'        },
+  { key:'deterministic_verification', label:'Deterministic QA',      pending:'Waiting…',                  running:'Checking schema, URL health, provenance & consistency…'    },
+  { key:'complete',                   label:'Final assessment',       pending:'Waiting…',                  running:'Building comparison and summary…'                          },
+];
+
+// ── favicon ──────────────────────────────────────────────────
+function faviconUrl(app) {
+  const ev = (app?.evidence||[])[0];
+  if (!ev?.url) return '';
+  try { return 'https://www.google.com/s2/favicons?domain='+new URL(ev.url).hostname.replace(/^www\./,'')+'&sz=32'; } catch(e){ return ''; }
+}
+
+function favEl(app, size=24, radius=7) {
+  const u = faviconUrl(app);
+  if (u) return `<img src="${esc(u)}" width="${size}" height="${size}" style="border-radius:${radius}px;object-fit:contain;background:#181e26;border:1px solid var(--line);flex-shrink:0" onerror="this.style.display='none';this.nextSibling.style.display='flex'"><span style="display:none;width:${size}px;height:${size}px;border-radius:${radius}px;background:#181e26;border:1px solid var(--line);align-items:center;justify-content:center;font-size:${Math.floor(size/3)}px;font-weight:700;color:var(--muted);flex-shrink:0">${esc((app?.app||'').slice(0,2).toUpperCase())}</span>`;
+  return `<span style="display:flex;width:${size}px;height:${size}px;border-radius:${radius}px;background:#181e26;border:1px solid var(--line);align-items:center;justify-content:center;font-size:${Math.floor(size/3)}px;font-weight:700;color:var(--muted);flex-shrink:0">${esc((app?.app||'').slice(0,2).toUpperCase())}</span>`;
+}
+
+// ── load apps ─────────────────────────────────────────────────
+async function loadApps() {
+  try {
+    const cs = await fetch('data/analysis/case_study_data.json',{cache:'no-store'}).then(r=>r.json());
+    ST.apps = cs.apps || [];
+    const cats = [...new Set(ST.apps.map(a=>a.category).filter(Boolean))].sort();
+    $('catPicker').innerHTML = '<option value="">All categories</option>' + cats.map(c=>`<option>${esc(c)}</option>`).join('');
+    renderList();
+    checkDeepLink();
+  } catch(e) {
+    $('appList').innerHTML = `<li style="padding:12px;color:var(--muted)">Failed to load: ${esc(e.message)}</li>`;
+  }
+}
+
+function renderList() {
+  const q = $('appSearch').value.toLowerCase().trim();
+  const cat = $('catPicker').value;
+  ST.filtered = ST.apps.filter(a=>(!cat||a.category===cat)&&(!q||a.app.toLowerCase().includes(q)||(a.category||'').toLowerCase().includes(q)));
+  $('resultCount').textContent = ST.filtered.length + ' app' + (ST.filtered.length!==1?'s':'');
+  $('appList').innerHTML = ST.filtered.length
+    ? ST.filtered.map(a=>`
+        <li class="app-item${ST.selected?.app===a.app?' sel':''}" data-app="${esc(a.app)}">
+          <div style="display:flex;align-items:center;gap:2px">${favEl(a,24,7)}</div>
+          <div class="app-info"><div class="name">${esc(a.app)}</div><div class="cat">${esc(a.category)}</div></div>
+        </li>`).join('')
+    : '<li style="padding:12px;color:var(--muted);font-size:13px">No apps match.</li>';
+  $('appList').querySelectorAll('.app-item').forEach(li=>li.addEventListener('click',()=>selectApp(li.dataset.app)));
+}
+
+function selectApp(name) {
+  ST.selected = ST.apps.find(a=>a.app===name)||null;
+  renderList();
+  const prev=$('selPreview'), btn=$('runBtn');
+  if (!ST.selected){prev.classList.remove('show');btn.disabled=true;return;}
+  prev.classList.add('show');
+  $('selFav').innerHTML = favEl(ST.selected,28,8);
+  $('selName').textContent = ST.selected.app;
+  $('selCat').textContent  = ST.selected.category;
+  btn.disabled = false;
+}
+
+function checkDeepLink() {
+  const app = new URLSearchParams(window.location.search).get('app');
+  if (app && ST.apps.length) selectApp(app);
+}
+
+// ── detect server ────────────────────────────────────────────
+async function checkServer() {
+  try { await fetch('/api/run-agent/ping'); }
+  catch(e) { $('offlineNote').style.display=''; }
+}
+
+// ── START RUN ────────────────────────────────────────────────
+$('runBtn').addEventListener('click', startRun);
+
+async function startRun() {
+  if (!ST.selected) return;
+  // switch to pipeline view
+  $('pickerView').style.display   = 'none';
+  $('pipelineView').style.display = 'flex';
+
+  // populate strip
+  $('stripFav').innerHTML = favEl(ST.selected,32,9);
+  $('stripName').textContent = ST.selected.app;
+  $('stripCat').textContent  = ST.selected.category;
+  $('runOtherBtn').classList.remove('show');
+
+  // reset state
+  ST.runId=null; ST.pollCount=0; ST.stageData={}; ST.selectedStep=null; ST.run=null;
+  clearTimeout(ST.poll);
+
+  renderSteps({stage:'research',status:'running',message:''});
+  showResultEmpty();
+
+  try {
+    const d = await fetch('/api/run-agent',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({app:ST.selected.app})}).then(r=>r.json());
+    if (d.error) throw new Error(d.error);
+    ST.runId = d.run_id;
+    schedulePoll();
+  } catch(e) {
+    showErr('Could not start: ' + e.message + '<br><small>Is the demo server running?</small>');
+    $('runOtherBtn').classList.add('show');
+  }
+}
+
+// ── POLL ─────────────────────────────────────────────────────
+function schedulePoll(){ ST.poll = setTimeout(doPoll, 2200); }
+async function doPoll() {
+  if (!ST.runId) return;
+  if (++ST.pollCount > 160) { showErr('Pipeline timed out.'); return; }
+  try {
+    const run = await fetch('/api/run-agent/'+ST.runId).then(r=>r.json());
+    ST.run = run;
+    processRun(run);
+    if (run.status!=='completed' && run.status!=='failed') schedulePoll();
+  } catch(e){ schedulePoll(); }
+}
+
+function stageStatus(run, key) {
+  const order = STAGES.map(s=>s.key);
+  const ci = order.indexOf(run.stage), mi = order.indexOf(key);
+  if (mi<0) return 'pending';
+  if (key==='complete') return run.status==='completed'&&run.stage==='complete'?'done':'pending';
+  if (mi<ci) return 'done';
+  if (mi===ci) return run.status==='failed'?'failed':run.status==='completed'?'done':'running';
+  return 'pending';
+}
+
+function processRun(run) {
+  // cache stage data as it arrives
+  if (run.first_pass && !ST.stageData.research) {
+    const fp=run.first_pass, ev=(fp.evidence||[]).length;
+    ST.stageData.research = {summary:`${fp.auth_methods?.length||0} auth methods · ${ev} source${ev!==1?'s':''}`, raw:fp};
+    if (!ST.selectedStep || ST.selectedStep==='research') { ST.selectedStep='research'; renderStepResult('research'); }
+  }
+  if (run.verification && !ST.stageData.semantic_verification) {
+    const v=run.verification;
+    const ok=(v.checks||[]).filter(c=>c.status==='supported').length;
+    const cr=(v.checks||[]).filter(c=>c.status==='corrected'||c.status==='contradicted').length;
+    ST.stageData.semantic_verification = {summary:`${ok} supported · ${cr} corrected`, raw:v};
+    if (ST.selectedStep==='semantic_verification'||(!ST.selectedStep&&run.stage==='semantic_verification')) { ST.selectedStep='semantic_verification'; renderStepResult('semantic_verification'); }
+  }
+  if (run.deterministic && !ST.stageData.deterministic_verification) {
+    const d=run.deterministic;
+    ST.stageData.deterministic_verification = {summary:d.passes?'Pass — no errors':`${(d.errors||[]).length} error(s)`, raw:d};
+    if (ST.selectedStep==='deterministic_verification') renderStepResult('deterministic_verification');
+  }
+  if (run.final && !ST.stageData.complete) {
+    ST.stageData.complete = {summary:'All stages complete', raw:run.final};
+    // auto-show final when done
+    ST.selectedStep='complete'; renderFinal(run.final);
+    $('runOtherBtn').classList.add('show');
+  }
+  if (run.error && run.status==='failed') {
+    showErr(run.error);
+    $('runOtherBtn').classList.add('show');
+  }
+  renderSteps(run);
+  // auto-advance right panel to current running step if user hasn't clicked
+  if (!ST.stageData[run.stage] && run.status==='running') {
+    ST.selectedStep = run.stage;
+    showResultEmpty(STAGES.find(s=>s.key===run.stage)?.running || 'Running…');
+  }
+}
+
+// ── RENDER STEPS (left column) ───────────────────────────────
+function renderSteps(run) {
+  $('stepsCol').innerHTML = STAGES.map(s => {
+    const st   = stageStatus(run, s.key);
+    const sum  = ST.stageData[s.key]?.summary||'';
+    const active = st==='running';
+    const done   = st==='done';
+    const isSel  = ST.selectedStep===s.key;
+    const icon   = st==='done'?'✓':st==='running'?'●':st==='failed'?'✕':'○';
+    const desc   = active ? s.running : (sum || s.pending);
+    const clickable = (done || active) ? ' clickable' : '';
+    const activeClass = active ? ' active-step' : (isSel&&done ? ' selected-step' : '');
+    return `<div class="step${clickable}${activeClass}" data-key="${s.key}">
+      <div class="step-icon ${st}">${icon}</div>
+      <div style="flex:1">
+        <div class="step-label ${st}">${s.label}</div>
+        <div class="step-sub">${esc(desc)}</div>
+        ${sum&&!active?`<div class="step-sum">${esc(sum)}</div>`:''}
+      </div>
+      <div class="step-progress"></div>
+    </div>`;
+  }).join('');
+
+  $('stepsCol').querySelectorAll('.step.clickable').forEach(el=>{
+    el.addEventListener('click',()=>{
+      const key = el.dataset.key;
+      if (!ST.stageData[key] && key!=='complete') return;
+      ST.selectedStep = key;
+      if (key==='complete' && ST.stageData.complete) renderFinal(ST.stageData.complete.raw);
+      else renderStepResult(key);
+      renderSteps(ST.run || run); // re-render to update selected highlight
+    });
+  });
+}
+
+// ── RESULT RENDERERS (right column) ──────────────────────────
+function showResultEmpty(msg='Results will appear here as each step completes.') {
+  $('resultCol').innerHTML = `<div class="result-empty"><div style="font-size:28px;margin-bottom:10px">⚡</div><div style="font-size:13px;color:var(--muted)">${esc(msg)}</div></div>`;
+}
+function showErr(msg) {
+  $('resultCol').innerHTML = `<div class="err-banner"><strong>Pipeline error</strong><br>${msg}</div>`;
+}
+
+function renderStepResult(key) {
+  const d = ST.stageData[key];
+  if (!d) return;
+  if (key==='research')                    renderFirstPass(d.raw);
+  else if (key==='semantic_verification')  renderSemantic(d.raw);
+  else if (key==='deterministic_verification') renderDet(d.raw);
+}
+
+function renderFirstPass(fp) {
+  const evRows = (fp.evidence||[]).slice(0,4).map(e=>`
+    <div class="frow">
+      <span class="fname">Evidence</span>
+      <div>
+        <div style="font-size:11px">${esc(e.claim||'')}</div>
+        <a href="${esc(e.url)}" target="_blank" rel="noopener" class="elink">${esc(e.url)}</a>
+      </div>
+    </div>`).join('');
+
+  $('resultCol').innerHTML = `
+    <div class="result-section">
+      <div class="result-header">First-pass research <span style="font-size:11px;font-weight:400;color:var(--muted)">Generated by research agent</span></div>
+      <div class="result-body">
+        <div style="font-size:12px;color:var(--muted);margin-bottom:12px">${esc(fp.description||'')}</div>
+        <div class="frow"><span class="fname">Auth</span><span>${esc((fp.auth_methods||[]).join(', ')||'—')}</span></div>
+        <div class="frow"><span class="fname">Credentials</span><span>${esc(lbl(fp.credential_access?.classification||'—'))}</span></div>
+        <div class="frow"><span class="fname">API</span><span>${esc((fp.api?.types||[]).join('+')||'—')} · ${esc(fp.api?.breadth||'—')}</span></div>
+        <div class="frow"><span class="fname">MCP</span><span>${esc(lbl(fp.mcp?.status||'—'))}</span></div>
+        <div class="frow"><span class="fname">Buildability</span><span>${esc(lbl(fp.buildability?.verdict||'—'))}</span></div>
+        ${evRows}
+        <details><summary>View raw JSON</summary><pre>${esc(JSON.stringify(fp,null,2))}</pre></details>
+      </div>
+    </div>`;
+}
+
+function renderSemantic(v) {
+  const sc={supported:'#10b981',corrected:'var(--warn)',contradicted:'var(--danger)',insufficient:'var(--muted)'};
+  const ic={supported:'✓',corrected:'⚠',contradicted:'✕',insufficient:'?'};
+  const oc=v.overall_status==='verified'?'#10b981':v.overall_status==='needs_review'?'var(--warn)':'var(--danger)';
+  const rows=(v.checks||[]).map(c=>`
+    <div class="frow">
+      <span class="fname">${esc(c.field)}</span>
+      <div>
+        <span>${esc(c.agent_value||'—')}</span>
+        ${c.corrected_value?`<div class="corrected">→ corrected: ${esc(c.corrected_value)}</div>`:''}
+        <div style="font-size:11px;color:var(--muted);margin-top:2px">${esc(c.reason||'')}</div>
+        ${c.source_url?`<a href="${esc(c.source_url)}" target="_blank" rel="noopener" class="elink">${esc(c.source_url)}</a>`:''}
+      </div>
+      <span style="color:${sc[c.status]||'var(--muted)'};font-weight:700;font-size:14px">${ic[c.status]||'?'}</span>
+    </div>`).join('');
+  const issues=(v.issues||[]).map(i=>`<div style="font-size:11px;color:var(--muted);padding:2px 0">• ${esc(i)}</div>`).join('');
+
+  $('resultCol').innerHTML = `
+    <div class="result-section">
+      <div class="result-header">Semantic verification
+        <span class="badge" style="background:${oc}22;color:${oc}">${esc(v.overall_status||'')}</span>
+      </div>
+      <div class="result-body">
+        ${rows}
+        ${issues?`<div style="margin-top:10px;padding-top:8px;border-top:1px solid var(--line)">${issues}</div>`:''}
+        <details><summary>View raw JSON</summary><pre>${esc(JSON.stringify(v,null,2))}</pre></details>
+      </div>
+    </div>`;
+}
+
+function renderDet(d) {
+  const pass=d.passes===true, sc=pass?'#10b981':'var(--danger)';
+  const errs=(d.errors||[]).map(e=>`<div style="font-size:12px;color:var(--danger);padding:2px 0">✕ ${esc(e)}</div>`).join('');
+  const warns=(d.warnings||[]).map(w=>`<div style="font-size:12px;color:var(--warn);padding:2px 0">⚠ ${esc(w)}</div>`).join('');
+  const urls=(d.url_checks||[]).map(u=>{const c=u.status==='reachable'?'#10b981':u.status==='dead'?'var(--danger)':'var(--warn)';return `<div style="font-size:10px;color:${c};padding:1px 0">${esc(u.status)} ${esc(u.url||'')}</div>`;}).join('');
+
+  $('resultCol').innerHTML = `
+    <div class="result-section">
+      <div class="result-header">Deterministic QA
+        <span class="badge" style="background:${sc}22;color:${sc}">${pass?'PASS':'HARD FAILURE'}</span>
+      </div>
+      <div class="result-body">
+        ${errs||'<div style="font-size:12px;color:#10b981">No structural errors.</div>'}
+        ${warns}
+        ${urls?`<details style="margin-top:6px"><summary>URL checks (${(d.url_checks||[]).length})</summary><div style="margin-top:6px">${urls}</div></details>`:''}
+        <details><summary>View raw JSON</summary><pre>${esc(JSON.stringify(d,null,2))}</pre></details>
+      </div>
+    </div>`;
+}
+
+function renderFinal(f) {
+  const bv=f.buildability?.verdict||'';
+  const bvc=bv==='ready'?'#10b981':bv==='ready_with_friction'?'var(--accent2)':bv==='blocked'?'var(--danger)':'var(--muted)';
+  const app=ST.selected||{app:f.app,category:f.category};
+  const rows=(f.comparison||[]).map(c=>{
+    const sc={supported:'#10b981',corrected:'var(--warn)',contradicted:'var(--danger)',not_checked:'var(--muted)'}[c.verified_status]||'var(--muted)';
+    const ic={supported:'✓',corrected:'⚠',contradicted:'✕',not_checked:'—'}[c.verified_status]||'—';
+    return `<tr>
+      <td style="color:var(--muted);text-transform:capitalize">${esc(c.field)}</td>
+      <td>${esc(c.first_pass_value||'—')}${c.corrected_value?`<div class="corrected" style="font-size:10px">→ ${esc(c.corrected_value)}</div>`:''}</td>
+      <td style="color:${sc};font-weight:700;text-align:center">${ic}</td>
+    </tr>`;
+  }).join('');
+
+  $('resultCol').innerHTML = `
+    <div class="final-wrap">
+      <div class="final-header">
+        <div class="final-app-row">
+          <div style="display:flex;align-items:center;gap:4px">${favEl(app,36,10)}</div>
+          <div>
+            <div class="final-name">${esc(f.app||'')}</div>
+            <div class="final-cat">${esc(f.category||'')}</div>
+          </div>
+        </div>
+        <div class="meta-pills">
+          <span class="meta-pill" style="border-color:${bvc};color:${bvc}">${esc(lbl(bv))}</span>
+          <span class="meta-pill">MCP: ${esc(lbl(f.mcp?.status||'—'))}</span>
+          <span class="meta-pill">${esc(lbl(f.credential_access?.classification||'—'))}</span>
+          <span class="meta-pill">API: ${esc((f.api?.types||[]).join('+')||'—')} · ${esc(f.api?.breadth||'—')}</span>
+        </div>
+      </div>
+      <div style="padding:16px 18px">
+        <table class="compare-tbl">
+          <thead><tr><th>Field</th><th>First pass</th><th style="text-align:center">Verified</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table>
+        ${f.buildability?.reason?`<div style="margin-top:12px;font-size:12px;color:var(--muted);padding-top:10px;border-top:1px solid var(--line)">${esc(f.buildability.reason)}</div>`:''}
+        <details style="margin-top:12px"><summary>View raw final JSON</summary><pre>${esc(JSON.stringify(f,null,2))}</pre></details>
+      </div>
+    </div>`;
+}
+
+// ── RESET ────────────────────────────────────────────────────
+function resetToPicker() {
+  clearTimeout(ST.poll);
+  ST.runId=null; ST.pollCount=0; ST.stageData={}; ST.selectedStep=null; ST.run=null;
+  $('pipelineView').style.display='none';
+  $('pickerView').style.display='';
+  $('runBtn').disabled = !ST.selected;
+}
+window.resetToPicker = resetToPicker;
+
+// ── filter wires ─────────────────────────────────────────────
+$('appSearch').addEventListener('input', renderList);
+$('catPicker').addEventListener('change', renderList);
+
+// ── boot ─────────────────────────────────────────────────────
+loadApps();
+checkServer();
+
+})();
+</script>
+</body>
+</html>

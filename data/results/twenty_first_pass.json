@@ -1,0 +1,56 @@
+{
+  "app": "Twenty",
+  "category": "CRM and Sales",
+  "description": "Open-source CRM platform providing extensible REST and GraphQL APIs for managing contacts, companies, opportunities, and custom objects.",
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "jwt",
+    "bearer_token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can self-host the open-source CRM or sign up for a free cloud tier, generating API keys and OAuth tokens directly from workspace settings."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "GraphQL",
+      "REST+GraphQL"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://docs.twenty.com/developers/extend/api"
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://github.com/cberkom/twenty-crm-mcp-server"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Twenty provides fully open-source code, self-serve free workspace creation, comprehensive REST and GraphQL APIs, API key/OAuth support, and available community MCP servers."
+  },
+  "evidence": [
+    {
+      "claim": "Twenty provides both REST and GraphQL APIs for managing CRM data.",
+      "url": "https://docs.twenty.com/developers/extend/api",
+      "source_type": "official_docs",
+      "excerpt": "Twenty provides both REST and GraphQL APIs for managing CRM data, both generated from your workspace schema."
+    },
+    {
+      "claim": "Twenty supports API keys, OAuth tokens, and JWTs for authentication via Bearer tokens.",
+      "url": "https://twentyhq-twenty.mintlify.app/developers/api/authentication",
+      "source_type": "official_docs",
+      "excerpt": "You can authenticate using API keys, OAuth tokens, or JWTs. For all methods, you must include your token in the Authorization header: Authorization: Bearer YOUR_TOKEN"
+    },
+    {
+      "claim": "Community-maintained MCP servers exist for Twenty CRM.",
+      "url": "https://github.com/cberkom/twenty-crm-mcp-server",
+      "source_type": "community_github",
+      "excerpt": "cberkom/twenty-crm-mcp-server: GraphQL-native, full CRUD for Twenty CRM."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "First-party documentation confirms comprehensive API support and self-serve credential generation."
+}

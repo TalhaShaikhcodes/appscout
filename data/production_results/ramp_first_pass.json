@@ -1,0 +1,51 @@
+{
+  "app": "Ramp",
+  "category": "Finance and Fintech",
+  "description": "Corporate card, expense management, bill pay, and financial automation platform providing a comprehensive REST API.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers with an active Ramp account and administrator permissions can create custom API applications directly from the Ramp dashboard under Settings > Developer without contacting sales or paying additional fees."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://docs.ramp.com/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://github.com/ramp-public/ramp-mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Ramp provides a well-documented REST API with broad resource coverage, self-serve developer access via the dashboard, robust OAuth2 authentication, and an official open-source MCP server."
+  },
+  "evidence": [
+    {
+      "claim": "Ramp uses OAuth 2.0 with client credentials or authorization code grants for API authentication.",
+      "url": "https://docs.ramp.com/llms-guides/authorization.txt",
+      "source_type": "official_docs",
+      "excerpt": "Ramp uses OAuth 2.0. To get an access token, POST to /developer/v1/token and authenticate with your client credentials via HTTP Basic Auth"
+    },
+    {
+      "claim": "Developers can create new apps and credentials directly from the Ramp dashboard.",
+      "url": "https://docs.ramp.com/llms-guides/getting-started.txt",
+      "source_type": "official_docs",
+      "excerpt": "To set up your credentials, navigate to Company or Settings, then Developer, and click Create New App."
+    },
+    {
+      "claim": "Ramp maintains an official open-source repository for their Model Context Protocol server.",
+      "url": "https://github.com/ramp-public/ramp-mcp",
+      "source_type": "official_github",
+      "excerpt": "Ramp maintains an official open-source repository for their Model Context Protocol server at https://github.com/ramp-public/ramp-mcp."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "All claims are verified via official Ramp developer documentation and the official ramp-public GitHub organization."
+}

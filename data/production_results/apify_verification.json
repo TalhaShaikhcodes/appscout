@@ -1,0 +1,52 @@
+{
+  "app": "Apify",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Apify API requests are authenticated using a personal API token passed via the Authorization: Bearer header or as a query parameter.",
+      "agent_value": "token",
+      "status": "supported",
+      "reason": "Official documentation confirms that API requests are authenticated using an API token sent via the Authorization: Bearer header or query parameter.",
+      "source_url": "https://docs.apify.com/integrations/api",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Apify offers a free tier providing monthly credits with no credit card required, allowing developers to obtain usable credentials instantly.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official pricing and console documentation confirm a self-serve free plan with no credit card required and instant API token retrieval.",
+      "source_url": "https://apify.com/pricing",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Apify provides a REST API and official SDK clients with broad coverage.",
+      "agent_value": "REST, SDK",
+      "status": "supported",
+      "reason": "Official documentation confirms a comprehensive REST API and official JavaScript/Python SDK clients.",
+      "source_url": "https://docs.apify.com/integrations/api",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Apify provides an official MCP server enabling AI agents to interact with the platform.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official documentation and the vendor-maintained GitHub repository confirm an official MCP server implementation.",
+      "source_url": "https://docs.apify.com/platform/integrations/mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Apify provides a comprehensive REST API and official SDKs, self-serve free developer access with an API token, and official MCP server integration, making it exceptionally well-suited for AI agent toolkits.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying factors (authentication, credential access, API breadth, and official MCP status) are fully supported and verified.",
+      "source_url": "https://docs.apify.com/platform/integrations/mcp",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

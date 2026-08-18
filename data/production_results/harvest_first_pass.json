@@ -1,0 +1,46 @@
+{
+  "app": "Harvest",
+  "category": "Productivity and Project Management",
+  "description": "Cloud-based time tracking, expense tracking, and invoicing software featuring a well-structured REST API v2.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_trial",
+    "details": "Developers can sign up for a free trial to access accounts, generate personal access tokens, or register OAuth 2.0 applications without contacting sales."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://help.getharvest.com/api-v2/"
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://github.com/ianaleck/harvest-mcp-server"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Harvest provides a stable REST API v2, self-service personal access tokens and OAuth 2.0 authentication, broad coverage for time tracking and project management resources, and community MCP integrations."
+  },
+  "evidence": [
+    {
+      "claim": "Harvest API v2 supports both Personal Access Tokens and OAuth 2.0 authentication.",
+      "url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+      "source_type": "official_docs",
+      "excerpt": "Harvest API v2 supports two authentication methods: Personal Access Tokens for individual use and OAuth 2.0 for third-party integrations."
+    },
+    {
+      "claim": "Community-maintained MCP servers exist for Harvest integration.",
+      "url": "https://github.com/ianaleck/harvest-mcp-server",
+      "source_type": "community_github",
+      "excerpt": "ianaleck/harvest-mcp-server"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Harvest API v2 is robust, extensively documented, and easily accessible via self-service trial accounts with standard token and OAuth options."
+}

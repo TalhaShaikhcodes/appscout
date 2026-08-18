@@ -1,0 +1,55 @@
+{
+  "app": "Help Scout",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "The Help Scout Inbox API 2.0 uses OAuth 2.0 for authentication.",
+      "agent_value": "[\"oauth2\", \"api_key\"]",
+      "status": "contradicted",
+      "reason": "Official documentation explicitly specifies OAuth 2.0 (Authorization Code and Client Credentials flows) as the authorization mechanism for the Help Scout Mailbox API, but does not provide static API keys as an auth method.",
+      "source_url": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+      "corrected_value": "oauth2"
+    },
+    {
+      "field": "credential_access",
+      "claim": "Help Scout does not provide API or integration access on its Free plan.",
+      "agent_value": "{\"classification\": \"paid_required\", \"details\": \"Help Scout requires a paid subscription plan for full API access and custom app/integration registration (Free plans do not include API access).\"}",
+      "status": "supported",
+      "reason": "Official support documentation confirms that API access is restricted to paid plans and is not available on the Free plan.",
+      "source_url": "http://docs.helpscout.net/article/1140-help-desk-api",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Help Scout exposes well-documented REST endpoints (Inbox API 2.0 and Docs API) with broad breadth.",
+      "agent_value": "{\"types\": [\"REST\"], \"breadth\": \"broad\", \"documentation_url\": \"https://developer.helpscout.com/\"}",
+      "status": "supported",
+      "reason": "Official developer documentation covers comprehensive REST endpoints for Inbox API 2.0 and Docs API, supporting broad programmatic management of conversations, customers, organizations, and docs.",
+      "source_url": "https://developer.helpscout.com/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Community MCP servers exist for Help Scout, such as drewburchfield/help-scout-mcp-server.",
+      "agent_value": "{\"status\": \"community\", \"official\": false, \"url\": \"https://github.com/drewburchfield/help-scout-mcp-server\"}",
+      "status": "supported",
+      "reason": "The repository is verified as a community-maintained open-source MCP server implementation and is correctly classified as community status.",
+      "source_url": "https://github.com/drewburchfield/help-scout-mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Help Scout provides robust REST APIs and OAuth2 support, but requires a paid subscription plan to enable API and app integrations.",
+      "agent_value": "{\"verdict\": \"ready_with_friction\", \"blocker\": null, \"reason\": \"Help Scout provides robust REST APIs (Inbox API v2 and Docs API) and OAuth2 / API key support, but requires a paid subscription plan to enable API and app integrations.\"}",
+      "status": "contradicted",
+      "reason": "The buildability reason correctly identifies the API breadth and paid subscription requirement, but incorrectly references API key support along with OAuth2 when only OAuth2 is supported.",
+      "source_url": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+      "corrected_value": "ready_with_friction"
+    }
+  ],
+  "issues": [
+    "Authentication methods in the research record incorrectly listed api_key alongside oauth2; official docs only document OAuth 2.0.",
+    "Buildability reason incorrectly referenced api_key support."
+  ]
+}

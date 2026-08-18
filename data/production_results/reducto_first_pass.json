@@ -1,0 +1,46 @@
+{
+  "app": "Reducto",
+  "category": "AI, Research and Media-native",
+  "description": "Document parsing, extraction, and chunking platform optimized for LLMs and AI agent workflows.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can obtain API keys instantly on a self-serve basis via the Reducto Studio dashboard without paying or contacting sales."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "medium",
+    "documentation_url": "https://docs.reducto.ai/"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Reducto provides a well-documented REST API and SDKs with instant self-serve API key generation and straightforward authentication, making it fully ready for agent toolkit integration."
+  },
+  "evidence": [
+    {
+      "claim": "Reducto provides self-serve API key management through its Studio platform.",
+      "url": "https://docs.reducto.ai/studio-account",
+      "source_type": "official_docs",
+      "excerpt": "To obtain an authentication key, log in to your account at studio.reducto.ai and navigate to the API Keys section in the sidebar."
+    },
+    {
+      "claim": "Reducto API requests authenticate using a Bearer token in the request header.",
+      "url": "https://docs.reducto.ai/studio-account",
+      "source_type": "official_docs",
+      "excerpt": "Authorization: Bearer YOUR_API_KEY"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "First-party documentation from docs.reducto.ai confirms self-serve API key access and REST/SDK usage."
+}

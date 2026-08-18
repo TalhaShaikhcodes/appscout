@@ -1,0 +1,52 @@
+{
+  "app": "Zendesk",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Zendesk supports OAuth for API authentication and API tokens using Basic auth.",
+      "agent_value": "oauth2, token",
+      "status": "supported",
+      "reason": "Official documentation explicitly states Zendesk supports OAuth access tokens (recommended) and API tokens (using Basic authentication with email/token).",
+      "source_url": "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Zendesk offers a free 14-day trial account for development, which can be converted to a sponsored account.",
+      "agent_value": "self_serve_trial",
+      "status": "supported",
+      "reason": "Official documentation details free 14-day trial accounts available for developers, with the option to request a sponsored developer/partner account for longer-term development.",
+      "source_url": "https://developer.zendesk.com/documentation/api-basics/getting-started/getting-a-trial-or-sponsored-account-for-development/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Zendesk provides a broad REST API covering tickets, users, organizations, search, and more.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Official API Reference confirms a comprehensive REST API covering ticketing, help center, AI agents, messaging, voice, custom data, and CRM.",
+      "source_url": "https://developer.zendesk.com/api-reference/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Community-maintained MCP servers exist for Zendesk, such as markusvankempen/zendesk-mcp.",
+      "agent_value": "community",
+      "status": "supported",
+      "reason": "GitHub repository markusvankempen/zendesk-mcp provides community-maintained TypeScript and Python MCP server implementations for Zendesk.",
+      "source_url": "https://github.com/markusvankempen/zendesk-mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Fully functional and comprehensive REST API with OAuth2 and token auth, but requires a paid subscription or trial account (no free API-only tier).",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The verified authentication methods, developer-accessible trial/sponsored accounts, and extensive REST API breadth make Zendesk ready with minor friction due to the lack of an always-free production API tier.",
+      "source_url": "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

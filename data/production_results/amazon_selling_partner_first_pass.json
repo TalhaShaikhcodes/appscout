@@ -1,0 +1,46 @@
+{
+  "app": "Amazon Selling Partner",
+  "category": "Ecommerce",
+  "description": "Amazon Selling Partner API (SP-API) provides comprehensive REST endpoints for managing orders, listings, inventories, fulfillment, and reports on Amazon.",
+  "auth_methods": [
+    "oauth2",
+    "other"
+  ],
+  "credential_access": {
+    "classification": "admin_approval",
+    "details": "Accessing the Amazon Selling Partner API requires a professional Seller account, application registration in Seller Central, and rigorous security/admin approval before production credentials are issued."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer-docs.amazon.com/sp-api/docs/authorization-from-vendor-or-seller"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Technically buildable with broad REST APIs and Login with Amazon (LWA) OAuth 2.0, but has significant onboarding friction due to strict role-based access controls, AWS IAM signature requirements, and mandatory developer profile/app approval processes."
+  },
+  "evidence": [
+    {
+      "claim": "Amazon SP-API uses Login with Amazon (LWA) OAuth 2.0 alongside AWS IAM SigV4 signing for request authentication.",
+      "url": "https://developer-docs.amazon.com/sp-api/docs/connecting-to-the-selling-partner-api",
+      "source_type": "official_docs",
+      "excerpt": "Connecting to the Selling Partner API"
+    },
+    {
+      "claim": "Developing on SP-API requires a professional seller account and registration approval in Seller Central.",
+      "url": "https://developer-docs.amazon.com/sp-api/docs/registering-as-a-developer",
+      "source_type": "official_docs",
+      "excerpt": "Registering as a developer"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Amazon SP-API has extremely broad REST endpoints and official documentation, but requires rigorous approval and dual OAuth/IAM authentication."
+}

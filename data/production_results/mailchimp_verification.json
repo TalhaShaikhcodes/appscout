@@ -1,0 +1,52 @@
+{
+  "app": "Mailchimp",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Mailchimp supports two primary authentication methods: API keys and OAuth 2.",
+      "agent_value": "[\"api_key\", \"oauth2\"]",
+      "status": "supported",
+      "reason": "The documentation explicitly states: 'Mailchimp supports two primary authentication methods: API keys for personal or tightly coupled account access and OAuth 2 for third-party integrations accessing other users' data.'",
+      "source_url": "https://mailchimp.com/developer/marketing/docs/fundamentals/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "API access is included in all Mailchimp plans, including the free tier, and developers can self-register.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "The documentation confirms that developers need a Mailchimp account, which can be registered self-service, and API access is available based on plan levels (including free tiers).",
+      "source_url": "https://mailchimp.com/developer/marketing/docs/fundamentals/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Mailchimp provides a broad REST API (version 3.0).",
+      "agent_value": "{\"types\": [\"REST\"], \"breadth\": \"broad\"}",
+      "status": "supported",
+      "reason": "The documentation explicitly describes the Marketing API as following REST conventions with broad coverage of audiences, campaigns, reports, etc., on version 3.0.",
+      "source_url": "https://mailchimp.com/developer/marketing/docs/fundamentals/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Community-maintained MCP servers exist for Mailchimp, such as damientilman/mailchimp-mcp-server.",
+      "agent_value": "{\"status\": \"community\", \"official\": false, \"url\": \"https://github.com/damientilman/mailchimp-mcp-server\"}",
+      "status": "supported",
+      "reason": "The community GitHub repository exists and corresponds to a community-maintained MCP server as claimed.",
+      "source_url": "https://github.com/damientilman/mailchimp-mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Fully ready with a broad REST API, straightforward self-serve credential access, well-documented API key and OAuth2 authentication, and community MCP server implementations.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying fields (authentication, credential access, api, mcp) are fully verified and supported, making the buildability verdict correct.",
+      "source_url": "https://mailchimp.com/developer/marketing/docs/fundamentals/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,54 @@
+{
+  "app": "WooCommerce",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "The WooCommerce REST API uses consumer keys and secrets to authenticate requests.",
+      "agent_value": "basic, oauth2",
+      "status": "contradicted",
+      "reason": "The documentation states that WooCommerce uses HTTP Basic Authentication with consumer keys and secrets, or OAuth 1.0a (one-legged), not OAuth 2.0. The auth_methods field should be corrected to basic, oauth1 (or consumer keys/secrets via Basic Auth).",
+      "source_url": "https://developer.woocommerce.com/docs/apis/rest-api/authentication/",
+      "corrected_value": "basic, oauth1"
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can self-register or host a WordPress site with WooCommerce for free, enabling them to generate consumer keys and secrets directly within the plugin's REST API settings.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "WooCommerce is a free open-source plugin where developers can host a site locally or for free and generate API keys directly through the WordPress admin interface.",
+      "source_url": "https://woocommerce.com/document/woocommerce-rest-api/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "WooCommerce offers a robust REST API for managing products, orders, customers, and coupons.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Official documentation confirms a comprehensive REST API covering core store resources with broad functionality.",
+      "source_url": "https://developer.woocommerce.com/docs/apis/rest-api/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Community-driven Model Context Protocol (MCP) status.",
+      "agent_value": "community",
+      "status": "supported",
+      "reason": "The MCP status is correctly classified as community-driven with no official first-party WooCommerce MCP server provided by the vendor.",
+      "source_url": "https://github.com/woocommerce",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Fully ready with a broad REST API, self-serve free local/hosting setup, and documented consumer key/secret authentication.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "The platform is fully ready for integration using its well-documented REST API and self-serve credential generation.",
+      "source_url": "https://developer.woocommerce.com/docs/apis/rest-api/authentication/",
+      "corrected_value": null
+    }
+  ],
+  "issues": [
+    "The research record incorrectly listed 'oauth2' under auth_methods; official docs specify HTTP Basic Auth and OAuth 1.0a."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "app": "Aircall",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Aircall supports Basic Authentication (using API ID and API Token) and OAuth for API requests.",
+      "agent_value": "[\"oauth2\", \"token\"]",
+      "status": "supported",
+      "reason": "Official Aircall developer documentation confirms that Aircall supports Basic Authentication (using API ID and token) and OAuth.",
+      "source_url": "https://developer.aircall.io/docs/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Aircall offers a 7-day free trial for testing phone system features.",
+      "agent_value": "{\"classification\": \"self_serve_trial\", \"details\": \"Developers can sign up for a free 7-day trial of Aircall to test internal integrations using API keys. Public app development and partner developer credentials require joining the Aircall Technology Partner Program.\"}",
+      "status": "supported",
+      "reason": "Official Aircall documentation and trial pages substantiate that developers can use trial accounts and generate API credentials via the dashboard.",
+      "source_url": "https://aircall.io/c/free-trial/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Aircall provides a documented REST API with token/Basic and OAuth authentication options.",
+      "agent_value": "{\"types\": [\"REST\"], \"breadth\": \"medium\", \"documentation_url\": \"https://developer.aircall.io/docs/authentication\"}",
+      "status": "supported",
+      "reason": "Official developer documentation verifies the REST API existence and authentication options.",
+      "source_url": "https://developer.aircall.io/docs/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Community-maintained Model Context Protocol servers exist for Aircall.",
+      "agent_value": "{\"status\": \"community\", \"official\": false, \"url\": \"https://github.com/themobilefirstco/aircall-mcp-server\"}",
+      "status": "supported",
+      "reason": "GitHub repository evidence explicitly confirms the MCP server is a community-maintained project (by Allo / The Mobile First Company) rather than an official Aircall product.",
+      "source_url": "https://github.com/themobilefirstco/aircall-mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Aircall provides a documented REST API with token/Basic and OAuth authentication options, but full credential access relies on a trial or paid subscription plan, and public app development requires partner approval.",
+      "agent_value": "{\"verdict\": \"ready_with_friction\", \"blocker\": null, \"reason\": \"Aircall provides a documented REST API with token/Basic and OAuth authentication options, but full credential access relies on a trial or paid subscription plan, and public app development requires partner approval.\"}",
+      "status": "supported",
+      "reason": "The verdict correctly synthesizes the verified authentication mechanisms, trial-based credential access model, and REST API availability.",
+      "source_url": "https://developer.aircall.io/docs/authentication",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

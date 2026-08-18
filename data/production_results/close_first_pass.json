@@ -1,0 +1,46 @@
+{
+  "app": "Close",
+  "category": "CRM and Sales",
+  "description": "Close is a sales CRM platform designed for inside sales teams, featuring built-in calling, email automation, SMS, and a robust REST API.",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "self_serve_trial",
+    "details": "Developers can sign up for a 14-day free trial without a credit card to obtain API keys or OAuth credentials, after which a paid plan is required for continued API access."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer.close.com/api/overview"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Close provides a robust REST API and self-serve trial credentials with straightforward API key (HTTP Basic) authentication, but requires a paid subscription for production access."
+  },
+  "evidence": [
+    {
+      "claim": "Close API authentication using API keys is performed via HTTP Basic Auth.",
+      "url": "https://developer.close.com/api/overview",
+      "source_type": "official_docs",
+      "excerpt": "Close API authentication using API keys is performed via HTTP Basic Auth. To authenticate, provide your API key as the username and leave the password field empty."
+    },
+    {
+      "claim": "Close CRM provides a 14-day free trial that includes full access to their API.",
+      "url": "https://close.com/crm-trial",
+      "source_type": "official_docs",
+      "excerpt": "Close CRM provides a 14-day free trial that includes full access to their API."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Close offers an extensive REST API with HTTP Basic authentication via API keys, though long-term access requires a paid subscription."
+}

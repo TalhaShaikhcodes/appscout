@@ -1,0 +1,52 @@
+{
+  "app": "Lark",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Lark uses app and tenant access tokens passed via Bearer headers for API authentication.",
+      "agent_value": "oauth2, token",
+      "status": "supported",
+      "reason": "Lark uses OAuth 2.0 based custom access tokens (tenant_access_token / user_access_token) passed in the Authorization header.",
+      "source_url": "https://open.larksuite.com/document/server-docs/api-call-guide/calling-process/get-access-token",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Lark account and create custom apps via the Lark Open Platform developer console to obtain app ID and app secret credentials without payment or sales approval.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Developers can create self-built custom apps for free via the Lark Developer Console after registering a Lark organization account.",
+      "source_url": "https://open.larksuite.com/document/home/introduction-to-custom-app-development/self-built-application-development-process",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Lark provides a robust, broad REST Open API.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Lark provides an extensive REST API covering messaging, calendars, Base apps, docs, etc.",
+      "source_url": "https://open.larksuite.com/document/server-docs/getting-started/getting-started",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Lark provides official Model Context Protocol (MCP) integration documentation.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official Lark Open Platform provides the OpenAPI MCP Tool documentation supporting standard integration with AI agents.",
+      "source_url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/mcp_introduction",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Lark provides a robust, broad REST Open API and official MCP integration documentation, but requires a token exchange flow (tenant_access_token / app_access_token) which introduces minor implementation friction.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "All checks are fully supported by the official documentation, confirming that integration is feasible with minor implementation friction due to token exchange.",
+      "source_url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/mcp_introduction",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,52 @@
+{
+  "app": "Binance",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Binance API requires an API key in the header and a cryptographic signature for authenticated endpoints.",
+      "agent_value": "api_key",
+      "status": "supported",
+      "reason": "Official documentation confirms that API keys are passed via the X-MBX-APIKEY header and SIGNED endpoints require cryptographic signatures (HMAC, RSA, or Ed25519).",
+      "source_url": "https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Users can generate API keys directly through their Binance account dashboard for testnet or live trading without requiring sales contact or payment.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official documentation confirms that API keys can be created directly through the API Management page of a Binance account without requiring payment or sales contact.",
+      "source_url": "https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Binance provides extensive REST APIs with broad coverage.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "The developer documentation and API reference confirm comprehensive REST API endpoints covering spot, margin, futures, wallet, and market data.",
+      "source_url": "https://developers.binance.com/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Community-maintained MCP servers exist for Binance integration.",
+      "agent_value": "community",
+      "status": "supported",
+      "reason": "The GitHub repository nirholas/Binance-MCP is a community-maintained project providing MCP tools for the Binance API.",
+      "source_url": "https://github.com/nirholas/Binance-MCP",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Binance provides ready buildability via extensive REST APIs and self-service keys, though cryptographic signatures add friction.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components\u2014authentication, self-serve credentials, and well-documented public REST APIs\u2014are fully verified and ready for implementation.",
+      "source_url": "https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

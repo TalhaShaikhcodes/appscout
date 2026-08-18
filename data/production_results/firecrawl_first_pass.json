@@ -1,0 +1,52 @@
+{
+  "app": "Firecrawl",
+  "category": "Data, SEO and Scraping",
+  "description": "API-first web scraping and crawling tool that turns entire websites into clean markdown or structured data for LLMs and AI agents.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free account without a credit card to immediately obtain an API key with monthly free credits."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "medium",
+    "documentation_url": "https://docs.firecrawl.dev/api-reference/introduction"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://docs.firecrawl.dev/mcp-server/connect"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Firecrawl offers a well-documented REST API and official SDKs, self-serve free developer access via API key, and official MCP support, making it fully ready for AI-agent toolkit integration."
+  },
+  "evidence": [
+    {
+      "claim": "Firecrawl API requests are authenticated using an API key passed via the Authorization: Bearer header.",
+      "url": "https://docs.firecrawl.dev/api-reference/introduction",
+      "source_type": "official_docs",
+      "excerpt": "Authenticate your requests by including your API key in the Authorization header as a Bearer token."
+    },
+    {
+      "claim": "Developers can sign up for a free Firecrawl plan without a credit card to obtain an API key.",
+      "url": "https://www.firecrawl.dev/pricing.md",
+      "source_type": "official_docs",
+      "excerpt": "The free plan provides monthly credits without requiring a credit card."
+    },
+    {
+      "claim": "Firecrawl provides an official Model Context Protocol (MCP) server for connecting AI agents.",
+      "url": "https://docs.firecrawl.dev/mcp-server/connect",
+      "source_type": "official_docs",
+      "excerpt": "Connect to the Firecrawl MCP server using your API key or OAuth."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "All claims are verified directly from official Firecrawl developer documentation and pricing pages."
+}

@@ -1,0 +1,52 @@
+{
+  "app": "Netlify",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Netlify API authentication uses OAuth 2.0 or personal access tokens passed in the Authorization header as a Bearer token.",
+      "agent_value": "['oauth2', 'token']",
+      "status": "supported",
+      "reason": "The official documentation directly confirms that Netlify supports OAuth2 and personal access tokens passed in the Authorization header as a Bearer token.",
+      "source_url": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Netlify account and generate personal access tokens or OAuth credentials instantly from the user settings without payment or approval.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Netlify offers self-serve free developer tier access with instant token generation from account settings.",
+      "source_url": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Netlify provides a comprehensive REST API with broad platform breadth.",
+      "agent_value": "{'types': ['REST'], 'breadth': 'broad', 'documentation_url': 'https://open-api.netlify.com/'}",
+      "status": "supported",
+      "reason": "The official documentation and OpenAPI reference confirm a broad REST API covering sites, deploys, builds, functions, DNS, and more.",
+      "source_url": "https://open-api.netlify.com/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Netlify maintains an official MCP server for deploying and managing sites via AI tools.",
+      "agent_value": "{'status': 'official', 'official': true, 'url': 'https://docs.netlify.com/build/build-with-ai/netlify-mcp-server/'}",
+      "status": "supported",
+      "reason": "The official documentation and official GitHub repository (netlify/netlify-mcp) confirm an official MCP server provided by Netlify.",
+      "source_url": "https://docs.netlify.com/build/build-with-ai/netlify-mcp-server/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Netlify offers a comprehensive REST API, OAuth and token authentication, self-serve free developer access, and an official MCP server, making it fully ready for AI-agent toolkits.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying claims regarding authentication, credential access, API breadth, and official MCP support are fully verified and supported by official documentation.",
+      "source_url": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

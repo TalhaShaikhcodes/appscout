@@ -1,0 +1,47 @@
+{
+  "app": "Twilio",
+  "category": "Communications and Messaging",
+  "description": "A cloud communications platform that provides APIs for SMS, voice, video, and email communications.",
+  "auth_methods": [
+    "basic",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_trial",
+    "details": "Developers can sign up for a free trial account on Twilio to obtain an Account SID, Auth Token, and API keys without immediate payment or sales contact, though trial accounts have restrictions on recipients and features until upgraded."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://www.twilio.com/docs/usage/requests-to-twilio"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://github.com/twilio-labs/mcp"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Twilio has a mature, broad REST API and official MCP implementation, but trial accounts have messaging restrictions (e.g. verified numbers only) and require upgrading with a payment method for full production capabilities."
+  },
+  "evidence": [
+    {
+      "claim": "Twilio authenticates API requests with HTTP Basic Authentication using API Keys or Account SID / Auth Token.",
+      "url": "https://www.twilio.com/docs/usage/requests-to-twilio",
+      "source_type": "official_docs",
+      "excerpt": "Twilio uses HTTP Basic authentication to secure your requests. To authenticate, use your Account SID as the username and your Auth Token as the password, or use API Keys."
+    },
+    {
+      "claim": "Twilio Labs maintains an official Model Context Protocol (MCP) server repository.",
+      "url": "https://github.com/twilio-labs/mcp",
+      "source_type": "official_github",
+      "excerpt": "Model Context Protocol (MCP) servers for Twilio."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Twilio offers comprehensive REST APIs and official toolkits/MCP servers under twilio-labs. Trial accounts provide self-serve access with standard carrier/telephony restrictions until upgraded."
+}

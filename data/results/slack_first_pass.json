@@ -1,0 +1,53 @@
+{
+  "app": "Slack",
+  "category": "Communications and Messaging",
+  "description": "Enterprise communication platform providing comprehensive Web APIs, Events API, and SDKs for messaging, user management, and collaboration.",
+  "auth_methods": [
+    "oauth2",
+    "bearer_token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can create a free Slack account, create apps on api.slack.com, and obtain bot or user tokens without payment or sales approval."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://docs.slack.dev/apis/web-api/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://www.npmjs.com/package/@modelcontextprotocol/server-slack"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Slack provides an extremely rich and well-documented Web API, self-serve free app creation, OAuth2 and token authentication, and official MCP support."
+  },
+  "evidence": [
+    {
+      "claim": "Slack apps use OAuth 2.0 to authenticate and obtain access tokens.",
+      "url": "http://docs.slack.dev/authentication/installing-with-oauth",
+      "source_type": "official_docs",
+      "excerpt": "Slack apps use OAuth 2.0 to authenticate and obtain access tokens. The installation process involves redirecting users to https://slack.com/oauth/v2/authorize..."
+    },
+    {
+      "claim": "Slack Web API provides broad coverage for communication and messaging.",
+      "url": "https://docs.slack.dev/apis/web-api/",
+      "source_type": "official_docs",
+      "excerpt": "Slack Web API documentation and guides for developers."
+    },
+    {
+      "claim": "An official MCP server for Slack is available via npm and Model Context Protocol repositories.",
+      "url": "https://www.npmjs.com/package/@modelcontextprotocol/server-slack",
+      "source_type": "official_github",
+      "excerpt": "The official MCP server for Slack is maintained by Anthropic and is available as an npm package."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Well-established developer ecosystem with first-party documentation and official MCP servers."
+}

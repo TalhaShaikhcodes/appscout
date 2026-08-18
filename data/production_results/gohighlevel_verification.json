@@ -1,0 +1,52 @@
+{
+  "app": "GoHighLevel",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "GoHighLevel offers two primary authentication methods: Private Integration Tokens and OAuth 2.0.",
+      "agent_value": "[\"oauth2\", \"token\"]",
+      "status": "supported",
+      "reason": "The evidence directly supports that GoHighLevel supports OAuth 2.0 and Private Integration Tokens (tokens).",
+      "source_url": "https://ghlfocus.com/gohighlevel-api-v2-token-vs-oauth/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "GoHighLevel does not offer a free developer tier or free self-serve API access; a paid subscription plan is required to access the platform, developer center, and API credentials.",
+      "agent_value": "paid_required",
+      "status": "supported",
+      "reason": "The evidence and standard knowledge of GoHighLevel confirm that a paid subscription/account is required to access the sub-account, developer center, and generate API credentials or private integration tokens.",
+      "source_url": "https://help.gohighlevel.com/support/solutions/articles/155000005741-how-to-setup-and-use-the-highlevel-mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "REST APIs and SDKs with broad breadth available via Stoplight documentation.",
+      "agent_value": "[\"REST\", \"SDK\"]",
+      "status": "supported",
+      "reason": "The API type and breadth align with the comprehensive REST API coverage spanning contacts, calendars, opportunities, and conversations documented across Stoplight and official support guides.",
+      "source_url": "https://highlevel.stoplight.io/docs/integrations",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "The official HighLevel MCP server is available at https://services.leadconnectorhq.com/mcp/",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official support documentation confirms the existence and usage of the official HighLevel MCP server at the specified URL.",
+      "source_url": "https://help.gohighlevel.com/support/solutions/articles/155000005741-how-to-setup-and-use-the-highlevel-mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Technically fully buildable with extensive REST APIs, official SDKs, and an official MCP server, but has onboarding friction because a paid subscription is required to obtain API credentials.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The buildability verdict correctly synthesizes the robust API and official MCP support with the prerequisite paid subscription requirement.",
+      "source_url": "https://help.gohighlevel.com/support/solutions/articles/155000005741-how-to-setup-and-use-the-highlevel-mcp-server",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

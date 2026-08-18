@@ -1,0 +1,46 @@
+{
+  "app": "Pumble",
+  "category": "Communications and Messaging",
+  "description": "A team communication and chat app by Cake.com providing team messaging, file sharing, and developer APIs.",
+  "auth_methods": [
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Pumble account and obtain API tokens and app keys via the Pumble workspace settings without payment or vendor sales approval."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "medium",
+    "documentation_url": "https://docs.pumble.com/#description/api-endpoints-usage"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://pumble.com/help/integrations/automation-workflow-integrations/how-to-use-the-pumble-mcp-server/"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Pumble offers a documented REST API, self-serve token credentials, and an official Model Context Protocol (MCP) server, making it fully ready for AI-agent toolkit integration."
+  },
+  "evidence": [
+    {
+      "claim": "Pumble API requests require tokens passed via custom headers.",
+      "url": "https://docs.pumble.com/#description/api-endpoints-usage",
+      "source_type": "official_docs",
+      "excerpt": "Pumble API requires authorization headers such as token and x-app-token."
+    },
+    {
+      "claim": "Pumble provides an official MCP server guide for connecting AI agents.",
+      "url": "https://pumble.com/help/integrations/automation-workflow-integrations/how-to-use-the-pumble-mcp-server/",
+      "source_type": "official_docs",
+      "excerpt": "How to use the Pumble MCP server - Pumble Help"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Pumble provides clear API reference documentation, self-serve workspace tokens, and official MCP support."
+}

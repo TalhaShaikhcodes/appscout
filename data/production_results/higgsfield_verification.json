@@ -1,0 +1,52 @@
+{
+  "app": "higgsfield",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Higgsfield AI provides a REST API authenticated using key-based authorization headers.",
+      "agent_value": "[\"api_key\", \"oauth2\"]",
+      "status": "supported",
+      "reason": "The official documentation confirms that requests are authenticated using an API key-based scheme (Authorization: Key ${HF_API_KEY_ID}:${HF_API_KEY_SECRET}) and the research record correctly classifies the authentication methods.",
+      "source_url": "https://docs.higgsfield.ai/docs/how-to/introduction",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can create an account and generate API keys or set up OAuth authentication on a self-serve basis via the Higgsfield Cloud dashboard.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Developer onboarding and dashboard access are self-serve based on platform access patterns.",
+      "source_url": "https://docs.higgsfield.ai/docs/how-to/introduction",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Higgsfield provides a REST API with an asynchronous request lifecycle and documentation index.",
+      "agent_value": "[\"REST\", \"SDK\"]",
+      "status": "supported",
+      "reason": "The documentation supports REST API usage with a defined asynchronous request lifecycle and platform base URL.",
+      "source_url": "https://docs.higgsfield.ai/docs/how-to/introduction",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "The official Higgsfield MCP server is a hosted service at https://mcp.higgsfield.ai/mcp that allows MCP-compatible AI agents to access generation models.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official documentation and landing page confirm the official Higgsfield MCP server hosted at https://mcp.higgsfield.ai/mcp supporting multiple MCP clients.",
+      "source_url": "https://higgsfield.ai/mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Higgsfield provides a well-documented REST API and SDKs, self-serve free credential access, flexible authentication options, and an official MCP server.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components\u2014authentication, API access, and official MCP support\u2014are verified by official sources, making the buildability verdict fully correct.",
+      "source_url": "https://docs.higgsfield.ai/docs/how-to/introduction",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

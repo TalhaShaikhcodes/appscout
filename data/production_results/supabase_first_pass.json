@@ -1,0 +1,49 @@
+{
+  "app": "Supabase",
+  "category": "Developer, Infra and Data platforms",
+  "description": "Open-source Firebase alternative providing Postgres databases, authentication, instant APIs, edge functions, and storage.",
+  "auth_methods": [
+    "api_key",
+    "jwt",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Supabase account and obtain project API keys (anon/service_role) and JWTs instantly without cost or approval."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "GraphQL",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://supabase.com/docs"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://supabase.com/docs/guides/ai-tools/mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Supabase provides comprehensive REST and GraphQL APIs via auto-generated PostgREST, self-serve free credential access, API key/JWT authentication, and an official MCP server, making it fully ready for AI-agent toolkits."
+  },
+  "evidence": [
+    {
+      "claim": "Supabase API requests authenticate using project API keys (anon or service_role) or JWT tokens.",
+      "url": "https://supabase.com/docs/guides/getting-started/api-keys",
+      "source_type": "official_docs",
+      "excerpt": "Supabase projects come with anon and service_role API keys as well as JWT authentication."
+    },
+    {
+      "claim": "Supabase provides an official Model Context Protocol (MCP) server for connecting AI tools to databases and projects.",
+      "url": "https://supabase.com/docs/guides/ai-tools/mcp",
+      "source_type": "official_docs",
+      "excerpt": "The Supabase MCP server allows AI tools to inspect databases, run queries, and manage projects."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Supabase offers robust official documentation, self-serve free project creation, and official MCP support."
+}

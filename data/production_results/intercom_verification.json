@@ -1,0 +1,52 @@
+{
+  "app": "Intercom",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Intercom REST API supports OAuth and Access Tokens for authentication.",
+      "agent_value": "oauth2, token",
+      "status": "supported",
+      "reason": "Official documentation confirms that Intercom REST API supports Access Tokens for private apps and OAuth for public apps.",
+      "source_url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can create free developer workspaces to build and test applications without being a paid customer.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official setup documentation confirms that development workspaces are free and intended for development purposes only without requiring paid customer status.",
+      "source_url": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Intercom provides a broad REST API covering contacts, conversations, messages, and articles.",
+      "agent_value": "REST, broad",
+      "status": "supported",
+      "reason": "Official API documentation confirms the REST API and comprehensive OpenAPI description covering extensive platform resources.",
+      "source_url": "https://developers.intercom.com/docs/references/rest-api/api.intercom.io",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Intercom provides an official Model Context Protocol (MCP) server for AI agent integrations.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official documentation confirms that Intercom hosts an official remote Model Context Protocol (MCP) server supporting US and EU workspaces.",
+      "source_url": "https://developers.intercom.com/docs/guides/mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Intercom provides a robust REST API, official MCP support, free developer workspaces, and simple OAuth/Token authentication.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components\u2014authentication, free developer access, REST API breadth, and official MCP support\u2014are fully verified by official documentation.",
+      "source_url": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

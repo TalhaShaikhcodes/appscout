@@ -1,0 +1,46 @@
+{
+  "app": "ClickUp",
+  "category": "Productivity and Project Management",
+  "description": "A cloud-based collaboration and project management tool that provides a broad REST API for managing tasks, lists, spaces, and custom fields.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free ClickUp account and generate personal API tokens or configure OAuth 2.0 applications directly in the platform settings without contacting sales."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://clickup.com/api"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://help.clickup.com/hc/en-us/articles/33335772678423-What-is-ClickUp-MCP"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "ClickUp provides a well-documented REST API with self-serve token/OAuth credential creation, comprehensive documentation, and an official hosted Model Context Protocol (MCP) server."
+  },
+  "evidence": [
+    {
+      "claim": "ClickUp API supports personal API tokens and OAuth 2.0 authorization code flow.",
+      "url": "https://clickup.com/api/clickupreference/operation/AddTaskLink/",
+      "source_type": "official_docs",
+      "excerpt": "The ClickUp API supports two authentication methods, both passed via the Authorization header. For personal use and testing, use a Personal API Token... For building applications for other users, use the OAuth 2.0 authorization code flow."
+    },
+    {
+      "claim": "ClickUp provides an official hosted Model Context Protocol server.",
+      "url": "https://help.clickup.com/hc/en-us/articles/33335772678423-What-is-ClickUp-MCP",
+      "source_type": "official_support",
+      "excerpt": "ClickUp provides an official, hosted Model Context Protocol (MCP) server that connects AI assistants to your workspace data."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "ClickUp has a broad REST API, self-serve free developer access, and an official hosted MCP server."
+}

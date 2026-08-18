@@ -1,0 +1,160 @@
+[
+  {
+    "app": "HubSpot",
+    "passes": true,
+    "errors": [],
+    "warnings": [
+      "Historical taxonomy mismatch: bearer_token should not be treated as a standalone auth method."
+    ],
+    "missing_evidence_topics": [],
+    "url_checks": [
+      {
+        "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview",
+        "status": "reachable",
+        "status_code": 200,
+        "error": null
+      },
+      {
+        "url": "https://developers.hubspot.com/developer-platform-basics",
+        "status": "reachable",
+        "status_code": 200,
+        "error": null
+      },
+      {
+        "url": "https://developers.hubspot.com/docs/api-reference/latest/overview",
+        "status": "reachable",
+        "status_code": 200,
+        "error": null
+      },
+      {
+        "url": "https://developers.hubspot.com/ai-tools/mcp",
+        "status": "reachable",
+        "status_code": 200,
+        "error": null
+      }
+    ]
+  },
+  {
+    "app": "Twenty",
+    "passes": false,
+    "errors": [
+      "Evidence URL appears dead: https://twentyhq-twenty.mintlify.app/developers/api/authentication"
+    ],
+    "warnings": [
+      "Historical taxonomy mismatch: bearer_token should not be treated as a standalone auth method.",
+      "Non-canonical source used for an official claim: https://twentyhq-twenty.mintlify.app/developers/api/authentication"
+    ],
+    "missing_evidence_topics": [],
+    "url_checks": [
+      {
+        "url": "https://docs.twenty.com/developers/extend/api",
+        "status": "reachable",
+        "status_code": 200,
+        "error": null
+      },
+      {
+        "url": "https://twentyhq-twenty.mintlify.app/developers/api/authentication",
+        "status": "dead",
+        "status_code": 404,
+        "error": null
+      },
+      {
+        "url": "https://github.com/cberkom/twenty-crm-mcp-server",
+        "status": "reachable",
+        "status_code": 200,
+        "error": null
+      }
+    ]
+  },
+  {
+    "app": "Slack",
+    "passes": true,
+    "errors": [],
+    "warnings": [
+      "Historical taxonomy mismatch: bearer_token should not be treated as a standalone auth method.",
+      "Evidence URL returned access-denied (403): https://www.npmjs.com/package/@modelcontextprotocol/server-slack",
+      "Non-canonical source used for an official claim: https://www.npmjs.com/package/@modelcontextprotocol/server-slack"
+    ],
+    "missing_evidence_topics": [],
+    "url_checks": [
+      {
+        "url": "http://docs.slack.dev/authentication/installing-with-oauth",
+        "status": "reachable",
+        "status_code": 200,
+        "error": null
+      },
+      {
+        "url": "https://docs.slack.dev/apis/web-api/",
+        "status": "reachable",
+        "status_code": 200,
+        "error": null
+      },
+      {
+        "url": "https://www.npmjs.com/package/@modelcontextprotocol/server-slack",
+        "status": "access_denied",
+        "status_code": 403,
+        "error": null
+      }
+    ]
+  },
+  {
+    "app": "Shopify",
+    "passes": true,
+    "errors": [],
+    "warnings": [
+      "Historical taxonomy mismatch: bearer_token should not be treated as a standalone auth method.",
+      "Evidence URL returned access-denied (403): https://www.npmjs.com/package/@shopify/dev-mcp",
+      "Non-canonical source used for an official claim: https://www.npmjs.com/package/@shopify/dev-mcp"
+    ],
+    "missing_evidence_topics": [],
+    "url_checks": [
+      {
+        "url": "https://shopify.dev/docs/apps/build/authentication-authorization/client-secrets",
+        "status": "reachable",
+        "status_code": 200,
+        "error": null
+      },
+      {
+        "url": "https://shopify.dev/docs/api",
+        "status": "reachable",
+        "status_code": 200,
+        "error": null
+      },
+      {
+        "url": "https://www.npmjs.com/package/@shopify/dev-mcp",
+        "status": "access_denied",
+        "status_code": 403,
+        "error": null
+      }
+    ]
+  },
+  {
+    "app": "Stripe",
+    "passes": true,
+    "errors": [],
+    "warnings": [
+      "Historical taxonomy mismatch: bearer_token should not be treated as a standalone auth method."
+    ],
+    "missing_evidence_topics": [],
+    "url_checks": [
+      {
+        "url": "https://docs.stripe.com/api/authentication",
+        "status": "reachable",
+        "status_code": 200,
+        "error": null
+      },
+      {
+        "url": "https://docs.stripe.com/api",
+        "status": "reachable",
+        "status_code": 200,
+        "error": null
+      },
+      {
+        "url": "https://docs.stripe.com/mcp",
+        "status": "reachable",
+        "status_code": 200,
+        "error": null
+      }
+    ]
+  }
+]

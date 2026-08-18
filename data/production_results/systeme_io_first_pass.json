@@ -1,0 +1,45 @@
+{
+  "app": "systeme.io",
+  "category": "Marketing, Ads, Email and Social",
+  "description": "All-in-one marketing platform providing sales funnels, email marketing, affiliate program management, and online courses via a REST API.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free systeme.io account and generate public API keys directly from the account profile settings without payment or approval."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "narrow",
+    "documentation_url": "https://developer.systeme.io/reference/api"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Technically buildable using REST APIs and API key authentication with self-serve free access, but has narrow API breadth covering fewer core domains compared to major enterprise marketing platforms, and no official MCP server found."
+  },
+  "evidence": [
+    {
+      "claim": "To authenticate with the Systeme.io Public API, you must include your generated API key in the X-API-Key header.",
+      "url": "https://developer.systeme.io/reference/api",
+      "source_type": "official_docs",
+      "excerpt": "api"
+    },
+    {
+      "claim": "You can generate a key by navigating to your profile Settings and selecting the Public API keys section.",
+      "url": "https://systeme.io/dashboard/profile/public-api-settings",
+      "source_type": "official_docs",
+      "excerpt": "Settings"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "systeme.io provides a straightforward REST API with API key authentication and self-serve access, though its resource breadth is relatively narrow."
+}

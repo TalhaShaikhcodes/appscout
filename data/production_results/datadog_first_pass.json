@@ -1,0 +1,46 @@
+{
+  "app": "Datadog",
+  "category": "Developer, Infra and Data platforms",
+  "description": "A monitoring and security platform for cloud applications, providing observability via metrics, traces, logs, and security signals.",
+  "auth_methods": [
+    "api_key",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a trial or free-tier developer account to generate API keys, application keys, and personal or service access tokens directly through the UI without contacting sales."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://docs.datadoghq.com/api/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://docs.datadoghq.com/mcp_server/"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Datadog provides a comprehensive REST API, fully self-serve credentials via API keys and tokens, and an officially maintained remote Model Context Protocol (MCP) server for AI integrations."
+  },
+  "evidence": [
+    {
+      "claim": "Datadog API requests require authentication using API keys, application keys, Personal Access Tokens, or Service Access Tokens.",
+      "url": "https://docs.datadoghq.com/api/latest/authentication/",
+      "source_type": "official_docs",
+      "excerpt": "Datadog API requests require authentication using one of the following methods: API and Application Keys, Personal Access Tokens (PATs), Service Access Tokens (SATs)."
+    },
+    {
+      "claim": "The Datadog MCP Server is an official remote MCP implementation maintained by Datadog to connect AI agents to observability data.",
+      "url": "https://docs.datadoghq.com/mcp_server/",
+      "source_type": "official_docs",
+      "excerpt": "The Datadog MCP Server is a bridge that connects AI agents to your Datadog observability data, enabling agents to query metrics, logs, traces, incidents, and monitors directly from AI-powered environments"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Datadog's API is extensive, well-documented, and credentials can be easily created in any trial/self-serve account. An official remote MCP server is fully documented and maintained by Datadog."
+}

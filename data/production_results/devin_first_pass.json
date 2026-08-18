@@ -1,0 +1,45 @@
+{
+  "app": "Devin",
+  "category": "AI, Research and Media-native",
+  "description": "AI software engineer by Cognition that can autonomously write code, debug issues, execute workflows, and manage development environments.",
+  "auth_methods": [
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_trial",
+    "details": "Developers can obtain API tokens and service user API keys directly through their Devin account dashboard under a self-serve plan or trial without contacting sales."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://docs.devin.ai/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://docs.devin.ai/work-with-devin/devin-mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Devin provides a comprehensive REST API, self-serve token access, bearer token authentication, and an official MCP server, making it fully ready for integration into agent toolkits."
+  },
+  "evidence": [
+    {
+      "claim": "Devin API uses a token model where service users generate API keys sent as Bearer tokens.",
+      "url": "https://docs.devin.ai/api-reference/authentication",
+      "source_type": "official_docs",
+      "excerpt": "The Devin API uses a principal and token authentication model where service users are created to generate cog_ prefixed API keys. To authenticate, include your token in the Authorization header of every request as a Bearer token."
+    },
+    {
+      "claim": "Devin provides an official Model Context Protocol (MCP) server.",
+      "url": "https://docs.devin.ai/work-with-devin/devin-mcp",
+      "source_type": "official_docs",
+      "excerpt": "The Devin MCP server is an authenticated service provided by the Devin platform, accessible at the base URL https://mcp.devin.ai/."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "All claims are verified via official Devin developer documentation hosted at docs.devin.ai."
+}

@@ -1,0 +1,52 @@
+{
+  "app": "Datadog",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Datadog API requests require authentication using API keys, application keys, Personal Access Tokens, or Service Access Tokens.",
+      "agent_value": "[\"api_key\", \"token\"]",
+      "status": "supported",
+      "reason": "The official Datadog API authentication documentation explicitly states that API requests require API and Application Keys, Personal Access Tokens (PATs), or Service Access Tokens (SATs), which fully supports the research record's auth methods.",
+      "source_url": "https://docs.datadoghq.com/api/latest/authentication/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a trial or free-tier developer account to generate API keys, application keys, and personal or service access tokens directly through the UI without contacting sales.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Datadog provides self-serve trial/free-tier accounts and account organization settings where developers can generate and manage API and application keys directly through the UI without sales intervention.",
+      "source_url": "https://docs.datadoghq.com/api/latest/authentication/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Datadog provides a broad REST API with extensive documentation.",
+      "agent_value": "{\"types\": [\"REST\"], \"breadth\": \"broad\", \"documentation_url\": \"https://docs.datadoghq.com/api/\"}",
+      "status": "supported",
+      "reason": "The documentation confirms that the Datadog API is a comprehensive HTTP REST API with resource-oriented URLs and full client library support across multiple languages.",
+      "source_url": "https://docs.datadoghq.com/api/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "The Datadog MCP Server is an official remote MCP implementation maintained by Datadog to connect AI agents to observability data.",
+      "agent_value": "{\"status\": \"official\", \"official\": true, \"url\": \"https://docs.datadoghq.com/mcp_server/\"}",
+      "status": "supported",
+      "reason": "The official Datadog documentation page details the official Datadog MCP Server, maintained directly by Datadog to bridge AI agents with Datadog observability data.",
+      "source_url": "https://docs.datadoghq.com/mcp_server/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Datadog provides a comprehensive REST API, fully self-serve credentials via API keys and tokens, and an officially maintained remote Model Context Protocol (MCP) server for AI integrations.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components\u2014authentication, credential access, REST API breadth, and official MCP support\u2014are fully verified and supported by official documentation.",
+      "source_url": "https://docs.datadoghq.com/api/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

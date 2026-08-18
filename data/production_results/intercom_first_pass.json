@@ -1,0 +1,58 @@
+{
+  "app": "Intercom",
+  "category": "Support and Helpdesk",
+  "description": "Customer messaging and engagement platform providing live chat, help center, and customer support capabilities.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can create free developer workspaces via the Intercom Developer Hub without payment or vendor approval to obtain API tokens and test applications."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developers.intercom.com/docs/references/rest-api/api.intercom.io"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://developers.intercom.com/docs/guides/mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Intercom provides a robust REST API, official MCP support, free developer workspaces, and simple OAuth/Token authentication."
+  },
+  "evidence": [
+    {
+      "claim": "Intercom REST API supports OAuth and Access Tokens for authentication.",
+      "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+      "source_type": "official_docs",
+      "excerpt": "Intercom REST API supports two auth methods: Access Tokens for private apps that access your own workspace data, and OAuth for public apps accessing other people’s Intercom data."
+    },
+    {
+      "claim": "Developers can create free developer workspaces to build and test applications without being a paid customer.",
+      "url": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+      "source_type": "official_docs",
+      "excerpt": "Intercom offers free development workspaces to build and test applications. You do not need to be a paid customer to create one"
+    },
+    {
+      "claim": "Intercom provides an official Model Context Protocol (MCP) server for AI agent integrations.",
+      "url": "https://developers.intercom.com/docs/guides/mcp",
+      "source_type": "official_docs",
+      "excerpt": "Intercom provides an official, hosted Model Context Protocol (MCP) server that enables AI agents to interact with Intercom customer support data"
+    },
+    {
+      "claim": "Intercom provides a broad REST API covering contacts, conversations, messages, and articles.",
+      "url": "https://developers.intercom.com/docs/references/rest-api/api.intercom.io",
+      "source_type": "official_docs",
+      "excerpt": "Intercom API | Intercom and Fin Developer Platform"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Intercom offers excellent developer onboarding with free developer workspaces, comprehensive REST APIs, and an official remote MCP server implementation."
+}

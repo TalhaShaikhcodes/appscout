@@ -1,0 +1,52 @@
+{
+  "app": "GitHub",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "GitHub REST API requests authenticate using access tokens such as personal access tokens, GitHub App tokens, or OAuth tokens passed via headers.",
+      "agent_value": "[\"oauth2\", \"jwt\", \"token\"]",
+      "status": "supported",
+      "reason": "Evidence confirms that GitHub supports OAuth2, personal access tokens, GitHub App tokens, and JWT authentication passed via headers.",
+      "source_url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can create a free GitHub account and generate personal access tokens or OAuth app credentials instantly without payment or administrative approval.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "GitHub allows developers to create free accounts and instantly generate personal access tokens or configure OAuth/GitHub apps without upfront payment.",
+      "source_url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "GitHub provides comprehensive REST and GraphQL APIs with broad coverage.",
+      "agent_value": "[\"REST\", \"GraphQL\"]",
+      "status": "supported",
+      "reason": "GitHub provides extensive and well-documented REST and GraphQL APIs covering virtually all platform capabilities.",
+      "source_url": "https://docs.github.com/rest",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "GitHub maintains an official Model Context Protocol (MCP) server repository.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Evidence confirms the official GitHub Model Context Protocol server repository located at github/github-mcp-server under vendor ownership.",
+      "source_url": "https://github.com/github/github-mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "GitHub provides comprehensive REST and GraphQL APIs, self-serve free credential access, OAuth and token authentication, and an official MCP server, making it fully ready for AI-agent toolkits.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All required capabilities for building integrations and agent toolkits are fully supported and verified.",
+      "source_url": "https://github.com/github/github-mcp-server",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,55 @@
+{
+  "app": "Grain",
+  "overall_status": "needs_review",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Grain API uses OAuth2 with Authorization Code flow and PKCE extension.",
+      "agent_value": "[\"oauth2\"]",
+      "status": "supported",
+      "reason": "Official documentation confirms support for OAuth2 Authorization Code flow with PKCE extension, as well as Personal Access Tokens (PAT) and Workspace Access Tokens (WAT).",
+      "source_url": "https://developers.grain.com/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can register apps and obtain OAuth2 credentials on a self-serve basis via the Grain developer platform.",
+      "agent_value": "{\"classification\": \"self_serve_free\", \"details\": \"Developers can register apps and obtain OAuth2 credentials on a self-serve basis via the Grain developer platform.\"}",
+      "status": "insufficient",
+      "reason": "The documentation mentions obtaining client ID and secret or generating access tokens, but does not explicitly document self-serve developer portal signup terms or free tier credential access details.",
+      "source_url": "https://developers.grain.com/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Grain provides a well-documented REST API with medium breadth.",
+      "agent_value": "{\"types\": [\"REST\"], \"breadth\": \"medium\", \"documentation_url\": \"https://developers.grain.com/\"}",
+      "status": "supported",
+      "reason": "Official documentation details a comprehensive REST API covering recordings, transcripts, webhooks, users, teams, and meeting types.",
+      "source_url": "https://developers.grain.com/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Grain provides an official Model Context Protocol (MCP) server.",
+      "agent_value": "{\"status\": \"official\", \"official\": true, \"url\": \"https://developers.grain.com/\"}",
+      "status": "contradicted",
+      "reason": "The cited developer documentation covers standard REST endpoints and webhooks, but contains no mention of a Model Context Protocol (MCP) server.",
+      "source_url": "https://developers.grain.com/",
+      "corrected_value": "none"
+    },
+    {
+      "field": "buildability",
+      "claim": "Grain provides a well-documented REST API with self-serve OAuth2 credential access, clear authentication flows, and an official MCP server.",
+      "agent_value": "{\"verdict\": \"ready\", \"blocker\": null, \"reason\": \"Grain provides a well-documented REST API with self-serve OAuth2 credential access, clear authentication flows, and an official MCP server.\"}",
+      "status": "contradicted",
+      "reason": "The buildability verdict is contradicted because the claim relies on an official MCP server which is not supported by the documentation.",
+      "source_url": "https://developers.grain.com/",
+      "corrected_value": "blocked"
+    }
+  ],
+  "issues": [
+    "Official MCP server claim is not supported by the documentation.",
+    "Credential access model lacks explicit self-serve documentation proof."
+  ]
+}

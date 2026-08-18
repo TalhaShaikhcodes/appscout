@@ -1,0 +1,52 @@
+{
+  "app": "Salesforce",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Salesforce REST API uses OAuth 2.0 for authentication via Connected Apps or External Client Apps.",
+      "agent_value": "[\"oauth2\"]",
+      "status": "supported",
+      "reason": "The Salesforce REST API developer documentation explicitly states that authentication is handled through OAuth 2.0 using Connected Apps or External Client Apps.",
+      "source_url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/sforce_rest_api.htm",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Salesforce Developer Edition account without payment or vendor approval to obtain client credentials.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Salesforce provides self-serve free Developer Edition environments sign-up for developers to build and test applications.",
+      "source_url": "https://developer.salesforce.com/signup?d=70130000000EjH",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Salesforce provides extensive REST, GraphQL APIs, and SDKs with broad breadth.",
+      "agent_value": "types: [REST, GraphQL, SDK], breadth: broad",
+      "status": "supported",
+      "reason": "Official documentation confirms comprehensive REST API support alongside GraphQL, SDKs, and platform APIs.",
+      "source_url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/sforce_rest_api.htm",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Salesforce provides official Hosted Model Context Protocol (MCP) servers and documentation.",
+      "agent_value": "official: true",
+      "status": "supported",
+      "reason": "Official Salesforce developer documentation confirms vendor-provided Hosted MCP Servers supporting secure integration with AI clients via OAuth.",
+      "source_url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/overview",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Salesforce is ready with friction due to OAuth 2.0 configuration requirements, despite robust REST/GraphQL APIs and free Developer Edition orgs.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "All underlying components\u2014OAuth 2.0 auth, free developer accounts, robust APIs, and official MCP support\u2014are verified by official documentation.",
+      "source_url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/sforce_rest_api.htm",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

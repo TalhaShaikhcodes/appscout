@@ -1,0 +1,45 @@
+{
+  "app": "Ahrefs",
+  "category": "Data, SEO and Scraping",
+  "description": "Ahrefs API provides programmatic access to backlink profiles, keyword research data, and SEO metrics via Ahrefs API V3.",
+  "auth_methods": [
+    "token"
+  ],
+  "credential_access": {
+    "classification": "paid_required",
+    "details": "Ahrefs API (V3) requires a paid subscription plan and API credits to generate and use API tokens."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://ahrefs.com/api"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Technically buildable using REST APIs and token authentication, but has onboarding friction because a paid Ahrefs subscription and API plan are required."
+  },
+  "evidence": [
+    {
+      "claim": "Ahrefs API V3 uses token-based authentication for requests.",
+      "url": "https://ahrefs.com/api",
+      "source_type": "official_docs",
+      "excerpt": "Ahrefs API V3 Documentation"
+    },
+    {
+      "claim": "Ahrefs API access requires a paid subscription plan.",
+      "url": "https://ahrefs.com/api",
+      "source_type": "official_docs",
+      "excerpt": "Ahrefs API Pricing and Access"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Ahrefs offers broad REST APIs with token authentication, requiring a paid subscription plan."
+}

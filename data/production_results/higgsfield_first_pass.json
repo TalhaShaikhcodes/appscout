@@ -1,0 +1,47 @@
+{
+  "app": "higgsfield",
+  "category": "AI, Research and Media-native",
+  "description": "AI-powered generative media platform for creating images, videos, and avatars via APIs and model-driven agent skills.",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can create an account and generate API keys or set up OAuth authentication on a self-serve basis via the Higgsfield Cloud dashboard."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://docs.higgsfield.ai/docs"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://higgsfield.ai/mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Higgsfield provides a well-documented REST API and SDKs, self-serve free credential access, flexible authentication options, and an official MCP server."
+  },
+  "evidence": [
+    {
+      "claim": "Higgsfield AI provides a REST API authenticated using key-based authorization headers.",
+      "url": "https://docs.higgsfield.ai/docs/how-to/introduction",
+      "source_type": "official_docs",
+      "excerpt": "Authenticate your requests using the Authorization header with the custom Key scheme: Authorization: Key ${HF_API_KEY_ID}:${HF_API_KEY_SECRET}"
+    },
+    {
+      "claim": "Higgsfield provides an official Model Context Protocol (MCP) server.",
+      "url": "https://higgsfield.ai/mcp",
+      "source_type": "official_docs",
+      "excerpt": "The official Higgsfield MCP server is a hosted service at https://mcp.higgsfield.ai/mcp that allows MCP-compatible AI agents to access over 30 image and video generation models."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Official developer documentation and platform pages provide clear, verified technical details."
+}

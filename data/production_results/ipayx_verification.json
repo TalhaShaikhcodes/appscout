@@ -1,0 +1,54 @@
+{
+  "app": "iPayX",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Authentication methods for iPayX endpoints/MCP include none for basic tools and bearer_token (API key) for advanced tools.",
+      "agent_value": "none",
+      "status": "contradicted",
+      "reason": "Some tools (like check_fx_rate, audit_transaction, compare_fx_sources) require no auth, but full_forensic_report requires a bearer token/API key.",
+      "source_url": "https://github.com/iPAYX-Technologies/mcp-fx-audit/blob/main/README.md",
+      "corrected_value": "none, bearer_token"
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developer credentials and basic MCP/public forensic tools are freely accessible self-serve without payment friction.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Basic MCP tools and rate lookups are completely free and require no signup or credentials, while advanced features have free monthly tiers via dashboard access.",
+      "source_url": "https://github.com/iPAYX-Technologies/mcp-fx-audit/blob/main/README.md",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "iPayX provides a REST/Model Context Protocol API surface with narrow breadth focused on FX auditing and rate checks.",
+      "agent_value": "[\"REST\"], narrow, https://ipayx.ai/docs",
+      "status": "supported",
+      "reason": "The evidence confirms an MCP server interface exposing specific tools (check_fx_rate, audit_transaction, full_forensic_report, compare_fx_sources) with narrow breadth for FX auditing.",
+      "source_url": "https://github.com/iPAYX-Technologies/mcp-fx-audit/blob/main/README.md",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "iPayX provides an official MCP server for FX auditing and mid-market rate checks.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The repository iPAYX-Technologies/mcp-fx-audit is vendor-owned and officially maintained by iPayX Technologies.",
+      "source_url": "https://github.com/iPAYX-Technologies/mcp-fx-audit/blob/main/README.md",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "iPayX provides an official, publicly accessible MCP server with zero authentication friction for core FX auditing tools, making it ready for integration.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All prerequisite factors (official MCP, free public accessibility for core tools, clear documentation) confirm the buildability verdict.",
+      "source_url": "https://github.com/iPAYX-Technologies/mcp-fx-audit/blob/main/README.md",
+      "corrected_value": null
+    }
+  ],
+  "issues": [
+    "Authentication methods list was incomplete in the research record because advanced tools like full_forensic_report require a bearer token/API key."
+  ]
+}

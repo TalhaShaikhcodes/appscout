@@ -1,0 +1,52 @@
+{
+  "app": "Firecrawl",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Firecrawl API requests are authenticated using an API key passed via the Authorization: Bearer header.",
+      "agent_value": "api_key",
+      "status": "supported",
+      "reason": "Official API documentation confirms that authentication requires including an API key in the Authorization header as a Bearer token.",
+      "source_url": "https://docs.firecrawl.dev/api-reference/introduction",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Firecrawl plan without a credit card to obtain an API key.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official pricing documentation confirms that the free plan offers monthly credits without requiring a credit card.",
+      "source_url": "https://www.firecrawl.dev/pricing",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Firecrawl provides REST and SDK APIs with medium breadth for web scraping, crawling, searching, and structuring data.",
+      "agent_value": "REST, SDK",
+      "status": "supported",
+      "reason": "Official documentation details comprehensive web scraping, crawling, mapping, search, and agentic structured extraction capabilities via REST and SDKs.",
+      "source_url": "https://docs.firecrawl.dev/api-reference/introduction",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Firecrawl provides an official Model Context Protocol (MCP) server for connecting AI agents.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official documentation provides guides and server configuration details for the Firecrawl MCP server.",
+      "source_url": "https://docs.firecrawl.dev/mcp-server/connect",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Firecrawl offers a well-documented REST API and official SDKs, self-serve free developer access via API key, and official MCP support, making it fully ready for AI-agent toolkit integration.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components\u2014authentication, self-serve developer credentials, API surface, and official MCP support\u2014are verified by official documentation.",
+      "source_url": "https://docs.firecrawl.dev/api-reference/introduction",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,46 @@
+{
+  "app": "Gumroad",
+  "category": "Ecommerce",
+  "description": "Creator-focused e-commerce platform providing a REST API for managing products, sales, subscribers, and license keys.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Gumroad account, register an application in the settings, and generate OAuth access tokens or application access tokens without cost or vendor approval."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "medium",
+    "documentation_url": "https://app.gumroad.com/api"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Fully ready with a clean REST API, self-serve free developer access, and documented OAuth 2.0 and token authentication."
+  },
+  "evidence": [
+    {
+      "claim": "Gumroad API supports OAuth 2.0 and access token authentication.",
+      "url": "https://app.gumroad.com/api",
+      "source_type": "official_docs",
+      "excerpt": "Gumroad API Authentication and Endpoints Documentation"
+    },
+    {
+      "claim": "Developers can generate access tokens from their Gumroad account settings.",
+      "url": "https://help.gumroad.com/article/280-the-gumroad-api",
+      "source_type": "official_support",
+      "excerpt": "The Gumroad API Help Guide"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Gumroad provides a clean REST API with self-serve token/OAuth authentication."
+}

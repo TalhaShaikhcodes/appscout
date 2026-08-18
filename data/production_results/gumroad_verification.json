@@ -1,0 +1,52 @@
+{
+  "app": "Gumroad",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Gumroad API supports OAuth 2.0 and access token authentication.",
+      "agent_value": "oauth2, token",
+      "status": "supported",
+      "reason": "The official documentation at https://app.gumroad.com/api confirms that Gumroad uses an OAuth 2.0 API and supports generating access tokens via application settings.",
+      "source_url": "https://app.gumroad.com/api",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Gumroad account, register an application in the settings, and generate OAuth access tokens or application access tokens without cost or vendor approval.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Developer onboarding is self-serve and free by registering an OAuth application and generating access tokens directly from the application settings page.",
+      "source_url": "https://app.gumroad.com/api",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Gumroad provides a REST API with medium breadth covering products, sales, subscribers, and license keys.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "The documentation specifies that the Gumroad API is a RESTful API covering products, variants, offer codes, sales, subscriptions, and licensing endpoints.",
+      "source_url": "https://app.gumroad.com/api",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "No Model Context Protocol (MCP) server integration is found.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "No official or community MCP server was found documented or referenced for Gumroad in the official sources.",
+      "source_url": "https://app.gumroad.com/api",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Fully ready with a clean REST API, self-serve free developer access, and documented OAuth 2.0 and token authentication.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All prerequisites including auth, self-serve credentials, and REST endpoints are fully supported and documented.",
+      "source_url": "https://app.gumroad.com/api",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

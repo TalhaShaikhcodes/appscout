@@ -1,0 +1,40 @@
+{
+  "app": "Paygent Connect",
+  "category": "Finance and Fintech",
+  "description": "Japanese payment gateway service providing REST and traditional backend APIs for credit card processing, convenience store payments, and billing management.",
+  "auth_methods": [
+    "token",
+    "other"
+  ],
+  "credential_access": {
+    "classification": "contact_sales",
+    "details": "Merchant accounts and API credentials require a formal merchant application, underwriting, and agreement with Paygent before test or production credentials are provided."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "medium",
+    "documentation_url": "https://docs.paygent.to/reference/api-reference/"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "blocked",
+    "blocker": "Merchant approval and underwriting required",
+    "reason": "Paygent Connect requires a formal business entity, merchant registration, and underwriting approval to obtain credentials, and no official or community MCP server exists."
+  },
+  "evidence": [
+    {
+      "claim": "Paygent is a payment gateway requiring merchant contract and approval.",
+      "url": "https://docs.paygent.to/reference/api-reference/",
+      "source_type": "official_docs",
+      "excerpt": "Backend API Reference - Paygent Documentation"
+    }
+  ],
+  "confidence": "medium",
+  "research_notes": "Paygent API documentation exists, but credential access is strictly gated behind merchant registration/sales contact, and no MCP server is available."
+}

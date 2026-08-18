@@ -1,0 +1,52 @@
+{
+  "app": "Devin",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Devin API uses a token model where service users generate API keys sent as Bearer tokens.",
+      "agent_value": "[\"token\"]",
+      "status": "supported",
+      "reason": "Official documentation confirms that the Devin API uses a principal + token model where service user API keys and Personal Access Tokens are sent as Bearer tokens in the Authorization header with a 'cog_' prefix.",
+      "source_url": "https://docs.devin.ai/api-reference/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can obtain API tokens and service user API keys directly through their Devin account dashboard under a self-serve plan or trial without contacting sales.",
+      "agent_value": "self_serve_trial",
+      "status": "supported",
+      "reason": "Official documentation states users can sign up at app.devin.ai and generate API keys/service users directly through account settings.",
+      "source_url": "https://docs.devin.ai/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Devin provides a comprehensive REST API.",
+      "agent_value": "[\"REST\"]",
+      "status": "supported",
+      "reason": "Official documentation outlines v3 REST endpoints for session management, enterprise capabilities, and integrations.",
+      "source_url": "https://docs.devin.ai/api-reference/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Devin provides an official Model Context Protocol (MCP) server.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official documentation details the Devin MCP server at https://mcp.devin.ai/ providing authenticated programmatic console access.",
+      "source_url": "https://docs.devin.ai/work-with-devin/devin-mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Devin provides a comprehensive REST API, self-serve token access, bearer token authentication, and an official MCP server, making it fully ready for integration into agent toolkits.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components\u2014authentication, credential access, REST API, and official MCP\u2014are fully verified and supported by official documentation.",
+      "source_url": "https://docs.devin.ai/api-reference/authentication",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,45 @@
+{
+  "app": "YouTube Transcript",
+  "category": "AI, Research and Media-native",
+  "description": "API service for fetching, searching, and extracting transcripts, metadata, and captions from YouTube videos.",
+  "auth_methods": [
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up and obtain API credentials on a self-serve basis directly through the platform dashboard."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "narrow",
+    "documentation_url": "https://transcriptapi.com/docs/api/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://transcriptapi.com/docs/mcp/"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "TranscriptAPI provides a documented REST API, self-serve credentials, token-based authentication, and an official MCP server, making it fully ready for integration."
+  },
+  "evidence": [
+    {
+      "claim": "TranscriptAPI provides a REST API authenticated using Bearer tokens.",
+      "url": "https://transcriptapi.com/docs/api/",
+      "source_type": "official_docs",
+      "excerpt": "TranscriptAPI uses Bearer token authentication. You must include your API key in the Authorization header of every request."
+    },
+    {
+      "claim": "TranscriptAPI provides an official Model Context Protocol (MCP) server.",
+      "url": "https://transcriptapi.com/docs/mcp/",
+      "source_type": "official_docs",
+      "excerpt": "Official MCP server documentation for integrating YouTube transcripts into AI assistants."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Official documentation confirms token-based auth and an official MCP server."
+}

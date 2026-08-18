@@ -1,0 +1,52 @@
+{
+  "app": "LinkedIn Ads",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "LinkedIn Marketing Developer Platform uses OAuth 2.0 Authorization Code Flow for access tokens.",
+      "agent_value": "oauth2",
+      "status": "supported",
+      "reason": "The official Microsoft Learn documentation for LinkedIn confirms the use of OAuth 2.0 Authorization Code Flow for 3-legged authentication.",
+      "source_url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authorization-code-flow",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Accessing LinkedIn Marketing APIs requires submitting an application request and product approval in the developer portal.",
+      "agent_value": "admin_approval",
+      "status": "supported",
+      "reason": "Official documentation specifies that developers must apply for and be approved as an Advertising API partner via the LinkedIn Developer Portal to access Marketing APIs.",
+      "source_url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "LinkedIn Ads provides broad REST APIs for managing ad accounts, campaigns, creatives, and pulling analytics.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Documentation and developer ecosystem references demonstrate a comprehensive REST API supporting LinkedIn Marketing and ad management endpoints.",
+      "source_url": "https://learn.microsoft.com/en-us/linkedin/marketing/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Community-maintained MCP servers exist for LinkedIn Ads, such as Nuraveda-Labs/linkedin-ads-mcp.",
+      "agent_value": "community",
+      "status": "supported",
+      "reason": "The GitHub repository Nuraveda-Labs/linkedin-ads-mcp is a community-maintained source-available package and explicitly states that there is no official LinkedIn MCP.",
+      "source_url": "https://github.com/Nuraveda-Labs/linkedin-ads-mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Technically buildable using OAuth 2.0 and REST APIs, but has meaningful onboarding friction due to mandatory product-level approval and developer portal vetting.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The requirements for OAuth 2.0 implementation and the necessary application vetting for Marketing API access accurately reflect a ready_with_friction integration status.",
+      "source_url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

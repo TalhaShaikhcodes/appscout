@@ -1,0 +1,267 @@
+{
+  "method": {
+    "hard_failures_included": true,
+    "representative_sample_size": 15,
+    "random_seed": 42,
+    "stratified_by_category": true
+  },
+  "summary": {
+    "total_apps": 100,
+    "hard_failures": 6,
+    "warning_only": 56,
+    "clean": 38,
+    "audit_queue_size": 21
+  },
+  "queue": [
+    {
+      "priority": "HIGH",
+      "reason": "deterministic_hard_failure",
+      "app": "Podio",
+      "category": "CRM and Sales",
+      "errors": [
+        "Evidence URL appears dead: https://support.sharefile.com/s/article/Podio-MCP-Server-Integration-Guide-ShareFile-1778762090571"
+      ],
+      "warnings": [],
+      "missing_evidence_topics": []
+    },
+    {
+      "priority": "HIGH",
+      "reason": "deterministic_hard_failure",
+      "app": "Copper",
+      "category": "CRM and Sales",
+      "errors": [
+        "Evidence URL appears dead: https://www.copper.com/pricing-starter"
+      ],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ]
+    },
+    {
+      "priority": "HIGH",
+      "reason": "deterministic_hard_failure",
+      "app": "Meta Ads",
+      "category": "Marketing, Ads, Email and Social",
+      "errors": [
+        "Evidence URL appears dead: https://github.com/richardpowellus/meta-ads-mcp-server"
+      ],
+      "warnings": [],
+      "missing_evidence_topics": []
+    },
+    {
+      "priority": "HIGH",
+      "reason": "deterministic_hard_failure",
+      "app": "Magento",
+      "category": "Ecommerce",
+      "errors": [
+        "Evidence URL appears dead: https://developer.adobe.com/commerce/webservices/rest/introduction/",
+        "Evidence URL appears dead: https://developer.adobe.com/commerce/webservices/get-started/"
+      ],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access",
+        "mcp"
+      ]
+    },
+    {
+      "priority": "HIGH",
+      "reason": "deterministic_hard_failure",
+      "app": "Squarespace",
+      "category": "Ecommerce",
+      "errors": [
+        "Evidence URL appears dead: https://developers.squarespace.com/quickstart",
+        "Evidence URL appears dead: https://support.squarespace.com/hc/en-us/articles/360000732808-API-keys"
+      ],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ]
+    },
+    {
+      "priority": "HIGH",
+      "reason": "deterministic_hard_failure",
+      "app": "Ecwid",
+      "category": "Ecommerce",
+      "errors": [
+        "Evidence URL appears dead: https://support.ecwid.com/hc/en-us/articles/207100149-Ecwid-REST-API"
+      ],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ]
+    },
+    {
+      "priority": "NORMAL",
+      "reason": "representative_production_sample",
+      "app": "Coda",
+      "category": "Productivity and Project Management",
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access",
+        "mcp"
+      ]
+    },
+    {
+      "priority": "NORMAL",
+      "reason": "representative_production_sample",
+      "app": "systeme.io",
+      "category": "Marketing, Ads, Email and Social",
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ]
+    },
+    {
+      "priority": "NORMAL",
+      "reason": "representative_production_sample",
+      "app": "Aircall",
+      "category": "Communications and Messaging",
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": []
+    },
+    {
+      "priority": "NORMAL",
+      "reason": "representative_production_sample",
+      "app": "QuickBooks",
+      "category": "Finance and Fintech",
+      "errors": [],
+      "warnings": [
+        "Non-canonical source used for an official claim: https://github.com/intuit/quickbooks-online-mcp-server"
+      ],
+      "missing_evidence_topics": [
+        "credential_access"
+      ]
+    },
+    {
+      "priority": "NORMAL",
+      "reason": "representative_production_sample",
+      "app": "Sherlock",
+      "category": "Data, SEO and Scraping",
+      "errors": [],
+      "warnings": [
+        "Non-canonical source used for an official claim: https://github.com/sherlock-project/sherlock"
+      ],
+      "missing_evidence_topics": [
+        "authentication",
+        "api"
+      ]
+    },
+    {
+      "priority": "NORMAL",
+      "reason": "representative_production_sample",
+      "app": "Vercel",
+      "category": "Developer, Infra and Data platforms",
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": []
+    },
+    {
+      "priority": "NORMAL",
+      "reason": "representative_production_sample",
+      "app": "NotebookLM",
+      "category": "AI, Research and Media-native",
+      "errors": [],
+      "warnings": [
+        "Third-party evidence source: https://webaistack.com/mastering-the-notebook-lm-api-a-comprehensive-guide-for-developers-and-data-scientists/"
+      ],
+      "missing_evidence_topics": [
+        "authentication",
+        "credential_access"
+      ]
+    },
+    {
+      "priority": "NORMAL",
+      "reason": "representative_production_sample",
+      "app": "fanbasis",
+      "category": "Ecommerce",
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "authentication",
+        "credential_access",
+        "mcp"
+      ]
+    },
+    {
+      "priority": "NORMAL",
+      "reason": "representative_production_sample",
+      "app": "Pipedrive",
+      "category": "CRM and Sales",
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": []
+    },
+    {
+      "priority": "NORMAL",
+      "reason": "representative_production_sample",
+      "app": "Zendesk",
+      "category": "Support and Helpdesk",
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": []
+    },
+    {
+      "priority": "NORMAL",
+      "reason": "representative_production_sample",
+      "app": "Close",
+      "category": "CRM and Sales",
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ]
+    },
+    {
+      "priority": "NORMAL",
+      "reason": "representative_production_sample",
+      "app": "Pinterest",
+      "category": "Marketing, Ads, Email and Social",
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access"
+      ]
+    },
+    {
+      "priority": "NORMAL",
+      "reason": "representative_production_sample",
+      "app": "GoHighLevel",
+      "category": "Marketing, Ads, Email and Social",
+      "errors": [],
+      "warnings": [
+        "Evidence URL returned access-denied (403): https://ghlfocus.com/gohighlevel-api-v2-token-vs-oauth/",
+        "Third-party evidence source: https://ghlfocus.com/gohighlevel-api-v2-token-vs-oauth/"
+      ],
+      "missing_evidence_topics": [
+        "credential_access"
+      ]
+    },
+    {
+      "priority": "NORMAL",
+      "reason": "representative_production_sample",
+      "app": "Xero",
+      "category": "Finance and Fintech",
+      "errors": [],
+      "warnings": [
+        "Non-canonical source used for an official claim: https://github.com/XeroAPI/xero-mcp-server"
+      ],
+      "missing_evidence_topics": [
+        "credential_access"
+      ]
+    },
+    {
+      "priority": "NORMAL",
+      "reason": "representative_production_sample",
+      "app": "Twilio",
+      "category": "Communications and Messaging",
+      "errors": [],
+      "warnings": [
+        "Non-canonical source used for an official claim: https://github.com/twilio-labs/mcp"
+      ],
+      "missing_evidence_topics": []
+    }
+  ]
+}

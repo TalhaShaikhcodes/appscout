@@ -1,0 +1,47 @@
+{
+  "app": "Twenty",
+  "category": "CRM and Sales",
+  "description": "Twenty is a modern, open-source CRM platform designed for transparency and extensibility with robust REST and GraphQL APIs.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Twenty is open-source and free to self-host without payment or approval, allowing developers to generate API keys directly in workspace settings."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "GraphQL"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://docs.twenty.com/developers/extend/api"
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://github.com/twentyhq/twenty/discussions/13995"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Twenty provides open-source self-hosting options, auto-generated REST and GraphQL APIs, straightforward API token and OAuth 2.0 authentication, and community MCP server support."
+  },
+  "evidence": [
+    {
+      "claim": "Twenty supports API authentication via Bearer tokens (API keys) and OAuth 2.0.",
+      "url": "https://docs.twenty.com/developers/extend/api",
+      "source_type": "official_docs",
+      "excerpt": "Twenty provides both REST and GraphQL APIs, which are automatically generated from your specific workspace schema. Authentication for both APIs is handled via the Authorization header using a Bearer token."
+    },
+    {
+      "claim": "Twenty is an open-source CRM that allows free self-hosting on your own infrastructure.",
+      "url": "https://twenty.com/pricing",
+      "source_type": "official_docs",
+      "excerpt": "Twenty is an open-source CRM that allows free self-hosting on your own infrastructure."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Twenty is an open-source alternative to traditional CRMs with fully documented REST and GraphQL APIs, self-serve free credential management, and active community MCP implementations."
+}

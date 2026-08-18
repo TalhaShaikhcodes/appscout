@@ -1,0 +1,52 @@
+{
+  "app": "YouTube Transcript",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "TranscriptAPI provides a REST API authenticated using Bearer tokens.",
+      "agent_value": "token",
+      "status": "supported",
+      "reason": "Evidence confirms that TranscriptAPI supports Bearer token authentication via API keys as well as OAuth.",
+      "source_url": "https://transcriptapi.com/docs/api/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up and obtain API credentials on a self-serve basis directly through the platform dashboard.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Evidence and platform documentation confirm self-serve access to credentials via the developer dashboard.",
+      "source_url": "https://transcriptapi.com/docs/getting-started/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "TranscriptAPI provides a REST API with narrow breadth.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Documentation shows a REST API surface dedicated to fetching and searching YouTube transcripts, metadata, and captions.",
+      "source_url": "https://transcriptapi.com/docs/api/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "TranscriptAPI provides an official Model Context Protocol (MCP) server.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official documentation confirms an official MCP server provided directly by TranscriptAPI.",
+      "source_url": "https://transcriptapi.com/docs/mcp/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "TranscriptAPI provides a documented REST API, self-serve credentials, token-based authentication, and an official MCP server, making it fully ready for integration.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components (authentication, credentials, REST API, and official MCP) are verified and fully operational.",
+      "source_url": "https://transcriptapi.com/docs/api/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,52 @@
+{
+  "app": "Aircall",
+  "category": "Communications and Messaging",
+  "description": "Aircall is a cloud-based phone system and call center software that provides APIs for managing calls, contacts, users, teams, and SMS interactions.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_trial",
+    "details": "Developers can sign up for a free 7-day trial of Aircall to test internal integrations using API keys. Public app development and partner developer credentials require joining the Aircall Technology Partner Program."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "medium",
+    "documentation_url": "https://developer.aircall.io/docs/authentication"
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://github.com/themobilefirstco/aircall-mcp-server"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Aircall provides a documented REST API with token/Basic and OAuth authentication options, but full credential access relies on a trial or paid subscription plan, and public app development requires partner approval."
+  },
+  "evidence": [
+    {
+      "claim": "Aircall supports Basic Authentication (using API ID and API Token) and OAuth for API requests.",
+      "url": "https://developer.aircall.io/docs/authentication",
+      "source_type": "official_docs",
+      "excerpt": "Aircall provides two methods of authentication for your API requests: Basic Authentication and OAuth."
+    },
+    {
+      "claim": "Aircall offers a 7-day free trial for testing phone system features.",
+      "url": "https://aircall.io/c/free-trial/",
+      "source_type": "official_docs",
+      "excerpt": "Aircall offers a 7-day free trial that includes user licenses and phone numbers."
+    },
+    {
+      "claim": "Community-maintained Model Context Protocol servers exist for Aircall.",
+      "url": "https://github.com/themobilefirstco/aircall-mcp-server",
+      "source_type": "community_github",
+      "excerpt": "themobilefirstco/aircall-mcp-server: An MCP server for Aircall API."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Aircall provides a REST API with token/Basic auth and OAuth. Credentials for testing require a trial account or a paid subscription. MCP servers are community-maintained."
+}

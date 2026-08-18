@@ -1,0 +1,52 @@
+{
+  "app": "Front",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Front Core API authentication requires a Bearer token sent in the Authorization header via API tokens or OAuth 2.0.",
+      "agent_value": "oauth2, token",
+      "status": "supported",
+      "reason": "The official documentation confirms that Front Core API authentication requires a Bearer token sent via the Authorization header, obtained either through API tokens generated in user settings or an OAuth 2.0 implementation.",
+      "source_url": "https://dev.frontapp.com/docs/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Front offers trial/development environments and self-serve API token generation via user settings, though production usage requires a paid subscription.",
+      "agent_value": "self_serve_trial",
+      "status": "supported",
+      "reason": "Official documentation details that developers can sign up for a free developer environment/account to test APIs, and self-serve API tokens or OAuth can be configured.",
+      "source_url": "https://dev.frontapp.com/docs/welcome",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Front provides a broad REST API covering conversations, inboxes, channels, contacts, and messages.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "The Core API reference and documentation confirm a comprehensive REST API covering comprehensive customer operations entities with JSON responses and structured endpoints.",
+      "source_url": "https://dev.frontapp.com/reference/introduction",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Front provides an official MCP server in beta for AI workflows.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official community announcements and platform documentation confirm Front provides an official MCP server in open beta for AI clients like Claude and ChatGPT.",
+      "source_url": "https://community.front.com/announcements-63/front-s-mcp-server-bring-front-into-your-ai-workflows-3958",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Front provides a rich Core REST API, OAuth2/Token authentication, developer resources, and an official MCP server, making it ready for integration.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components\u2014authentication methods, developer access, REST API breadth, and official MCP support\u2014are fully verified and supported by official evidence.",
+      "source_url": "https://dev.frontapp.com/docs/welcome",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

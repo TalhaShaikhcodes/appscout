@@ -1,0 +1,58 @@
+{
+  "app": "Front",
+  "category": "Support and Helpdesk",
+  "description": "Customer operations platform that unifies customer communication channels like email, chat, SMS, and social into a shared inbox.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_trial",
+    "details": "Front offers trial/development environments and self-serve API token generation via user settings, though production usage requires a paid subscription."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://dev.frontapp.com/docs/welcome"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://community.front.com/announcements-63/front-s-mcp-server-bring-front-into-your-ai-workflows-3958"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Front provides a rich Core REST API, OAuth2/Token authentication, developer resources, and an official MCP server."
+  },
+  "evidence": [
+    {
+      "claim": "Front Core API authentication requires a Bearer token via OAuth 2.0 or static API tokens.",
+      "url": "https://dev.frontapp.com/docs/authentication",
+      "source_type": "official_docs",
+      "excerpt": "Front Core API authentication requires a Bearer token sent in the Authorization header. You can obtain this token either by generating an API token via your settings or through an OAuth 2.0 implementation"
+    },
+    {
+      "claim": "Front offers developer accounts and documentation to build and test applications.",
+      "url": "https://dev.frontapp.com/docs/welcome",
+      "source_type": "official_docs",
+      "excerpt": "Front platform documentation and developer welcome guide."
+    },
+    {
+      "claim": "Front provides an official MCP server in beta for AI workflows.",
+      "url": "https://community.front.com/announcements-63/front-s-mcp-server-bring-front-into-your-ai-workflows-3958",
+      "source_type": "official_support",
+      "excerpt": "Front’s MCP server: Bring Front into your AI workflows"
+    },
+    {
+      "claim": "Front provides a broad REST API for managing conversations, inboxes, channels, contacts, and messages.",
+      "url": "https://dev.frontapp.com/reference/introduction",
+      "source_type": "official_docs",
+      "excerpt": "Front API Reference introduction covering Core API resources."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Front's API is well documented, supports both OAuth and personal API tokens, offers an official MCP server in beta, and provides developer friendly access."
+}

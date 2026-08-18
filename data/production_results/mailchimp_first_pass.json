@@ -1,0 +1,52 @@
+{
+  "app": "Mailchimp",
+  "category": "Marketing, Ads, Email and Social",
+  "description": "Leading marketing automation and email marketing platform offering robust REST APIs for audience management, campaigns, and reports.",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can self-register for a Mailchimp account and obtain API keys or set up OAuth 2 integration without requiring paid plans or manual approval."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://mailchimp.com/developer/marketing/docs/fundamentals/"
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://github.com/damientilman/mailchimp-mcp-server"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Fully ready with a broad REST API, straightforward self-serve credential access, well-documented API key and OAuth2 authentication, and community MCP server implementations."
+  },
+  "evidence": [
+    {
+      "claim": "Mailchimp supports two primary authentication methods: API keys and OAuth 2.",
+      "url": "https://mailchimp.com/developer/marketing/docs/fundamentals/",
+      "source_type": "official_docs",
+      "excerpt": "Mailchimp supports two primary authentication methods: API keys for personal or tightly coupled account access and OAuth 2 for third-party integrations accessing other users' data."
+    },
+    {
+      "claim": "API access is included in all Mailchimp plans, including the free tier.",
+      "url": "https://mailchimp.com/developer/marketing/docs/fundamentals/",
+      "source_type": "official_docs",
+      "excerpt": "Fundamentals Documentation | Mailchimp Developer"
+    },
+    {
+      "claim": "Community-maintained MCP servers exist for Mailchimp, such as damientilman/mailchimp-mcp-server.",
+      "url": "https://github.com/damientilman/mailchimp-mcp-server",
+      "source_type": "community_github",
+      "excerpt": "damientilman/mailchimp-mcp-server"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Mailchimp provides robust REST API endpoints with self-serve API key and OAuth2 authentication."
+}

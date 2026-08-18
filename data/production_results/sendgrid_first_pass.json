@@ -1,0 +1,46 @@
+{
+  "app": "SendGrid",
+  "category": "Marketing, Ads, Email and Social",
+  "description": "Cloud-based email delivery and marketing platform providing robust REST APIs and SDKs for sending emails, managing contacts, and tracking analytics.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can self-register for a free Twilio SendGrid account and generate API keys directly in the settings console without payment or vendor approval."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/authentication"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Fully ready with a comprehensive REST API, official SDKs, self-serve free account creation, and straightforward API key authentication."
+  },
+  "evidence": [
+    {
+      "claim": "Twilio SendGrid v3 API uses an API Key passed as a Bearer token in the Authorization header.",
+      "url": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/authentication",
+      "source_type": "official_docs",
+      "excerpt": "To authenticate with the Twilio SendGrid v3 API, use an API Key passed as a Bearer token in the Authorization header of your HTTP request"
+    },
+    {
+      "claim": "Developers can generate API keys through the Twilio SendGrid console under Settings > API Keys.",
+      "url": "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/api-keys",
+      "source_type": "official_docs",
+      "excerpt": "You must generate your initial API key through the Twilio SendGrid console under Settings > API Keys"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "SendGrid offers broad REST APIs, clear API key authentication, and self-serve onboarding."
+}

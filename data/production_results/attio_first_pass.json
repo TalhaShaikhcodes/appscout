@@ -1,0 +1,48 @@
+{
+  "app": "Attio",
+  "category": "CRM and Sales",
+  "description": "Attio is a flexible, data-driven CRM platform that allows teams to build custom workflows and manage relationships with a powerful REST API.",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Attio workspace without payment or approval to obtain workspace-specific API keys or set up OAuth apps."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://docs.attio.com/rest-api/overview"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Attio provides a comprehensive REST API, official SDKs, self-serve free workspace access, and flexible authentication methods (OAuth 2.0, API keys, tokens)."
+  },
+  "evidence": [
+    {
+      "claim": "Attio supports OAuth 2.0, workspace-specific API keys, and app access tokens sent via Bearer headers.",
+      "url": "https://docs.attio.com/rest-api/guides/authentication",
+      "source_type": "official_docs",
+      "excerpt": "Attio supports three primary authentication methods: OAuth 2.0 for multi-workspace applications, workspace-specific API keys for single-workspace integrations, and app access tokens for server-side functions."
+    },
+    {
+      "claim": "Attio provides API access on all plans including the free tier.",
+      "url": "https://attio.com/help/reference/workspace-settings-billing/attio-plans-and-features",
+      "source_type": "official_docs",
+      "excerpt": "Attio provides API access on all plans, including the Free plan."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Attio is fully modern, offering excellent developer documentation, REST and SDK support, and straightforward self-serve credential generation."
+}

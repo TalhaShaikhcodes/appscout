@@ -1,0 +1,52 @@
+{
+  "app": "Clay",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Clay API requests are authenticated using an API key passed in the clay-api-key header.",
+      "agent_value": "api_key",
+      "status": "supported",
+      "reason": "The official developer documentation confirms that requests to the Clay Public API require a personal API key passed in the `clay-api-key` header.",
+      "source_url": "https://developers.clay.com/public-api/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free account on Clay to obtain API keys and test features with trial credits, though higher usage and full API access require paid subscription plans.",
+      "agent_value": "self_serve_trial",
+      "status": "supported",
+      "reason": "The documentation and standard Clay onboarding model allow developers to sign up self-serve to obtain account API keys and use available trial/workspace allowances.",
+      "source_url": "https://developers.clay.com/public-api/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Clay provides a REST API with medium breadth for public data enrichment and workflows.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "The official documentation confirms a REST public API surface via endpoints under api.clay.com/public/v0/.",
+      "source_url": "https://developers.clay.com/public-api/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Clay provides an official Model Context Protocol (MCP) server for connecting external platforms.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official Clay documentation provides complete setup and connection instructions for Clay's official MCP server (`https://api.clay.com/v3/mcp`).",
+      "source_url": "https://university.clay.com/docs/connect-to-clay-mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Clay provides a documented Public API and official MCP support with self-serve signup, but requires paid plans for high-volume production use and specific feature tiers.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "Clear public REST APIs and official MCP integration support are documented with straightforward API key and OAuth client registration, making integration straightforward subject to workspace plan/credit limits.",
+      "source_url": "https://developers.clay.com/public-api/authentication",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

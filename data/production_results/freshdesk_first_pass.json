@@ -1,0 +1,58 @@
+{
+  "app": "Freshdesk",
+  "category": "Support and Helpdesk",
+  "description": "Cloud-based customer service software providing helpdesk support, ticketing systems, and customer engagement tools.",
+  "auth_methods": [
+    "basic",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_trial",
+    "details": "Developers can sign up for a free 14-day trial account without credit card requirements to obtain usable API keys and test requests, but ongoing production API usage requires a paid plan."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer.freshdesk.com/api/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk-eap-"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Freshdesk provides a comprehensive REST API and standard API key/Basic authentication, but full ongoing API access requires a paid plan (free trial expires after 14 days)."
+  },
+  "evidence": [
+    {
+      "claim": "Freshdesk API uses HTTP Basic Authentication with an API key as the username and a dummy password (X).",
+      "url": "https://developer.freshdesk.com/api/",
+      "source_type": "official_docs",
+      "excerpt": "Freshdesk API uses HTTP Basic Authentication. You can authenticate either with your helpdesk web username/password, or (recommended) with your personal Freshdesk API key: send the API key as the “username” and use any dummy password (commonly X)."
+    },
+    {
+      "claim": "You can sign up for a 14-day free trial on the Freshdesk website which gives access to API capabilities.",
+      "url": "https://support.freshdesk.com/support/solutions/articles/50000011778-understanding-freshdesk-pricing-plans",
+      "source_type": "official_support",
+      "excerpt": "You can sign up for a 14-day free trial at the official Freshdesk website... provides full access to all product features, including API capabilities."
+    },
+    {
+      "claim": "Freshworks provides an official Freshdesk MCP server in Early Access beta.",
+      "url": "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk-eap-",
+      "source_type": "official_support",
+      "excerpt": "Model Context Protocol (MCP) integration in Freshdesk (EAP)"
+    },
+    {
+      "claim": "Freshdesk provides a broad REST API covering tickets, contacts, companies, solutions, and more.",
+      "url": "https://developer.freshdesk.com/api/",
+      "source_type": "official_docs",
+      "excerpt": "Freshdesk Help Desk API v2 documentation covering tickets, contacts, companies, and other helpdesk resources."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Freshdesk provides a mature REST API and supports API keys via Basic authentication. Free developer access is limited to a 14-day trial, after which a paid plan is required for continuous API access. Freshworks also offers an official MCP integration currently in an Enterprise Early Access Program."
+}

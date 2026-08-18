@@ -1,0 +1,52 @@
+{
+  "app": "Podio",
+  "category": "CRM and Sales",
+  "description": "Podio is a work management and collaboration platform that provides customizable workspaces, project tracking, and CRM capabilities with a robust REST API.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Podio account without payment or vendor approval to register applications and obtain OAuth client credentials."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://podio.github.io/podio-js/authentication/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://support.sharefile.com/s/article/Podio-MCP-Server-Integration-Guide-ShareFile-1778762090571"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Podio provides a comprehensive REST API and free account tier with official MCP support, but requires setting up OAuth 2.0 application registration and client management."
+  },
+  "evidence": [
+    {
+      "claim": "Podio uses OAuth 2.0 for API authentication and requires registering an application to obtain client credentials.",
+      "url": "https://podio.github.io/podio-js/authentication/",
+      "source_type": "official_docs",
+      "excerpt": "To access the Podio API, you must first register your application at the Podio developer site to obtain a client_id and client_secret. Podio uses OAuth 2.0..."
+    },
+    {
+      "claim": "Podio offers API access on its free account tier with rate limits.",
+      "url": "https://docs.sharefile.com/en-us/podio/using-podio/upgrade-and-billing/free-version-features",
+      "source_type": "official_docs",
+      "excerpt": "Free version features | Podio"
+    },
+    {
+      "claim": "Podio provides an official MCP server integration.",
+      "url": "https://support.sharefile.com/s/article/Podio-MCP-Server-Integration-Guide-ShareFile-1778762090571",
+      "source_type": "official_support",
+      "excerpt": "Podio MCP Server — Integration Guide | ShareFile"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Podio is a well-established work management and CRM platform with fully documented REST endpoints, SDK support, self-serve credentials, and official MCP integration."
+}

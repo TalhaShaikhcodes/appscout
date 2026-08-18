@@ -1,0 +1,52 @@
+{
+  "app": "Vercel",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Vercel REST API requests authenticate using Bearer tokens sent in the Authorization header.",
+      "agent_value": "token",
+      "status": "supported",
+      "reason": "The official Vercel REST API documentation confirms token-based authentication via personal access tokens sent in the Authorization header.",
+      "source_url": "https://vercel.com/docs/rest-api/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Vercel account and generate personal access tokens directly from the dashboard or CLI without cost or approval.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Vercel provides self-serve free developer accounts with direct access to generate personal access tokens and use the platform APIs.",
+      "source_url": "https://vercel.com/docs/rest-api/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Vercel offers a comprehensive REST API and SDK.",
+      "agent_value": "[\"REST\", \"SDK\"]",
+      "status": "supported",
+      "reason": "The official documentation supports the existence of a comprehensive REST API and associated developer tools/SDKs.",
+      "source_url": "https://vercel.com/docs/rest-api/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Vercel provides an official Model Context Protocol (MCP) server for agent integrations.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official Vercel documentation confirms the availability of Vercel MCP at https://mcp.vercel.com as Vercel's official MCP server.",
+      "source_url": "https://vercel.com/docs/agent-resources/vercel-mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Vercel offers a comprehensive REST API, self-serve free credential access, token authentication, and official MCP server support, making it fully ready for AI-agent toolkits.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying claims regarding authentication, credential access, REST API breadth, and official MCP status are verified by official documentation.",
+      "source_url": "https://vercel.com/docs/agent-resources/vercel-mcp",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

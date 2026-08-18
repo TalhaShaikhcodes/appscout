@@ -1,0 +1,52 @@
+{
+  "app": "Fathom",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Fathom supports both API keys and OAuth 2.0 for REST API authentication.",
+      "agent_value": "[\"oauth2\", \"api_key\"]",
+      "status": "supported",
+      "reason": "The official SDK authentication and API documentation confirm support for API keys, bearer tokens, and OAuth 2.0 for public integrations.",
+      "source_url": "https://developers.fathom.ai/sdks/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can obtain API keys directly from their Fathom account settings or register OAuth 2.0 applications on a self-serve basis without paying or contacting sales.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "API keys can be generated directly via the user's Fathom website settings area and public OAuth apps can be registered self-serve.",
+      "source_url": "https://developers.fathom.ai/api-overview",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Fathom provides a REST API with broad breadth and documentation at https://developers.fathom.ai/",
+      "agent_value": "{\"types\": [\"REST\"], \"breadth\": \"broad\", \"documentation_url\": \"https://developers.fathom.ai/\"}",
+      "status": "supported",
+      "reason": "The official developer documentation confirms a comprehensive REST API covering recordings, transcripts, summaries, meetings, webhooks, and OAuth token management.",
+      "source_url": "https://developers.fathom.ai/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Fathom provides an official Model Context Protocol (MCP) server.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official MCP documentation explicitly confirms that Fathom offers an official MCP server at https://api.fathom.ai/mcp for integration with LLMs and AI assistants like ChatGPT and Claude.",
+      "source_url": "https://developers.fathom.ai/mcp-docs",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Fathom provides a well-documented REST API with self-serve credential access, flexible authentication, and an official MCP server.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components\u2014authentication, self-serve credentials, REST API, and official MCP server\u2014are fully verified by official documentation.",
+      "source_url": "https://developers.fathom.ai/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

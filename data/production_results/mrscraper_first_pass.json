@@ -1,0 +1,45 @@
+{
+  "app": "MrScraper",
+  "category": "Data, SEO and Scraping",
+  "description": "Web scraping automation platform providing a REST API for running scrapers, extracting data, and managing schedules.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "self_serve_trial",
+    "details": "Developers can sign up for a free trial account and obtain an API key directly from their account profile/settings without contacting sales."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "medium",
+    "documentation_url": "https://docs.mrscraper.com/"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Technically buildable with a REST API and API key authentication, but has onboarding friction due to trial limitations and paid plan requirements for continued API usage."
+  },
+  "evidence": [
+    {
+      "claim": "MrScraper API uses API key authentication for requests.",
+      "url": "https://docs.mrscraper.com/",
+      "source_type": "official_docs",
+      "excerpt": "MrScraper API Authentication and Endpoints"
+    },
+    {
+      "claim": "Users can sign up for a trial and obtain API keys via account settings.",
+      "url": "https://mrscraper.com/",
+      "source_type": "official_docs",
+      "excerpt": "MrScraper Trial and API Key Generation"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "MrScraper provides a medium-breadth REST API using API key authentication with trial access."
+}

@@ -1,0 +1,47 @@
+{
+  "app": "Klaviyo",
+  "category": "Marketing, Ads, Email and Social",
+  "description": "Klaviyo developer platform provides APIs for managing customer profiles, segments, campaigns, events, and metrics for targeted email and SMS marketing.",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can self-register for a free trial/test account, generate private API keys directly in the settings, or set up OAuth 2 integration without payment or vendor approval."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developers.klaviyo.com/en/reference/api_overview"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Fully buildable with comprehensive REST APIs, official SDKs, self-serve free account creation, and well-documented API key / OAuth2 authentication."
+  },
+  "evidence": [
+    {
+      "claim": "Klaviyo supports private API keys and OAuth2 for server-side authentication.",
+      "url": "https://developers.klaviyo.com/en/docs/authenticate_",
+      "source_type": "official_docs",
+      "excerpt": "authenticate_"
+    },
+    {
+      "claim": "Developers can self-register for a free test account to experiment with the APIs.",
+      "url": "https://developers.klaviyo.com/en/docs/get_started",
+      "source_type": "official_docs",
+      "excerpt": "get_started"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Klaviyo provides a robust REST API and SDKs with self-serve credential generation and straightforward authentication."
+}

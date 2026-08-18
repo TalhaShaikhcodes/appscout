@@ -1,0 +1,45 @@
+{
+  "app": "Threads",
+  "category": "Marketing, Ads, Email and Social",
+  "description": "Meta Threads API enables developers to publish posts, manage replies, and retrieve user insights programmatically.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can self-register for a Meta Developer account, create an app with the Threads API use case, and obtain user access tokens for testing without payment."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "medium",
+    "documentation_url": "https://developers.facebook.com/docs/threads/"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Technically buildable with a REST API and OAuth 2.0 user access tokens, but has onboarding friction due to Meta's app setup and permission review requirements for production use."
+  },
+  "evidence": [
+    {
+      "claim": "Threads API uses OAuth 2.0 user access tokens for authentication.",
+      "url": "https://developers.facebook.com/docs/threads/get-started/get-access-tokens-and-permissions/",
+      "source_type": "official_docs",
+      "excerpt": "Threads API uses OAuth 2.0 “Threads user access tokens” for authentication"
+    },
+    {
+      "claim": "Developers can self-register and create an app with the Threads API use case.",
+      "url": "https://developers.facebook.com/docs/development/create-an-app/threads-use-case/",
+      "source_type": "official_docs",
+      "excerpt": "Customize a Meta app with the Access the Threads API Use Case"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Threads API provides medium breadth for posting and retrieving user insights via REST and OAuth2 tokens."
+}

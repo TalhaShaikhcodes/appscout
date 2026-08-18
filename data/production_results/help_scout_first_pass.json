@@ -1,0 +1,52 @@
+{
+  "app": "Help Scout",
+  "category": "Support and Helpdesk",
+  "description": "Help Scout is a customer support platform providing a shared inbox, help center documentation, and live chat capabilities.",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "paid_required",
+    "details": "Help Scout requires a paid subscription plan for full API access and custom app/integration registration (Free plans do not include API access)."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer.helpscout.com/"
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://github.com/drewburchfield/help-scout-mcp-server"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Help Scout provides robust REST APIs (Inbox API v2 and Docs API) and OAuth2 / API key support, but requires a paid subscription plan to enable API and app integrations."
+  },
+  "evidence": [
+    {
+      "claim": "The Help Scout Inbox API 2.0 uses OAuth 2.0 for authentication.",
+      "url": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+      "source_type": "official_docs",
+      "excerpt": "The Help Scout Inbox API 2.0 uses OAuth 2.0 for authentication. You must register an app in your profile under My Apps to obtain a client ID and client secret."
+    },
+    {
+      "claim": "Help Scout does not provide API or integration access on its Free plan.",
+      "url": "http://docs.helpscout.net/article/1140-help-desk-api",
+      "source_type": "official_support",
+      "excerpt": "Help Scout does not provide API or integration access on its Free plan. API access is a feature restricted to their paid plans."
+    },
+    {
+      "claim": "Community MCP servers exist for Help Scout, such as drewburchfield/help-scout-mcp-server.",
+      "url": "https://github.com/drewburchfield/help-scout-mcp-server",
+      "source_type": "community_github",
+      "excerpt": "drewburchfield/help-scout-mcp-server provides an open-source MCP server implementation for Help Scout conversations, customers, and docs."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Help Scout exposes well-documented REST endpoints (Inbox API 2.0 and Docs API) with OAuth 2.0 and API Key auth. Because API access requires a paid subscription, credential access is classified as paid_required. Multiple community MCP implementations exist, but no official vendor-maintained MCP server is provided."
+}

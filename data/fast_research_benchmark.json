@@ -1,0 +1,364 @@
+{
+  "standard": [
+    {
+      "app": "HubSpot",
+      "tokens": 11981,
+      "seconds": 15.23,
+      "quality_pass": true,
+      "record": {
+        "app": "HubSpot",
+        "category": "CRM and Sales",
+        "description": "Comprehensive CRM platform providing marketing, sales, service, and operations software with extensive developer APIs and integrations.",
+        "auth_methods": [
+          "oauth2",
+          "token"
+        ],
+        "credential_access": {
+          "classification": "self_serve_free",
+          "details": "Developers can create a free standard HubSpot account and developer test accounts at no cost to obtain API credentials (via OAuth 2.0 or private app access tokens)."
+        },
+        "api": {
+          "types": [
+            "REST"
+          ],
+          "breadth": "broad",
+          "documentation_url": "https://developers.hubspot.com/docs/api/overview"
+        },
+        "mcp": {
+          "status": "official",
+          "official": true,
+          "url": "https://developers.hubspot.com/ai-tools/mcp"
+        },
+        "buildability": {
+          "verdict": "ready",
+          "blocker": null,
+          "reason": "HubSpot provides robust, well-documented REST APIs, self-serve free developer accounts, flexible authentication (OAuth 2.0 and private app tokens), and official Model Context Protocol (MCP) server support."
+        },
+        "evidence": [
+          {
+            "claim": "HubSpot private apps provide a static access token generated within the HubSpot account, which is used as a Bearer token.",
+            "url": "https://developers.hubspot.com/docs/apps/legacy-apps/private-apps/overview",
+            "source_type": "official_docs",
+            "excerpt": "Private apps provide a static access token generated within the HubSpot account, which does not expire and is used as a Bearer token in your request header."
+          },
+          {
+            "claim": "HubSpot public apps require an OAuth 2.0 flow, where users grant permissions and your app exchanges an authorization code for tokens.",
+            "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/oauth/working-with-oauth",
+            "source_type": "official_docs",
+            "excerpt": "Public apps require an OAuth 2.0 flow, where users grant permissions and your app exchanges an authorization code for short-lived access tokens and refresh tokens."
+          },
+          {
+            "claim": "Developers can create free HubSpot developer accounts and test accounts to access public APIs at no cost.",
+            "url": "https://developers.hubspot.com/developer-platform-basics",
+            "source_type": "official_docs",
+            "excerpt": "You can create a free HubSpot account to use for development; there is no cost to build apps."
+          },
+          {
+            "claim": "HubSpot offers an official Remote HubSpot MCP Server for natural language interaction with CRM data.",
+            "url": "https://developers.hubspot.com/ai-tools/mcp",
+            "source_type": "official_docs",
+            "excerpt": "The Remote HubSpot MCP Server connects MCP-compatible AI tools to your HubSpot CRM data, enabling secure, natural language read and write access to contacts, deals, and marketing content."
+          }
+        ],
+        "confidence": "high",
+        "research_notes": "HubSpot is exceptionally well-documented for developers, offering comprehensive REST APIs covering CRM objects, marketing, sales, and custom objects. Both private app static tokens and public app OAuth 2.0 are fully supported."
+      }
+    },
+    {
+      "app": "Twenty",
+      "tokens": 18991,
+      "seconds": 10.44,
+      "quality_pass": true,
+      "record": {
+        "app": "Twenty",
+        "category": "CRM and Sales",
+        "description": "Modern open-source CRM platform offering flexible data models, REST and GraphQL APIs, and developer extensions.",
+        "auth_methods": [
+          "oauth2",
+          "token"
+        ],
+        "credential_access": {
+          "classification": "self_serve_free",
+          "details": "Developers can self-host Twenty for free or sign up for cloud tiers, generating workspace API keys or OAuth credentials directly from the settings menu."
+        },
+        "api": {
+          "types": [
+            "REST",
+            "GraphQL"
+          ],
+          "breadth": "broad",
+          "documentation_url": "https://docs.twenty.com/developers/extend/api"
+        },
+        "mcp": {
+          "status": "community",
+          "official": false,
+          "url": "https://github.com/jezweb/twenty-mcp"
+        },
+        "buildability": {
+          "verdict": "ready",
+          "blocker": null,
+          "reason": "Twenty provides fully documented REST and GraphQL APIs, self-serve free developer access via self-hosting or cloud accounts, and standard token/OAuth2 authentication."
+        },
+        "evidence": [
+          {
+            "claim": "Twenty offers both REST and GraphQL APIs, automatically generated from your specific workspace schema.",
+            "url": "https://docs.twenty.com/developers/extend/api",
+            "source_type": "official_docs",
+            "excerpt": "Twenty offers both REST and GraphQL APIs, which are automatically generated from your specific workspace schema."
+          },
+          {
+            "claim": "Authentication is handled via the Authorization header using the Bearer scheme with API keys or OAuth 2.0.",
+            "url": "https://twentyhq-twenty.mintlify.app/developers/api/authentication",
+            "source_type": "official_docs",
+            "excerpt": "Authentication is handled via the Authorization header using the Bearer scheme."
+          },
+          {
+            "claim": "Community-maintained MCP servers exist for Twenty CRM to allow LLM agents to interact with workspace data.",
+            "url": "https://github.com/jezweb/twenty-mcp/",
+            "source_type": "community_github",
+            "excerpt": "The Twenty CRM MCP server is an MCP server that lets LLM agents read/write your Twenty CRM data."
+          }
+        ],
+        "confidence": "high",
+        "research_notes": "Twenty is an open-source CRM with robust REST and GraphQL APIs, self-serve developer access, and community MCP support."
+      }
+    },
+    {
+      "app": "Shopify",
+      "tokens": 26297,
+      "seconds": 13.57,
+      "quality_pass": true,
+      "record": {
+        "app": "Shopify",
+        "category": "Ecommerce",
+        "description": "Leading global commerce platform providing powerful REST and GraphQL APIs for managing online stores, products, orders, and customers.",
+        "auth_methods": [
+          "oauth2"
+        ],
+        "credential_access": {
+          "classification": "self_serve_free",
+          "details": "Developers can sign up for a free Shopify Partner account and create unlimited free development stores for building and testing integrations."
+        },
+        "api": {
+          "types": [
+            "REST",
+            "GraphQL"
+          ],
+          "breadth": "broad",
+          "documentation_url": "https://shopify.dev/docs/api"
+        },
+        "mcp": {
+          "status": "official",
+          "official": true,
+          "url": "https://shopify.dev/docs/api/app-ui/using-mcp"
+        },
+        "buildability": {
+          "verdict": "ready",
+          "blocker": null,
+          "reason": "Shopify offers extensive, well-documented REST and GraphQL APIs, free developer onboarding via partner accounts and development stores, standard OAuth 2.0 authentication, and official MCP support."
+        },
+        "evidence": [
+          {
+            "claim": "Shopify provides OAuth 2.0 authentication flows including authorization code grant and token exchange for API access.",
+            "url": "https://shopify.dev/docs/apps/build/authentication-authorization/access-tokens",
+            "source_type": "official_docs",
+            "excerpt": "Shopify provides two primary OAuth 2.0 flows to acquire access tokens, which are required for authenticated API requests."
+          },
+          {
+            "claim": "Developers can sign up for a free Shopify Partner account to create free development stores for testing.",
+            "url": "https://help.shopify.com/en/partners/about",
+            "source_type": "official_docs",
+            "excerpt": "You can create an unlimited number of development stores directly from the Stores tab in your Partner Dashboard. These stores are free of charge..."
+          },
+          {
+            "claim": "Shopify publishes official Model Context Protocol (MCP) servers such as @shopify/dev-mcp for development support.",
+            "url": "https://shopify.dev/docs/api/app-ui/using-mcp",
+            "source_type": "official_docs",
+            "excerpt": "The Shopify Dev MCP server is the primary tool for app and theme development, enabling AI agents to search documentation, validate GraphQL and Liquid code..."
+          }
+        ],
+        "confidence": "high",
+        "research_notes": "Shopify has exceptional developer support, comprehensive API documentation, powerful GraphQL and REST endpoints, and official MCP tooling."
+      }
+    }
+  ],
+  "fast": [
+    {
+      "app": "HubSpot",
+      "tokens": 7584,
+      "seconds": 14.68,
+      "quality_pass": false,
+      "record": {
+        "app": "HubSpot",
+        "category": "CRM and Sales",
+        "description": "Comprehensive CRM and inbound marketing, sales, and service platform providing broad API access for managing contacts, companies, deals, and tickets.",
+        "auth_methods": [
+          "oauth2",
+          "token"
+        ],
+        "credential_access": {
+          "classification": "self_serve_free",
+          "details": "Developers can sign up for a free HubSpot developer account at no cost, which provides access to developer dashboards, test accounts, and the ability to create Private Apps or public OAuth apps."
+        },
+        "api": {
+          "types": [
+            "REST"
+          ],
+          "breadth": "broad",
+          "documentation_url": "https://developers.hubspot.com/docs/apis/overview"
+        },
+        "mcp": {
+          "status": "official",
+          "official": true,
+          "url": "https://developers.hubspot.com/ai-tools/mcp"
+        },
+        "buildability": {
+          "verdict": "ready",
+          "blocker": null,
+          "reason": "HubSpot offers a rich, well-documented REST API, self-serve free developer credentials, standard OAuth 2.0 / Private App access tokens, and even official Model Context Protocol (MCP) server integration support."
+        },
+        "evidence": [
+          {
+            "claim": "HubSpot supports OAuth 2.0 and Private App static tokens for authentication.",
+            "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview",
+            "source_type": "official_docs",
+            "excerpt": "For multi-account or Marketplace distributions, use OAuth 2.0. Private Apps are designed for single-account access, providing a static access token."
+          },
+          {
+            "claim": "HubSpot developer accounts are free to set up and obtain credentials without payment or approval.",
+            "url": "https://developers.hubspot.com/developer-platform-basics",
+            "source_type": "official_docs",
+            "excerpt": "You can create a free HubSpot developer account at no cost by signing up on the HubSpot Developer Platform website."
+          },
+          {
+            "claim": "HubSpot provides an official Model Context Protocol (MCP) server.",
+            "url": "https://developers.hubspot.com/ai-tools/mcp",
+            "source_type": "official_docs",
+            "excerpt": "HubSpot MCP Server: Acts as a secure, hosted bridge for AI agents to interact with CRM data."
+          }
+        ],
+        "confidence": "high",
+        "research_notes": "HubSpot has sunsetted legacy global API keys, replacing them with Private Apps (static tokens) and full OAuth 2.0. Official MCP servers (both remote and local CLI tools) are available and generally accessible."
+      }
+    },
+    {
+      "app": "Twenty",
+      "tokens": 15291,
+      "seconds": 10.55,
+      "quality_pass": true,
+      "record": {
+        "app": "Twenty",
+        "category": "CRM and Sales",
+        "description": "Open-source CRM platform providing modern REST and GraphQL APIs for managing customer data, companies, opportunities, and workspace records.",
+        "auth_methods": [
+          "api_key",
+          "oauth2",
+          "token"
+        ],
+        "credential_access": {
+          "classification": "self_serve_free",
+          "details": "Developers can sign up for a free cloud workspace or self-host Twenty entirely for free, generating API keys and configuring OAuth directly from workspace settings without payment or vendor sales approval."
+        },
+        "api": {
+          "types": [
+            "REST",
+            "GraphQL"
+          ],
+          "breadth": "broad",
+          "documentation_url": "https://docs.twenty.com/developers/extend/api"
+        },
+        "mcp": {
+          "status": "community",
+          "official": false,
+          "url": "https://github.com/cberkom/twenty-crm-mcp-server"
+        },
+        "buildability": {
+          "verdict": "ready",
+          "blocker": null,
+          "reason": "Twenty offers robust, self-serve developer access via cloud workspaces or self-hosting, full REST and GraphQL APIs, flexible token/API key and OAuth authentication, and existing community MCP support."
+        },
+        "evidence": [
+          {
+            "claim": "Twenty provides both REST and GraphQL APIs for workspace extension and data management.",
+            "url": "https://docs.twenty.com/developers/extend/api",
+            "source_type": "official_docs",
+            "excerpt": "Twenty provides both REST and GraphQL APIs for managing workspace data and schema configuration."
+          },
+          {
+            "claim": "Twenty supports API keys, OAuth 2.0, and tokens for authentication using the Bearer scheme.",
+            "url": "https://twentyhq-twenty.mintlify.app/developers/api/authentication",
+            "source_type": "official_docs",
+            "excerpt": "To authenticate your requests, you must include your credentials in the Authorization header using the Bearer scheme."
+          },
+          {
+            "claim": "Community-maintained Model Context Protocol (MCP) servers exist for Twenty CRM integration.",
+            "url": "https://github.com/cberkom/twenty-crm-mcp-server",
+            "source_type": "community_github",
+            "excerpt": null
+          }
+        ],
+        "confidence": "high",
+        "research_notes": "Twenty is an open-source CRM with transparent cloud and self-hosted options. API access is fully self-serve and provides both REST and GraphQL models."
+      }
+    },
+    {
+      "app": "Shopify",
+      "tokens": 21246,
+      "seconds": 10.87,
+      "quality_pass": true,
+      "record": {
+        "app": "Shopify",
+        "category": "Ecommerce",
+        "description": "Leading ecommerce platform providing robust REST and GraphQL APIs for managing storefronts, products, orders, customers, and inventory.",
+        "auth_methods": [
+          "oauth2",
+          "token"
+        ],
+        "credential_access": {
+          "classification": "self_serve_free",
+          "details": "Developers can sign up for a free Shopify Partner account to create development stores and obtain API credentials / access tokens without payment or vendor sales contact."
+        },
+        "api": {
+          "types": [
+            "REST",
+            "GraphQL"
+          ],
+          "breadth": "broad",
+          "documentation_url": "https://shopify.dev/docs/api"
+        },
+        "mcp": {
+          "status": "community",
+          "official": false,
+          "url": "https://github.com/aserper/shopify-mcp"
+        },
+        "buildability": {
+          "verdict": "ready",
+          "blocker": null,
+          "reason": "Shopify provides free developer onboarding, extensive REST and GraphQL APIs, standard OAuth 2.0 and token authentication, and community-maintained MCP servers."
+        },
+        "evidence": [
+          {
+            "claim": "Shopify supports OAuth 2.0 flows and token exchange for API authentication.",
+            "url": "https://shopify.dev/docs/apps/build/authentication-authorization/access-tokens",
+            "source_type": "official_docs",
+            "excerpt": "Depending on the app type, you must implement one of three OAuth 2.0 flows: Token Exchange, Authorization Code Grant, or Client Credentials Grant."
+          },
+          {
+            "claim": "Developers can sign up for a free Shopify Partner account to access development tools and APIs.",
+            "url": "https://shopify.dev/docs/apps/build/dev-dashboard/get-api-access-tokens",
+            "source_type": "official_docs",
+            "excerpt": "To authenticate with Shopify and acquire an access token, apps use your client ID and client secret, found in the Dev Dashboard."
+          },
+          {
+            "claim": "Community-maintained Model Context Protocol (MCP) servers exist for Shopify integration.",
+            "url": "https://github.com/aserper/shopify-mcp",
+            "source_type": "community_github",
+            "excerpt": null
+          }
+        ],
+        "confidence": "high",
+        "research_notes": "Shopify developer platform offers full self-serve capabilities via the Shopify Partner program and dev dashboard. Both REST and GraphQL APIs are deeply supported."
+      }
+    }
+  ]
+}

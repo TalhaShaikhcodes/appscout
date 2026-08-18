@@ -1,0 +1,52 @@
+{
+  "app": "Stripe",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Stripe authenticates API requests using API keys via HTTP Basic Auth or Bearer tokens, and supports OAuth 2.0.",
+      "agent_value": "api_key, oauth2",
+      "status": "supported",
+      "reason": "The official documentation confirms that Stripe uses API keys via HTTP Basic Auth or Bearer tokens, and supports OAuth 2.0.",
+      "source_url": "https://docs.stripe.com/api/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Stripe account instantly to obtain test-mode API keys and use the dashboard without payment.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Stripe provides self-serve free test-mode API keys and dashboards instantly upon signup.",
+      "source_url": "https://docs.stripe.com/api/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Stripe offers a broad REST API.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Stripe's API documentation demonstrates a comprehensive, broad REST API surface.",
+      "source_url": "https://docs.stripe.com/api",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Stripe provides an official Model Context Protocol (MCP) server for AI assistants and developer tools.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official documentation confirms that Stripe provides an official Model Context Protocol (MCP) server at https://mcp.stripe.com.",
+      "source_url": "https://docs.stripe.com/mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Stripe offers an extremely robust REST API, self-service free test credentials, API keys and OAuth 2.0 authentication, broad coverage across global financial operations, and an official MCP server.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying claims regarding authentication, credential access, API breadth, and official MCP support are fully verified by official documentation.",
+      "source_url": "https://docs.stripe.com/api/authentication",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

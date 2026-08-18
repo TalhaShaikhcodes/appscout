@@ -1,0 +1,52 @@
+{
+  "app": "Xero",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Xero uses OAuth 2.0 for API authentication.",
+      "agent_value": "oauth2",
+      "status": "supported",
+      "reason": "Official Xero developer documentation fully supports OAuth 2.0 usage for authentication and authorization.",
+      "source_url": "https://developer.xero.com/faq/oauth2",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Xero developer account to create apps and obtain OAuth 2.0 credentials without upfront payment.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Developer registration and account creation on Xero Developer is self-service and free.",
+      "source_url": "https://github.com/XeroAPI/xero-mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Xero provides a broad REST API.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Xero maintains a comprehensive REST API covering accounting, contacts, invoices, and various other financial endpoints.",
+      "source_url": "https://developer.xero.com/documentation/api/accounting/overview",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Xero provides an official open-source MCP server.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The GitHub repository under the official XeroAPI organization (XeroAPI/xero-mcp-server) confirms an official first-party MCP server implementation.",
+      "source_url": "https://github.com/XeroAPI/xero-mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Xero provides a broad REST API, self-service free developer credential access, standard OAuth 2.0 authentication, and an official open-source MCP server.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying foundational capabilities (authentication, credentials, API, and MCP) are verified and supported.",
+      "source_url": "https://github.com/XeroAPI/xero-mcp-server",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

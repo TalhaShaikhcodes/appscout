@@ -1,0 +1,52 @@
+{
+  "app": "Pipedrive",
+  "category": "CRM and Sales",
+  "description": "Pipedrive is a web-based Sales CRM and pipeline management tool designed to help sales teams manage leads, deals, and activities.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free developer sandbox account via the Pipedrive Developers Corner without payment or vendor approval to obtain API tokens or OAuth credentials."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://pipedrive.readme.io/docs/core-api-concepts-about-pipedrive-api"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://www.pipedrive.com/en/features/mcp-server"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Pipedrive offers robust REST APIs, simple API token and OAuth 2.0 authentication, free developer sandbox environments, and native official MCP server support."
+  },
+  "evidence": [
+    {
+      "claim": "Pipedrive API supports personal API tokens via the x-api-token header and OAuth 2.0 for public apps.",
+      "url": "https://pipedrive.readme.io/docs/core-api-concepts-authentication",
+      "source_type": "official_docs",
+      "excerpt": "For API token integrations, you must provide your unique API token in the x-api-token header for every request. For public apps in the Pipedrive Marketplace, you must use OAuth 2.0."
+    },
+    {
+      "claim": "Pipedrive provides free developer sandbox accounts for building and testing integrations.",
+      "url": "https://pipedrive.readme.io/docs/developer-sandbox-account",
+      "source_type": "official_docs",
+      "excerpt": "Pipedrive provides free developer sandbox accounts specifically for building and testing integrations in an isolated environment."
+    },
+    {
+      "claim": "Pipedrive provides an official native Model Context Protocol (MCP) server.",
+      "url": "https://www.pipedrive.com/en/features/mcp-server",
+      "source_type": "official_docs",
+      "excerpt": "Pipedrive MCP Server | Connect Claude & ChatGPT to Your CRM | Pipedrive"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Pipedrive provides extremely straightforward API access with both personal API tokens and OAuth 2.0, robust documentation, free developer sandbox environments, and official native MCP support."
+}

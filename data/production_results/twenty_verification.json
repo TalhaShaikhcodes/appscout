@@ -1,0 +1,54 @@
+{
+  "app": "Twenty",
+  "overall_status": "needs_review",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Twenty supports API authentication via Bearer tokens (API keys) and OAuth 2.0.",
+      "agent_value": "oauth2, token",
+      "status": "supported",
+      "reason": "Official documentation explicitly states that authentication is handled via the Authorization header using a Bearer token (API key) and also supports OAuth-based access for external apps.",
+      "source_url": "https://docs.twenty.com/developers/extend/api",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Twenty is an open-source CRM that allows free self-hosting on your own infrastructure with self-serve API keys.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official pricing and docs confirm Twenty is open-source and free to self-host, and developers can generate API keys directly in the workspace settings.",
+      "source_url": "https://twenty.com/pricing",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Twenty provides REST and GraphQL APIs with broad capability including Core and Metadata APIs.",
+      "agent_value": "REST, GraphQL",
+      "status": "supported",
+      "reason": "Official docs confirm both Core and Metadata APIs are available as REST and GraphQL, generated from workspace schemas with robust functionality.",
+      "source_url": "https://docs.twenty.com/developers/extend/api",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Twenty has community MCP server support.",
+      "agent_value": "community",
+      "status": "supported",
+      "reason": "The cited GitHub discussion shows that the MCP server was created by a community member (Jdu278) rather than officially maintained by twentyhq, matching the 'community' status.",
+      "source_url": "https://github.com/twentyhq/twenty/discussions/13995",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Twenty is ready for building with open-source self-hosting, auto-generated REST and GraphQL APIs, API token & OAuth 2.0 auth, and community MCP support.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components (API access, authentication methods, self-hosted option, and community tools) are verified and supported by official or direct sources.",
+      "source_url": "https://docs.twenty.com/developers/extend/api",
+      "corrected_value": null
+    }
+  ],
+  "issues": [
+    "MCP server is a community contribution rather than officially maintained, which aligns with the research record's classification but should be noted for integration planning."
+  ]
+}

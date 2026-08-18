@@ -1,0 +1,53 @@
+{
+  "app": "Gorgias",
+  "category": "Support and Helpdesk",
+  "description": "Gorgias is an e-commerce helpdesk and customer support platform that centralizes tickets, live chat, and customer data.",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "basic"
+  ],
+  "credential_access": {
+    "classification": "paid_required",
+    "details": "Gorgias requires a paid subscription helpdesk plan for permanent production API/integration access, though a 7-day free trial is available."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developers.gorgias.com/reference/introduction"
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://github.com/benpalmer1/Gorgias-MCP-Server"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Gorgias provides a comprehensive REST API and supports both OAuth2 and Basic Auth/API Keys, but requires a paid subscription plan for ongoing production API access."
+  },
+  "evidence": [
+    {
+      "claim": "Gorgias uses REST with JSON and supports HTTP Basic authentication for private apps and OAuth 2.0 for public apps.",
+      "url": "https://developers.gorgias.com/reference/authentication",
+      "source_type": "official_docs",
+      "excerpt": "For authentication, private apps use HTTP Basic with an API key... Public apps must use OAuth2 to obtain a bearer access_token."
+    },
+    {
+      "claim": "Gorgias requires a paid subscription for helpdesk plans, with API access tied to these active subscriptions.",
+      "url": "https://www.gorgias.com/pricing",
+      "source_type": "official_docs",
+      "excerpt": "Gorgias Pricing – Build the customer support suite that fits your needs. (API/integration access is tied to active paid helpdesk plans)."
+    },
+    {
+      "claim": "Community MCP servers exist for Gorgias, such as benpalmer1/Gorgias-MCP-Server.",
+      "url": "https://github.com/benpalmer1/Gorgias-MCP-Server",
+      "source_type": "community_github",
+      "excerpt": "benpalmer1/Gorgias-MCP-Server is a TypeScript-based MCP server exposing the Gorgias helpdesk API with multiple tools."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Gorgias has a very thorough REST API with well-documented endpoints for tickets, customers, and events. Authentication supports both API keys (Basic auth) for private apps and OAuth2 for public apps. Production developer/API access requires a paid plan (classified as paid_required). Community Model Context Protocol (MCP) servers exist on GitHub, but none are officially maintained or published by Gorgias."
+}

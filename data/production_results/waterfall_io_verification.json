@@ -1,0 +1,52 @@
+{
+  "app": "Waterfall.io",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Waterfall.io API authentication uses an API key passed via the x-api-key header.",
+      "agent_value": "api_key",
+      "status": "supported",
+      "reason": "Official documentation confirms that all API requests are authenticated using the x-api-key header.",
+      "source_url": "https://docs.waterfall.io/v1/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers must book a call or contact sales to obtain API access as there is no self-serve signup.",
+      "agent_value": "contact_sales",
+      "status": "supported",
+      "reason": "The official booking/demo and info pages state that users must book a demo or contact sales / chat with the founders to get started.",
+      "source_url": "https://www.waterfall.io/book-a-call",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Waterfall.io provides a REST API with narrow/focused endpoints for contact and company enrichment and prospecting.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Official documentation details a REST-based API structure covering contact and company enrichment, prospecting, and email verification endpoints.",
+      "source_url": "https://docs.waterfall.io/v1/introduction",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "No Model Context Protocol (MCP) server exists for Waterfall.io.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "There is no official or community MCP server found for Waterfall.io.",
+      "source_url": "https://docs.waterfall.io/v1/introduction",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Waterfall.io has a documented REST API, but requires contacting sales for access and lacks self-serve credentials or an MCP server, introducing onboarding friction.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The verified findings confirm a documented REST API authenticated via API keys, requiring sales contact/demo for credential onboarding and having no MCP server.",
+      "source_url": "https://docs.waterfall.io/v1/introduction",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

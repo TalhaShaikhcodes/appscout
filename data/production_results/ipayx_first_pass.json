@@ -1,0 +1,39 @@
+{
+  "app": "iPayX",
+  "category": "Finance and Fintech",
+  "description": "Financial analytics and foreign exchange auditing platform providing tools to audit FX transactions against mid-market rates and detect hidden fees.",
+  "auth_methods": [
+    "none"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Public endpoints and core forensic tools do not require authentication or API keys for basic FX rate lookups and audits."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "narrow",
+    "documentation_url": "https://ipayx.ai/docs"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://github.com/ipayx-technologies/mcp-fx-audit"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "iPayX provides an official, publicly accessible MCP server (mcp-fx-audit) with zero authentication friction for core FX auditing tools."
+  },
+  "evidence": [
+    {
+      "claim": "iPayX provides an official MCP server for FX auditing and mid-market rate checks.",
+      "url": "https://github.com/ipayx-technologies/mcp-fx-audit",
+      "source_type": "official_github",
+      "excerpt": "iPAYX-Technologies/mcp-fx-audit"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "iPayX provides an official MCP server for FX audits with no authentication required for standard checks."
+}

@@ -1,0 +1,55 @@
+{
+  "app": "systeme.io",
+  "overall_status": "needs_review",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "To authenticate with the Systeme.io Public API, you must include your generated API key in the X-API-Key header.",
+      "agent_value": "api_key",
+      "status": "supported",
+      "reason": "Official docs directly confirm that authentication is performed via API key sent in the X-API-Key header.",
+      "source_url": "https://developer.systeme.io/reference/api",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free systeme.io account and generate public API keys directly from the account profile settings without payment or approval.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official documentation confirms keys are generated directly from profile settings after signing up for an account.",
+      "source_url": "https://developer.systeme.io/reference/api",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "All-in-one marketing platform providing sales funnels, email marketing, affiliate program management, and online courses via a REST API with narrow breadth.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Official documentation confirms a RESTful API covering contacts, tags, contact fields, automation rules, bookings, and funnels.",
+      "source_url": "https://developer.systeme.io/reference/api",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "none_found",
+      "agent_value": "none_found",
+      "status": "contradicted",
+      "reason": "Official documentation documents an official Systeme.io MCP Server (Model Context Protocol bridge) available at https://developer.systeme.io/docs/mcp-server.md.",
+      "source_url": "https://developer.systeme.io/docs/mcp-server.md",
+      "corrected_value": "official"
+    },
+    {
+      "field": "buildability",
+      "claim": "Technically buildable using REST APIs and API key authentication with self-serve free access, but has narrow API breadth covering fewer core domains compared to major enterprise marketing platforms, and no official MCP server found.",
+      "agent_value": "ready_with_friction",
+      "status": "contradicted",
+      "reason": "The verdict reasoning is contradicted because an official MCP server exists, and the buildability verdict should be updated to account for official MCP support.",
+      "source_url": "https://developer.systeme.io/docs/mcp-server.md",
+      "corrected_value": "ready"
+    }
+  ],
+  "issues": [
+    "The research record missed the official Systeme.io MCP server documentation at https://developer.systeme.io/docs/mcp-server.md, incorrectly marking mcp status as none_found.",
+    "Buildability reason incorrectly claims no official MCP server found."
+  ]
+}

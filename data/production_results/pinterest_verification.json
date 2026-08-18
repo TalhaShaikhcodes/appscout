@@ -1,0 +1,52 @@
+{
+  "app": "Pinterest",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Pinterest API uses OAuth 2.0 for authorization and token exchange.",
+      "agent_value": "oauth2",
+      "status": "supported",
+      "reason": "Official developer documentation confirms that Pinterest uses an OAuth 2.0 flow for token exchange and authentication.",
+      "source_url": "https://developers.pinterest.com/docs/getting-started/authentication/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers must submit an application through the My Apps dashboard to receive API access.",
+      "agent_value": "admin_approval",
+      "status": "supported",
+      "reason": "Official documentation specifies that developers must create a business account and submit an application request for trial/production access, which undergoes manual review.",
+      "source_url": "https://developers.pinterest.com/docs/getting-started/connect-app/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Pinterest provides broad REST APIs for programmatic management.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Official documentation confirms a comprehensive REST API (v5) supporting boards, pins, analytics, and marketing capabilities.",
+      "source_url": "https://developers.pinterest.com/docs/getting-started/authentication/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Community-maintained MCP servers exist for Pinterest, such as clugtu/pinterest-mcp.",
+      "agent_value": "community",
+      "status": "supported",
+      "reason": "The cited GitHub repository is an open-source community project rather than an officially maintained Pinterest MCP server.",
+      "source_url": "https://github.com/clugtu/pinterest-mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Technically buildable using standard OAuth 2.0 and REST APIs, with review friction.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The buildability verdict is consistent with standard OAuth 2.0 REST endpoints, accompanied by required business account creation and developer application review.",
+      "source_url": "https://developers.pinterest.com/docs/getting-started/authentication/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

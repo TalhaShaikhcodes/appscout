@@ -1,0 +1,52 @@
+{
+  "app": "Twenty",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Twenty supports API keys, OAuth tokens, and JWTs for authentication via Bearer tokens.",
+      "agent_value": "api_key, oauth2, jwt, bearer_token",
+      "status": "supported",
+      "reason": "Official documentation confirms support for API keys, OAuth tokens, and JWT, with all methods utilizing the Bearer token authorization header.",
+      "source_url": "https://twentyhq-twenty.mintlify.app/developers/api/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can self-host the open-source CRM or sign up for a free cloud tier, generating API keys and OAuth tokens directly from workspace settings.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Evidence confirms that developers can either self-host or use free/cloud setups, and API keys are self-generated directly under workspace settings.",
+      "source_url": "https://docs.twenty.com/developers/extend/api",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Twenty provides both REST and GraphQL APIs for managing CRM data.",
+      "agent_value": "REST, GraphQL, REST+GraphQL",
+      "status": "supported",
+      "reason": "Official documentation explicitly confirms both Core and Metadata APIs are available as fully supported REST and GraphQL endpoints generated from the workspace schema.",
+      "source_url": "https://docs.twenty.com/developers/extend/api",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Community-maintained MCP servers exist for Twenty CRM.",
+      "agent_value": "community",
+      "status": "supported",
+      "reason": "GitHub repository source confirms the existence of community-maintained Model Context Protocol servers for Twenty CRM.",
+      "source_url": "https://github.com/cberkom/twenty-crm-mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Twenty provides fully open-source code, self-serve free workspace creation, comprehensive REST and GraphQL APIs, API key/OAuth support, and available community MCP servers.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components—authentication, credential access, REST/GraphQL APIs, and community MCP servers—are fully verified and support a 'ready' buildability status.",
+      "source_url": "https://docs.twenty.com/developers/extend/api",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

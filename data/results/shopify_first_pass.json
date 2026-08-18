@@ -1,0 +1,53 @@
+{
+  "app": "Shopify",
+  "category": "Ecommerce",
+  "description": "Cloud-based ecommerce platform enabling businesses to create, customize, and manage online stores across multiple sales channels.",
+  "auth_methods": [
+    "oauth2",
+    "bearer_token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Shopify Partner account and create development stores or custom apps without upfront payment or formal vendor approval."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "GraphQL"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://shopify.dev/docs/api"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://www.npmjs.com/package/@shopify/dev-mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Comprehensive REST and GraphQL APIs are available with self-serve developer access via Shopify Partners, standard OAuth2/access token authentication, and official dev-mcp tooling."
+  },
+  "evidence": [
+    {
+      "claim": "Shopify Admin API uses OAuth-based access tokens derived from app client credentials.",
+      "url": "https://shopify.dev/docs/apps/build/authentication-authorization/client-secrets",
+      "source_type": "official_docs",
+      "excerpt": "For client-credentials, POST to https://{shop}.myshopify.com/admin/oauth/access_token with grant_type=client_credentials, client_id, client_secret, then send the returned access_token in X-Shopify-Access-Token on both REST and GraphQL Admin requests."
+    },
+    {
+      "claim": "Shopify provides both REST and GraphQL APIs with broad coverage of ecommerce resources.",
+      "url": "https://shopify.dev/docs/api",
+      "source_type": "official_docs",
+      "excerpt": "Explore Shopify's APIs, including GraphQL and REST Admin and Storefront APIs."
+    },
+    {
+      "claim": "Shopify publishes an official dev-mcp package for Model Context Protocol integration.",
+      "url": "https://www.npmjs.com/package/@shopify/dev-mcp",
+      "source_type": "official_docs",
+      "excerpt": "@shopify/dev-mcp is a CLI tool to set up a Shopify Dev MCP server."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Shopify offers fully documented REST and GraphQL Admin/Storefront APIs, robust OAuth2/Access Token mechanisms, free developer account onboarding via Shopify Partners, and official MCP support (@shopify/dev-mcp)."
+}

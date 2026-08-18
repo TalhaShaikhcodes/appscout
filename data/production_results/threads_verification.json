@@ -1,0 +1,52 @@
+{
+  "app": "Threads",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Threads API uses OAuth 2.0 user access tokens for authentication.",
+      "agent_value": "oauth2",
+      "status": "supported",
+      "reason": "Official documentation explicitly states that the Threads API uses OAuth 2.0 'Threads user access tokens' for authentication via the authorization window and code exchange endpoints.",
+      "source_url": "https://developers.facebook.com/docs/threads/get-started/get-access-tokens-and-permissions/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can self-register for a Meta Developer account, create an app with the Threads API use case, and obtain user access tokens for testing without payment.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official documentation confirms self-service app creation and use case configuration through the Meta App Dashboard without mandatory upfront payment.",
+      "source_url": "https://developers.facebook.com/docs/development/create-an-app/threads-use-case/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Threads API provides medium breadth for posting and retrieving user insights via REST and OAuth2 tokens.",
+      "agent_value": "REST, medium",
+      "status": "supported",
+      "reason": "Official documentation details REST endpoints for posts, replies, media, profiles, and insights, matching a medium breadth classification.",
+      "source_url": "https://developers.facebook.com/docs/threads/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "No official Model Context Protocol (MCP) server integration found.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "No official or community MCP integration was found in the documentation or repositories for Meta Threads.",
+      "source_url": "https://developers.facebook.com/docs/threads/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Technically buildable with a REST API and OAuth 2.0 user access tokens, but has onboarding friction due to Meta's app setup and permission review requirements for production use.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The verdict accurately follows from the verified REST API availability, OAuth 2.0 auth methods, free self-serve credential model, and documented Meta app review and configuration requirements.",
+      "source_url": "https://developers.facebook.com/docs/development/create-an-app/threads-use-case/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

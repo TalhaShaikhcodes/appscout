@@ -1,0 +1,52 @@
+{
+  "app": "Freshdesk",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Freshdesk API uses HTTP Basic Authentication with an API key as the username and a dummy password (X).",
+      "agent_value": "basic, token",
+      "status": "supported",
+      "reason": "Official documentation confirms that Freshdesk uses HTTP Basic Authentication where the API key is passed as the username and a dummy password (such as 'X') is used.",
+      "source_url": "https://developer.freshdesk.com/api/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "You can sign up for a 14-day free trial on the Freshdesk website which gives access to API capabilities.",
+      "agent_value": "self_serve_trial",
+      "status": "supported",
+      "reason": "Official support/pricing documentation confirms a 14-day free trial providing access to product features, including API capabilities.",
+      "source_url": "https://support.freshdesk.com/support/solutions/articles/50000011778-understanding-freshdesk-pricing-plans",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Freshdesk provides a broad REST API covering tickets, contacts, companies, solutions, and more.",
+      "agent_value": "REST, broad",
+      "status": "supported",
+      "reason": "Official API documentation confirms a comprehensive RESTful API covering tickets, contacts, companies, agent management, and various other helpdesk resources.",
+      "source_url": "https://developer.freshdesk.com/api/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Freshworks provides an official Freshdesk MCP server in Early Access beta.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official support documentation explicitly describes the Freshworks Model Context Protocol (MCP) integration in Freshdesk (EAP) as an official offering.",
+      "source_url": "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk-eap-",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Freshdesk provides a comprehensive REST API and standard API key/Basic authentication, but full ongoing API access requires a paid plan (free trial expires after 14 days).",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The buildability verdict appropriately follows from the verified REST API availability, API key authentication, official MCP integration, and the requirement of a paid plan after the 14-day trial.",
+      "source_url": "https://developer.freshdesk.com/api/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

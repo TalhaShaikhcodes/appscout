@@ -1,0 +1,52 @@
+{
+  "app": "Zoho CRM",
+  "category": "CRM and Sales",
+  "description": "Zoho CRM is a comprehensive customer relationship management platform offering sales force automation, marketing automation, and extensive developer tools.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Zoho Developer Edition account without payment or vendor approval to register applications and obtain OAuth 2.0 credentials."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://www.zoho.com/crm/developer/mcp.html"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Zoho CRM provides a broad REST API and free Developer Edition accounts with official MCP support, but requires managing OAuth 2.0 token generation flows and client registration."
+  },
+  "evidence": [
+    {
+      "claim": "Zoho CRM API uses OAuth 2.0 for authentication via the Zoho Developer Console.",
+      "url": "https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html",
+      "source_type": "official_docs",
+      "excerpt": "Zoho CRM API uses OAuth 2.0 for authentication. To authenticate, you must register your application in the Zoho Developer Console to obtain a client ID and client secret."
+    },
+    {
+      "claim": "Zoho CRM offers a free Developer Edition intended for building, testing, and training purposes.",
+      "url": "https://www.zoho.com/crm/developer/docs/dev-edition.html",
+      "source_type": "official_docs",
+      "excerpt": "Zoho CRM offers a free Developer Edition intended for building, testing, and training purposes."
+    },
+    {
+      "claim": "Zoho provides official pre-built Model Context Protocol (MCP) servers for Zoho CRM.",
+      "url": "https://www.zoho.com/crm/developer/mcp.html",
+      "source_type": "official_docs",
+      "excerpt": "MCP for Zoho CRM: AI Agent Servers for Secure CRM Access"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Zoho CRM is fully equipped with broad REST APIs, official SDKs, free Developer Edition signups, and official native MCP servers, with standard OAuth 2.0 onboarding friction."
+}

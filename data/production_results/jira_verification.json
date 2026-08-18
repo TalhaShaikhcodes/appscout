@@ -1,0 +1,52 @@
+{
+  "app": "Jira",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Jira Cloud REST APIs support OAuth 2.0 and Basic authentication using API tokens.",
+      "agent_value": "oauth2, basic",
+      "status": "supported",
+      "reason": "The official documentation confirms that Jira Cloud REST APIs support OAuth 2.0 and Basic HTTP authentication using API tokens.",
+      "source_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-authentication/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Jira Cloud instance and generate API tokens or configure OAuth 2.0 applications directly through Atlassian account settings without contacting sales.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Jira Cloud provides free instances for developers and self-service API token generation and OAuth configuration through Atlassian account settings.",
+      "source_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-authentication/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Jira provides a comprehensive REST API covering issues, workflows, sprints, and projects.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "The official REST API v3 documentation covers extensive platform endpoints for managing issues, custom fields, workflows, and projects.",
+      "source_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-authentication/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Atlassian provides an official remote MCP server bridging Jira, Confluence, and other products.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official repository under the Atlassian organization (`atlassian/atlassian-mcp-server`) explicitly documents the official remote Model Context Protocol server for Jira and other products.",
+      "source_url": "https://github.com/atlassian/atlassian-mcp-server/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Jira provides a comprehensive REST API, fully self-serve developer credentials via API tokens and OAuth2, and an official Model Context Protocol (MCP) server maintained by Atlassian.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying claims regarding authentication, self-serve credentials, REST API breadth, and official MCP support are fully verified by documentation and vendor repositories.",
+      "source_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-authentication/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

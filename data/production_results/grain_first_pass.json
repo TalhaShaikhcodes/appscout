@@ -1,0 +1,45 @@
+{
+  "app": "Grain",
+  "category": "AI, Research and Media-native",
+  "description": "AI-powered meeting recording, transcription, and highlight clipping platform.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can register apps and obtain OAuth2 credentials on a self-serve basis via the Grain developer platform."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "medium",
+    "documentation_url": "https://developers.grain.com/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://developers.grain.com/"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Grain provides a well-documented REST API with self-serve OAuth2 credential access, clear authentication flows, and an official MCP server."
+  },
+  "evidence": [
+    {
+      "claim": "Grain API uses OAuth2 with Authorization Code flow and PKCE extension.",
+      "url": "https://developers.grain.com/",
+      "source_type": "official_docs",
+      "excerpt": "To authenticate with the Grain API using OAuth2, you must implement a standard Authorization Code flow that supports the PKCE extension."
+    },
+    {
+      "claim": "Grain provides an official Model Context Protocol (MCP) server.",
+      "url": "https://developers.grain.com/",
+      "source_type": "official_docs",
+      "excerpt": "Official MCP server documentation for integrating Grain meeting transcripts."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Official documentation from developers.grain.com confirms OAuth2 authentication and MCP support."
+}

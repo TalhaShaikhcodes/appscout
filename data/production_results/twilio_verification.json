@@ -1,0 +1,52 @@
+{
+  "app": "Twilio",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Twilio authenticates API requests with HTTP Basic Authentication using API Keys or Account SID / Auth Token.",
+      "agent_value": "basic, token",
+      "status": "supported",
+      "reason": "Official Twilio documentation explicitly confirms that Twilio uses HTTP Basic authentication with API Key / API Key Secret or Account SID / Auth Token.",
+      "source_url": "https://www.twilio.com/docs/usage/requests-to-twilio",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free trial account on Twilio to obtain an Account SID, Auth Token, and API keys without immediate payment or sales contact, though trial accounts have restrictions on recipients and features until upgraded.",
+      "agent_value": "self_serve_trial",
+      "status": "supported",
+      "reason": "Twilio's self-serve trial account model allows instant access and API credential generation with standard telephony and recipient limitations.",
+      "source_url": "https://www.twilio.com/docs/usage/requests-to-twilio",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Twilio provides broad REST APIs and SDKs.",
+      "agent_value": "REST, SDK",
+      "status": "supported",
+      "reason": "Documentation and official resources confirm comprehensive REST APIs across multiple services and supported official SDKs.",
+      "source_url": "https://www.twilio.com/docs/usage/requests-to-twilio",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Twilio Labs maintains an official Model Context Protocol (MCP) server repository.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The GitHub repository under twilio-labs/mcp is officially maintained by Twilio Labs and explicitly documented as the official MCP server implementation for Twilio APIs.",
+      "source_url": "https://github.com/twilio-labs/mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Twilio has a mature, broad REST API and official MCP implementation, but trial accounts have messaging restrictions (e.g. verified numbers only) and require upgrading with a payment method for full production capabilities.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "All foundational integration elements (authentication, credentials, APIs, MCP) are verified, and trial account constraints represent standard operational friction.",
+      "source_url": "https://www.twilio.com/docs/usage/requests-to-twilio",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

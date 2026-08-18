@@ -1,0 +1,47 @@
+{
+  "app": "NotebookLM",
+  "category": "AI, Research and Media-native",
+  "description": "Google's AI-powered notebook and research assistant for summarizing, querying, and interacting with uploaded documents and sources.",
+  "auth_methods": [
+    "other",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "unknown",
+    "details": "Google does not provide a public official consumer API for NotebookLM. Programmatic access is limited to unofficial community-built libraries relying on browser session cookies and reverse-engineered endpoints."
+  },
+  "api": {
+    "types": [
+      "None",
+      "Other"
+    ],
+    "breadth": "narrow",
+    "documentation_url": null
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://github.com/jacob-bd/notebooklm-mcp"
+  },
+  "buildability": {
+    "verdict": "blocked",
+    "blocker": "No official public developer API exists; building an integration requires relying on unofficial, reverse-engineered client wrappers and cookie authentication that are prone to breakage.",
+    "reason": "Because Google provides no official public API or developer credential model for NotebookLM, building an official or robust agent toolkit is blocked without relying on fragile unofficial wrappers."
+  },
+  "evidence": [
+    {
+      "claim": "There is no public consumer API for NotebookLM provided by Google.",
+      "url": "https://webaistack.com/mastering-the-notebook-lm-api-a-comprehensive-guide-for-developers-and-data-scientists/",
+      "source_type": "third_party",
+      "excerpt": "There is no public consumer API for NotebookLM. Programmatic access for consumer users relies on unofficial community wrappers that simulate web interactions or use undocumented RPC endpoints."
+    },
+    {
+      "claim": "Community developers have created unofficial MCP servers for NotebookLM.",
+      "url": "https://github.com/jacob-bd/notebooklm-mcp",
+      "source_type": "community_github",
+      "excerpt": "Community-built MCP servers exist to bridge NotebookLM with AI assistants via unofficial APIs."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "NotebookLM lacks any official developer API, making a direct official agent toolkit blocked unless using community reverse-engineered tools."
+}

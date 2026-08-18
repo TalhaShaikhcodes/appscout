@@ -1,0 +1,57 @@
+{
+  "app": "Plain",
+  "category": "Support and Helpdesk",
+  "description": "Plain is an API-first customer support platform that centralizes customer communications and operations.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "paid_required",
+    "details": "Plain requires a paid subscription for full features/production usage. A trial is available, but there is no permanently free plan."
+  },
+  "api": {
+    "types": [
+      "GraphQL"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://help.plain.com/article/api-quickstart"
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://github.com/rembaumann/plain-mcp-server"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Plain provides a well-documented GraphQL API and self-serve credential generation from workspace settings, but requires a paid subscription plan, creating onboarding friction."
+  },
+  "evidence": [
+    {
+      "claim": "Plain is an API-first customer support platform that exposes its entire functionality through a single GraphQL endpoint.",
+      "url": "https://help.plain.com/article/api-quickstart",
+      "source_type": "official_docs",
+      "excerpt": "Plain is an API-first customer support platform that exposes its entire functionality through a single GraphQL endpoint."
+    },
+    {
+      "claim": "To authenticate, generate an API key from Settings in your Plain workspace and include this key as a Bearer token in the Authorization header.",
+      "url": "https://help.plain.com/article/api-quickstart",
+      "source_type": "official_docs",
+      "excerpt": "To authenticate, generate an API key from Settings in your Plain workspace. Include this key as a Bearer token in the Authorization header of every request."
+    },
+    {
+      "claim": "Plain does not offer a permanently free tier; a paid subscription is required.",
+      "url": "https://help.plain.com/article/pricing",
+      "source_type": "official_support",
+      "excerpt": "Plain does not offer a free tier. The platform requires a paid subscription for all regular usage."
+    },
+    {
+      "claim": "Community MCP servers exist for Plain, such as rembaumann/plain-mcp-server.",
+      "url": "https://github.com/rembaumann/plain-mcp-server",
+      "source_type": "community_github",
+      "excerpt": "rembaumann/plain-mcp-server provides a server that offers read-only access to threads, customers, and analytics."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Plain is an API-first customer support tool that relies heavily on a comprehensive GraphQL API. Authentication uses API keys passed via Bearer tokens. Credentials can be generated in the workspace settings, but since Plain is a paid SaaS product without a permanent free tier, credential access falls under paid_required (with trial evaluation available). Community MCP servers exist, but no official vendor-maintained MCP server was found."
+}

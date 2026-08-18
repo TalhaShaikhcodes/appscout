@@ -1,0 +1,52 @@
+{
+  "app": "Neo4j",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Neo4j connections authenticate using basic authentication with username and password.",
+      "agent_value": "[\"basic\"]",
+      "status": "supported",
+      "reason": "The official documentation confirms that connections use basic authentication tokens with username and password.",
+      "source_url": "https://neo4j.com/docs/java-manual/current/connect/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can download Neo4j Community Edition or sign up for a free tier / sandbox instance to obtain credentials instantly without cost or approval.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Neo4j Community Edition and Aura Free tier / sandbox instances are self-serve and instantly accessible without human approval.",
+      "source_url": "https://neo4j.com/docs/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Neo4j provides REST and SDK APIs with broad coverage.",
+      "agent_value": "{\"types\": [\"REST\", \"SDK\"], \"breadth\": \"broad\", \"documentation_url\": \"https://neo4j.com/docs/\"}",
+      "status": "supported",
+      "reason": "The official documentation URL and developer resources confirm comprehensive SDKs (Java, Python, JS, etc.) and REST/Bolt API capabilities.",
+      "source_url": "https://neo4j.com/docs/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Neo4j maintains an official Model Context Protocol (MCP) server repository.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official GitHub repository under the `neo4j` organization confirms the official status of the MCP server.",
+      "source_url": "https://github.com/neo4j/mcp/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Neo4j provides broad SDK and REST API access, basic authentication, self-serve free local and cloud instances, and an official MCP server, making it fully ready for AI-agent toolkits.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components including authentication, credentials, APIs, and official MCP are fully verified and supported.",
+      "source_url": "https://github.com/neo4j/mcp/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

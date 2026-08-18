@@ -1,0 +1,52 @@
+{
+  "app": "Podio",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Podio uses OAuth 2.0 for API authentication and requires registering an application to obtain client credentials.",
+      "agent_value": "oauth2",
+      "status": "supported",
+      "reason": "The official documentation confirms that Podio uses OAuth 2.0 and requires registering an application to obtain a client_id and client_secret.",
+      "source_url": "https://podio.github.io/podio-js/authentication/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Podio offers API access on its free account tier with rate limits.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Podio provides a free account tier allowing developers to sign up and register applications without vendor approval or upfront payment.",
+      "source_url": "https://docs.sharefile.com/en-us/podio/using-podio/upgrade-and-billing/free-version-features",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Podio provides a comprehensive REST API and SDK support with broad breadth.",
+      "agent_value": "REST, SDK",
+      "status": "supported",
+      "reason": "The official documentation and SDK guides confirm a broad REST API surface and official SDKs (such as podio-js).",
+      "source_url": "https://podio.github.io/podio-js/authentication/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Podio provides an official MCP server integration.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official support documentation details the official Podio MCP Server integration guide and endpoints.",
+      "source_url": "https://support.sharefile.com/s/article/Podio-MCP-Server-Integration-Guide-ShareFile-1778762090571",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Podio provides a comprehensive REST API and free account tier with official MCP support, but requires setting up OAuth 2.0 application registration and client management.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "All underlying claims regarding authentication, credential access, API, and MCP status are fully supported by official documentation.",
+      "source_url": "https://support.sharefile.com/s/article/Podio-MCP-Server-Integration-Guide-ShareFile-1778762090571",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

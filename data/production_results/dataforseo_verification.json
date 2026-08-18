@@ -1,0 +1,52 @@
+{
+  "app": "DataForSEO",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "DataForSEO APIs use HTTP Basic Authentication with login and password credentials.",
+      "agent_value": "['basic']",
+      "status": "supported",
+      "reason": "Official documentation explicitly states that DataForSEO API uses HTTP Basic Authentication with API login and password credentials passed in the authorization header.",
+      "source_url": "https://docs.dataforseo.com/v3/#getting-started",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "DataForSEO requires a paid account balance/deposit to obtain and use API credentials, as requests are billed on a pay-per-use basis.",
+      "agent_value": "paid_required",
+      "status": "supported",
+      "reason": "Official pricing and billing documentation confirms that while a small trial credit may be available on registration, continuous API usage requires a paid balance deposit with a minimum payment requirement.",
+      "source_url": "https://docs.dataforseo.com/v3/#pricing",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "DataForSEO provides broad REST APIs for SERP data, keyword research, backlinks, and on-page auditing.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Official documentation confirms the API uses standard REST technology and covers comprehensive SEO and digital marketing endpoints.",
+      "source_url": "https://docs.dataforseo.com/v3/#getting-started",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "No MCP server found.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "No official Model Context Protocol (MCP) server or integration is provided or documented by DataForSEO.",
+      "source_url": "https://docs.dataforseo.com/v3/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Technically buildable using standard HTTP Basic Authentication and broad REST APIs, but has onboarding friction because a paid funds deposit is required before generating usable API credentials.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The verification of auth methods, API breadth, and credential access model all accurately support the ready_with_friction buildability verdict.",
+      "source_url": "https://docs.dataforseo.com/v3/#getting-started",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

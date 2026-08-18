@@ -1,0 +1,51 @@
+{
+  "app": "LinkedIn Ads",
+  "category": "Marketing, Ads, Email and Social",
+  "description": "LinkedIn Marketing Developer Platform provides APIs for managing ad accounts, campaigns, creatives, and pulling advertising analytics on LinkedIn.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "admin_approval",
+    "details": "Developers can sign up and create apps in the LinkedIn Developer Portal, but accessing the Marketing APIs requires submitting an application request and product approval/vetting by LinkedIn."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://learn.microsoft.com/en-us/linkedin/marketing/"
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://github.com/Nuraveda-Labs/linkedin-ads-mcp"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Technically buildable using OAuth 2.0 and REST APIs, but has meaningful onboarding friction due to mandatory product-level approval, developer portal vetting, and tiered access reviews required for the Marketing Developer Platform."
+  },
+  "evidence": [
+    {
+      "claim": "LinkedIn Marketing Developer Platform uses OAuth 2.0 Authorization Code Flow for access tokens.",
+      "url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authorization-code-flow",
+      "source_type": "official_docs",
+      "excerpt": "authorization-code-flow"
+    },
+    {
+      "claim": "Accessing LinkedIn Marketing APIs requires submitting an application request and product approval in the developer portal.",
+      "url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access",
+      "source_type": "official_docs",
+      "excerpt": "getting-access"
+    },
+    {
+      "claim": "Community-maintained MCP servers exist for LinkedIn Ads, such as Nuraveda-Labs/linkedin-ads-mcp.",
+      "url": "https://github.com/Nuraveda-Labs/linkedin-ads-mcp",
+      "source_type": "community_github",
+      "excerpt": "Nuraveda-Labs/linkedin-ads-mcp"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "LinkedIn Ads provides a broad REST API and standard OAuth 2.0 support, but obtaining product access requires explicit review and approval from LinkedIn."
+}

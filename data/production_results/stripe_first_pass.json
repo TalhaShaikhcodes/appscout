@@ -1,0 +1,46 @@
+{
+  "app": "Stripe",
+  "category": "Finance and Fintech",
+  "description": "Payment processing platform for online businesses, providing a comprehensive suite of APIs for financial services and commerce.",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Stripe account instantly to obtain test-mode API keys and use the dashboard without payment."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://docs.stripe.com/api"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://docs.stripe.com/mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Stripe offers an extremely robust REST API, self-service free test credentials, API keys and OAuth 2.0 authentication, broad coverage across global financial operations, and an official MCP server."
+  },
+  "evidence": [
+    {
+      "claim": "Stripe authenticates API requests using API keys via HTTP Basic Auth or Bearer tokens, and supports OAuth 2.0.",
+      "url": "https://docs.stripe.com/api/authentication",
+      "source_type": "official_docs",
+      "excerpt": "Stripe authenticates API requests using API keys... For cross-origin requests, use the Authorization: Bearer header... OAuth 2.0 is also supported."
+    },
+    {
+      "claim": "Stripe provides an official Model Context Protocol (MCP) server for AI assistants and developer tools.",
+      "url": "https://docs.stripe.com/mcp",
+      "source_type": "official_docs",
+      "excerpt": "Stripe’s official Model Context Protocol (MCP) server lets MCP clients (AI agents/IDE plugins) securely call Stripe tools to interact with the Stripe API."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Stripe is exceptionally well-documented, has fully self-serve free developer access with test mode, supports API keys/OAuth, and maintains an official MCP server."
+}

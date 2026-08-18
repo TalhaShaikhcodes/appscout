@@ -1,0 +1,52 @@
+{
+  "app": "Harvest",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Harvest API v2 supports both Personal Access Tokens and OAuth 2.0 authentication.",
+      "agent_value": "[\"oauth2\", \"token\"]",
+      "status": "supported",
+      "reason": "Official documentation confirms support for both Personal Access Tokens and OAuth 2.0 application flows.",
+      "source_url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free trial to access accounts, generate personal access tokens, or register OAuth 2.0 applications without contacting sales.",
+      "agent_value": "self_serve_trial",
+      "status": "supported",
+      "reason": "Developers can self-register and generate tokens/OAuth apps via Harvest ID developers section without sales intervention.",
+      "source_url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Harvest provides a well-structured REST API v2 with broad coverage.",
+      "agent_value": "[\"REST\"]",
+      "status": "supported",
+      "reason": "Documentation and endpoint structures confirm a comprehensive REST API v2 covering time tracking, projects, tasks, clients, invoices, etc.",
+      "source_url": "https://help.getharvest.com/api-v2/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Community-maintained MCP servers exist for Harvest integration.",
+      "agent_value": "community",
+      "status": "supported",
+      "reason": "GitHub repository confirmation shows an unofficial, community-maintained Model Context Protocol server (ianaleck/harvest-mcp-server).",
+      "source_url": "https://github.com/ianaleck/harvest-mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Harvest provides a stable REST API v2, self-service personal access tokens and OAuth 2.0 authentication, broad coverage for time tracking and project management resources, and community MCP integrations.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components (auth, credential access, REST API, community MCP) are fully supported by evidence, making the buildability status correct.",
+      "source_url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

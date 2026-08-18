@@ -1,0 +1,46 @@
+{
+  "app": "DealCloud",
+  "category": "CRM and Sales",
+  "description": "DealCloud (by Intapp) is a specialized CRM and deal management platform tailored for private equity, investment banking, and financial services.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "contact_sales",
+    "details": "DealCloud is an enterprise-grade financial CRM requiring an existing paid enterprise subscription and administrator configuration to provision API credentials and client IDs."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://api.docs.dealcloud.com/docs/token"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "DealCloud provides a well-documented REST API with OAuth2 client credentials flow, but requires an existing enterprise subscription and administrator setup, making independent developer onboarding gated behind sales/admin approval."
+  },
+  "evidence": [
+    {
+      "claim": "DealCloud uses OAuth2 Client Credentials flow for authentication.",
+      "url": "https://api.docs.dealcloud.com/docs/token",
+      "source_type": "official_docs",
+      "excerpt": "DealCloud uses OAuth2 Client Credentials flow for authentication. To obtain an access token, send a POST request to the token endpoint with your client ID, API key, and required scopes."
+    },
+    {
+      "claim": "API access requires administrative setup and enablement within DealCloud user management.",
+      "url": "https://api.docs.dealcloud.com/docs/apikeys",
+      "source_type": "official_docs",
+      "excerpt": "Obtaining an API Key - DealCloud API Docs"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "DealCloud offers robust enterprise REST APIs and SDKs with standard OAuth2 client credentials authentication, but is restricted to enterprise accounts requiring administrative setup."
+}

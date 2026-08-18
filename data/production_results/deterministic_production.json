@@ -1,0 +1,2494 @@
+{
+  "summary": {
+    "total": 100,
+    "passes": 94,
+    "hard_failures": 6,
+    "warnings_only": 22
+  },
+  "results": [
+    {
+      "app": "Salesforce",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/sforce_rest_api.htm",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developer.salesforce.com/signup?d=70130000000EjH",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/overview",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "HubSpot",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.hubspot.com/developer-platform-basics",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.hubspot.com/ai-tools/mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Pipedrive",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://pipedrive.readme.io/docs/core-api-concepts-authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://pipedrive.readme.io/docs/developer-sandbox-account",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.pipedrive.com/en/features/mcp-server",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Attio",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://docs.attio.com/rest-api/guides/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://attio.com/help/reference/workspace-settings-billing/attio-plans-and-features",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Twenty",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://docs.twenty.com/developers/extend/api",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://twenty.com/pricing",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Podio",
+      "passes": false,
+      "errors": [
+        "Evidence URL appears dead: https://support.sharefile.com/s/article/Podio-MCP-Server-Integration-Guide-ShareFile-1778762090571"
+      ],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://podio.github.io/podio-js/authentication/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://docs.sharefile.com/en-us/podio/using-podio/upgrade-and-billing/free-version-features",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://support.sharefile.com/s/article/Podio-MCP-Server-Integration-Guide-ShareFile-1778762090571",
+          "status": "dead",
+          "status_code": 404,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Zoho CRM",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.zoho.com/crm/developer/docs/dev-edition.html",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.zoho.com/crm/developer/mcp.html",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Close",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developer.close.com/api/overview",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://close.com/crm-trial",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Copper",
+      "passes": false,
+      "errors": [
+        "Credential access is marked self_serve_trial but evidence indicates API access is plan-gated or admin-controlled beyond the trial period.",
+        "Evidence URL appears dead: https://www.copper.com/pricing-starter"
+      ],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developer.copper.com/introduction/authentication.html",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.copper.com/pricing-starter",
+          "status": "dead",
+          "status_code": 404,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "DealCloud",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://api.docs.dealcloud.com/docs/token",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://api.docs.dealcloud.com/docs/apikeys",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Zendesk",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developer.zendesk.com/documentation/api-basics/getting-started/getting-a-trial-or-sponsored-account-for-development/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developer.zendesk.com/api-reference/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/markusvankempen/zendesk-mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Intercom",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.intercom.com/docs/build-an-integration/getting-started",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.intercom.com/docs/guides/mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.intercom.com/docs/references/rest-api/api.intercom.io",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Freshdesk",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Evidence URL returned access-denied (403): https://developer.freshdesk.com/api/",
+        "Evidence URL returned access-denied (403): https://developer.freshdesk.com/api/"
+      ],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developer.freshdesk.com/api/",
+          "status": "access_denied",
+          "status_code": 403,
+          "error": null
+        },
+        {
+          "url": "https://support.freshdesk.com/support/solutions/articles/50000011778-understanding-freshdesk-pricing-plans",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk-eap-",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developer.freshdesk.com/api/",
+          "status": "access_denied",
+          "status_code": 403,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Front",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Ready verdict used with self_serve_trial credential access; consider ready_with_friction."
+      ],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://dev.frontapp.com/docs/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://dev.frontapp.com/docs/welcome",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://community.front.com/announcements-63/front-s-mcp-server-bring-front-into-your-ai-workflows-3958",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://dev.frontapp.com/reference/introduction",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Pylon",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access",
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://docs.usepylon.com/pylon-docs/developer/api/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://docs.usepylon.com/pylon-docs/developer/api",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://support.usepylon.com/articles/4735104435-how-do-i-create-an-api-token",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "LiveAgent",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://faq.liveagent.com/535002-LiveAgent-API-v1-vs-v3-Authentication-Differences-API-Key-Management-and-Resolving-403-Errors",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://support.liveagent.com/911737-API-v3",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Plain",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://help.plain.com/article/api-quickstart",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://help.plain.com/article/api-quickstart",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://help.plain.com/article/pricing",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/rembaumann/plain-mcp-server",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Help Scout",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "http://docs.helpscout.net/article/1140-help-desk-api",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/drewburchfield/help-scout-mcp-server",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Gorgias",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developers.gorgias.com/reference/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.gorgias.com/pricing",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/benpalmer1/Gorgias-MCP-Server",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Gladly",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access",
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developer.gladly.com/rest/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.gladly.com/pricing",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Slack",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://docs.slack.dev/apis/web-api/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://api.slack.com/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://docs.slack.dev/ai/slack-mcp-server/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Twilio",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://www.twilio.com/docs/usage/requests-to-twilio",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/twilio-labs/mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Zoho Cliq",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access"
+      ],
+      "url_checks": [
+        {
+          "url": "https://www.zoho.com/cliq/help/restapi/v3/oauth/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.zoho.com/cliq/help/platform/zoho-cliq-mcp-tools.html",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Lark",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://open.larksuite.com/document/server-docs/api-call-guide/calling-process/get-access-token",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/mcp_introduction",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Pumble",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access"
+      ],
+      "url_checks": [
+        {
+          "url": "https://docs.pumble.com/#description/api-endpoints-usage",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://pumble.com/help/integrations/automation-workflow-integrations/how-to-use-the-pumble-mcp-server/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Discord",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Third-party evidence source: https://mcp.directory/blog/discord-mcp-complete-guide-2026"
+      ],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://docs.discord.com/developers/reference",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://docs.discord.com/developers/quick-start/getting-started",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://mcp.directory/blog/discord-mcp-complete-guide-2026",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Telegram",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://core.telegram.org/bots/api",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://core.telegram.org/bots/tutorial",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/mcp-telegram/mcp-telegram",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "WhatsApp Business",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developers.facebook.com/docs/whatsapp/cloud-api/reference/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/tkhattar14/whatsapp-business-mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Aircall",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developer.aircall.io/docs/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://aircall.io/c/free-trial/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/themobilefirstco/aircall-mcp-server",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Vonage",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Ready verdict used with self_serve_trial credential access; consider ready_with_friction."
+      ],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developer.vonage.com/en/getting-started/concepts/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://api.support.vonage.com/hc/en-us/articles/212554438-What-are-the-limitations-of-a-trial-account",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developer.vonage.com/en/mcp-server/overview",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Google Ads",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developers.google.com/google-ads/api/rest/auth",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.google.com/google-ads/api/docs/access-levels",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Meta Ads",
+      "passes": false,
+      "errors": [
+        "Evidence URL appears dead: https://github.com/richardpowellus/meta-ads-mcp-server"
+      ],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developers.facebook.com/docs/marketing-api/get-started/authentication/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.facebook.com/docs/marketing-api/get-started/authorization/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/richardpowellus/meta-ads-mcp-server",
+          "status": "dead",
+          "status_code": 404,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "LinkedIn Ads",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authorization-code-flow",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/Nuraveda-Labs/linkedin-ads-mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "GoHighLevel",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Evidence URL returned access-denied (403): https://ghlfocus.com/gohighlevel-api-v2-token-vs-oauth/",
+        "Third-party evidence source: https://ghlfocus.com/gohighlevel-api-v2-token-vs-oauth/"
+      ],
+      "missing_evidence_topics": [
+        "credential_access"
+      ],
+      "url_checks": [
+        {
+          "url": "https://ghlfocus.com/gohighlevel-api-v2-token-vs-oauth/",
+          "status": "access_denied",
+          "status_code": 403,
+          "error": null
+        },
+        {
+          "url": "https://help.gohighlevel.com/support/solutions/articles/155000005741-how-to-setup-and-use-the-highlevel-mcp-server",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Mailchimp",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://mailchimp.com/developer/marketing/docs/fundamentals/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://mailchimp.com/developer/marketing/docs/fundamentals/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/damientilman/mailchimp-mcp-server",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Klaviyo",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developers.klaviyo.com/en/docs/authenticate_",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.klaviyo.com/en/docs/get_started",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "systeme.io",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developer.systeme.io/reference/api",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://systeme.io/dashboard/profile/public-api-settings",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Pinterest",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developers.pinterest.com/docs/getting-started/authentication/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.pinterest.com/docs/getting-started/connect-app/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/clugtu/pinterest-mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Threads",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developers.facebook.com/docs/threads/get-started/get-access-tokens-and-permissions/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.facebook.com/docs/development/create-an-app/threads-use-case/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "SendGrid",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://www.twilio.com/docs/sendgrid/for-developers/sending-email/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.twilio.com/docs/sendgrid/ui/account-and-settings/api-keys",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Shopify",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "api"
+      ],
+      "url_checks": [
+        {
+          "url": "https://shopify.dev/docs/apps/build/authentication-authorization/access-tokens",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://shopify.dev/docs/api/app-ui/using-mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "WooCommerce",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "authentication",
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developer.woocommerce.com/docs/apis/rest-api/authentication/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "BigCommerce",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developer.bigcommerce.com/docs/start/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developer.bigcommerce.com/docs/start/about",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Salesforce Commerce Cloud",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access",
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developer.salesforce.com/docs/commerce/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Magento",
+      "passes": false,
+      "errors": [
+        "Evidence URL appears dead: https://developer.adobe.com/commerce/webservices/rest/introduction/",
+        "Evidence URL appears dead: https://developer.adobe.com/commerce/webservices/get-started/"
+      ],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access",
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developer.adobe.com/commerce/webservices/rest/introduction/",
+          "status": "dead",
+          "status_code": 404,
+          "error": null
+        },
+        {
+          "url": "https://developer.adobe.com/commerce/webservices/get-started/",
+          "status": "dead",
+          "status_code": 404,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Squarespace",
+      "passes": false,
+      "errors": [
+        "Evidence URL appears dead: https://developers.squarespace.com/quickstart",
+        "Evidence URL appears dead: https://support.squarespace.com/hc/en-us/articles/360000732808-API-keys"
+      ],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developers.squarespace.com/quickstart",
+          "status": "dead",
+          "status_code": 404,
+          "error": null
+        },
+        {
+          "url": "https://support.squarespace.com/hc/en-us/articles/360000732808-API-keys",
+          "status": "dead",
+          "status_code": 404,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Ecwid",
+      "passes": false,
+      "errors": [
+        "Evidence URL appears dead: https://support.ecwid.com/hc/en-us/articles/207100149-Ecwid-REST-API"
+      ],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://api-docs.ecwid.com/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://support.ecwid.com/hc/en-us/articles/207100149-Ecwid-REST-API",
+          "status": "dead",
+          "status_code": 404,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Gumroad",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://app.gumroad.com/api",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://help.gumroad.com/article/280-the-gumroad-api",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Amazon Selling Partner",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access",
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developer-docs.amazon.com/sp-api/docs/connecting-to-the-selling-partner-api",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developer-docs.amazon.com/sp-api/docs/registering-as-a-developer",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "fanbasis",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "authentication",
+        "credential_access",
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://fanbasis.com/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "DataForSEO",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://docs.dataforseo.com/v3/#getting-started",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://docs.dataforseo.com/v3/#pricing",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "SE Ranking",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://seranking.com/api/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://seranking.com/api/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Ahrefs",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access",
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://ahrefs.com/api",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://ahrefs.com/api",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "MrScraper",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://docs.mrscraper.com/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://mrscraper.com/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Apify",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://docs.apify.com/integrations/api",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://apify.com/pricing",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://docs.apify.com/platform/integrations/mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/apify/apify-mcp-server/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Firecrawl",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://docs.firecrawl.dev/api-reference/introduction",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.firecrawl.dev/pricing.md",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://docs.firecrawl.dev/mcp-server/connect",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Bright Data",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://docs.brightdata.com/api-reference/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://docs.brightdata.com/general/account/billing-and-pricing/payment-verification",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://docs.brightdata.com/ai/mcp-server/overview",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Sherlock",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "authentication",
+        "api"
+      ],
+      "url_checks": [
+        {
+          "url": "https://github.com/sherlock-project/sherlock",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/Burnsedia/sherlock-mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Waterfall.io",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://docs.waterfall.io/v1/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.waterfall.io/book-a-call",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Clay",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developers.clay.com/public-api/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://university.clay.com/docs/connect-to-clay-mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "GitHub",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/github/github-mcp-server",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Vercel",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://vercel.com/docs/rest-api/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://vercel.com/docs/agent-resources/vercel-mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Netlify",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://docs.netlify.com/build/build-with-ai/netlify-mcp-server/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Cloudflare",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developers.cloudflare.com/fundamentals/api/how-to/make-api-calls/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Supabase",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://supabase.com/docs/guides/getting-started/api-keys",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://supabase.com/docs/guides/ai-tools/mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Neo4j",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access",
+        "api"
+      ],
+      "url_checks": [
+        {
+          "url": "https://neo4j.com/docs/java-manual/current/connect/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/neo4j/mcp/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Snowflake",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access"
+      ],
+      "url_checks": [
+        {
+          "url": "https://docs.snowflake.com/en/en/developer-guide/snowflake-rest-api/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://docs.snowflake.com/en/en/sql-reference/sql/create-mcp-server",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "MongoDB Atlas",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.mongodb.com/docs/mcp-server/overview/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Datadog",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://docs.datadoghq.com/api/latest/authentication/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://docs.datadoghq.com/mcp_server/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Sentry",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://docs.sentry.io/api/auth/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/getsentry/sentry-mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Notion",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developers.notion.com/reference/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Airtable",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://airtable.com/developers/web/api/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://support.airtable.com/articles/9897799762-using-the-airtable-mcp-server",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Linear",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://linear.app/developers/graphql",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://linear.app/docs/mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Jira",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-authentication/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/atlassian/atlassian-mcp-server/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Asana",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developers.asana.com/docs/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.asana.com/docs/mcp-server",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Monday.com",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Non-canonical source used for an official claim: https://github.com/mondaycom/mcp"
+      ],
+      "missing_evidence_topics": [
+        "credential_access"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developer.monday.com/api-reference/docs/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/mondaycom/mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "ClickUp",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access"
+      ],
+      "url_checks": [
+        {
+          "url": "https://clickup.com/api/clickupreference/operation/AddTaskLink/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/33335772678423-What-is-ClickUp-MCP",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Coda",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access",
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://coda.io/developers",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Smartsheet",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Credential access is self_serve_free but evidence lacks an explicit free-access signal."
+      ],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://help.smartsheet.com/articles/2482389-generate-API-key",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Harvest",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Ready verdict used with self_serve_trial credential access; consider ready_with_friction."
+      ],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/ianaleck/harvest-mcp-server",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Stripe",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://docs.stripe.com/api/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://docs.stripe.com/mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Plaid",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access"
+      ],
+      "url_checks": [
+        {
+          "url": "https://plaid.com/docs/api/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://plaid.com/docs/resources/mcp/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Binance",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Credential access is self_serve_free but evidence lacks an explicit free-access signal.",
+        "Non-canonical source used for an official claim: https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md"
+      ],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/nirholas/Binance-MCP",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Paygent Connect",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Non-canonical source used for an official claim: https://docs.paygent.to/reference/api-reference/"
+      ],
+      "missing_evidence_topics": [
+        "authentication",
+        "credential_access",
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://docs.paygent.to/reference/api-reference/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "iPayX",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Credential access is self_serve_free but evidence lacks an explicit free-access signal."
+      ],
+      "missing_evidence_topics": [
+        "authentication",
+        "credential_access",
+        "api"
+      ],
+      "url_checks": [
+        {
+          "url": "https://github.com/ipayx-technologies/mcp-fx-audit",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "QuickBooks",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/intuit/quickbooks-online-mcp-server",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Xero",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developer.xero.com/faq/oauth2",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/XeroAPI/xero-mcp-server",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Brex",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Credential access is self_serve_free but evidence lacks an explicit free-access signal."
+      ],
+      "missing_evidence_topics": [
+        "credential_access"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developer.brex.com/guides/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developer.brex.com/guides/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developer.brex.com/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developer.brex.com/docs/mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Ramp",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Non-canonical source used for an official claim: https://github.com/ramp-public/ramp-mcp"
+      ],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://docs.ramp.com/llms-guides/authorization.txt",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://docs.ramp.com/llms-guides/getting-started.txt",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/ramp-public/ramp-mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "PitchBook",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Third-party evidence source: https://dlthub.com/context/source/pitchbook-api",
+        "Evidence URL returned access-denied (403): https://pitchbook.com/contact"
+      ],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://dlthub.com/context/source/pitchbook-api",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://pitchbook.com/contact",
+          "status": "access_denied",
+          "status_code": 403,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "NotebookLM",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Third-party evidence source: https://webaistack.com/mastering-the-notebook-lm-api-a-comprehensive-guide-for-developers-and-data-scientists/"
+      ],
+      "missing_evidence_topics": [
+        "authentication",
+        "credential_access"
+      ],
+      "url_checks": [
+        {
+          "url": "https://webaistack.com/mastering-the-notebook-lm-api-a-comprehensive-guide-for-developers-and-data-scientists/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://github.com/jacob-bd/notebooklm-mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Otter AI",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access"
+      ],
+      "url_checks": [
+        {
+          "url": "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://otter.ai/blog/otter-for-enterprise-connect-ai-to-ai-with-otters-mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Fathom",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Credential access is self_serve_free but evidence lacks an explicit free-access signal."
+      ],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://developers.fathom.ai/sdks/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.fathom.ai/mcp-docs",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Consensus",
+      "passes": true,
+      "errors": [],
+      "warnings": [],
+      "missing_evidence_topics": [
+        "credential_access"
+      ],
+      "url_checks": [
+        {
+          "url": "https://docs.consensus.app/reference",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://docs.consensus.app/docs/mcp.md",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Reducto",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Credential access is self_serve_free but evidence lacks an explicit free-access signal."
+      ],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://docs.reducto.ai/studio-account",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://docs.reducto.ai/studio-account",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Devin",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Ready verdict used with self_serve_trial credential access; consider ready_with_friction."
+      ],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://docs.devin.ai/api-reference/authentication",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://docs.devin.ai/work-with-devin/devin-mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "higgsfield",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Credential access is self_serve_free but evidence lacks an explicit free-access signal."
+      ],
+      "missing_evidence_topics": [
+        "authentication",
+        "credential_access"
+      ],
+      "url_checks": [
+        {
+          "url": "https://docs.higgsfield.ai/docs/how-to/introduction",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://higgsfield.ai/mcp",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Mermaid CLI",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Evidence URL returned access-denied (403): https://www.npmjs.com/package/@mermaid-js/mermaid-cli",
+        "Third-party evidence source: https://www.npmjs.com/package/@mermaid-js/mermaid-cli"
+      ],
+      "missing_evidence_topics": [
+        "mcp"
+      ],
+      "url_checks": [
+        {
+          "url": "https://github.com/mermaid-js/mermaid-cli",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://www.npmjs.com/package/@mermaid-js/mermaid-cli",
+          "status": "access_denied",
+          "status_code": 403,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "YouTube Transcript",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Credential access is self_serve_free but evidence lacks an explicit free-access signal."
+      ],
+      "missing_evidence_topics": [],
+      "url_checks": [
+        {
+          "url": "https://transcriptapi.com/docs/api/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://transcriptapi.com/docs/mcp/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "app": "Grain",
+      "passes": true,
+      "errors": [],
+      "warnings": [
+        "Credential access is self_serve_free but evidence lacks an explicit free-access signal."
+      ],
+      "missing_evidence_topics": [
+        "credential_access"
+      ],
+      "url_checks": [
+        {
+          "url": "https://developers.grain.com/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        },
+        {
+          "url": "https://developers.grain.com/",
+          "status": "reachable",
+          "status_code": 200,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

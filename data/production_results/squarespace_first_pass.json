@@ -1,0 +1,45 @@
+{
+  "app": "Squarespace",
+  "category": "Ecommerce",
+  "description": "Squarespace Developer Platform provides REST APIs for managing orders, inventory, products, and customer profiles on Squarespace sites.",
+  "auth_methods": [
+    "token"
+  ],
+  "credential_access": {
+    "classification": "paid_required",
+    "details": "Squarespace requires a paid website subscription or developer account plan to generate API keys and use the developer platform."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "medium",
+    "documentation_url": "https://developers.squarespace.com/commerce-apis"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Technically buildable using REST APIs and static API keys, but has onboarding friction due to the requirement of a paid Squarespace website plan to provision API credentials."
+  },
+  "evidence": [
+    {
+      "claim": "Squarespace APIs use static API keys/tokens passed via the Authorization header.",
+      "url": "https://developers.squarespace.com/quickstart",
+      "source_type": "official_docs",
+      "excerpt": "Squarespace API Quickstart and Authentication"
+    },
+    {
+      "claim": "API keys are generated from within a paid Squarespace site's Developer Tools settings.",
+      "url": "https://support.squarespace.com/hc/en-us/articles/360000732808-API-keys",
+      "source_type": "official_support",
+      "excerpt": "Generating API keys on Squarespace"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Squarespace provides a REST API using static API keys/tokens, but requires a paid subscription plan for credential generation."
+}

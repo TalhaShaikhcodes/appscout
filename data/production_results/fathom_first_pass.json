@@ -1,0 +1,46 @@
+{
+  "app": "Fathom",
+  "category": "AI, Research and Media-native",
+  "description": "AI-powered meeting assistant and video recording, transcription, and summarization platform.",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can obtain API keys directly from their Fathom account settings or register OAuth 2.0 applications on a self-serve basis without paying or contacting sales."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developers.fathom.ai/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://developers.fathom.ai/mcp-docs"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Fathom provides a well-documented REST API with self-serve credential access, flexible authentication (API keys and OAuth2), and an official MCP server."
+  },
+  "evidence": [
+    {
+      "claim": "Fathom supports both API keys and OAuth 2.0 for REST API authentication.",
+      "url": "https://developers.fathom.ai/sdks/authentication",
+      "source_type": "official_docs",
+      "excerpt": "Fathom provides two primary methods for REST API authentication: API keys and OAuth 2.0."
+    },
+    {
+      "claim": "Fathom provides an official Model Context Protocol (MCP) server.",
+      "url": "https://developers.fathom.ai/mcp-docs",
+      "source_type": "official_docs",
+      "excerpt": "Yes—there is an official Fathom MCP server. Fathom provides it at https://api.fathom.ai/mcp, letting you connect Fathom meeting data to MCP-compatible AI tools."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "All documentation is hosted on Fathom's official developer portal and is current."
+}

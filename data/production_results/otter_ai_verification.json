@@ -1,0 +1,52 @@
+{
+  "app": "Otter AI",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Otter.ai provides a public REST API authenticated via Bearer tokens.",
+      "agent_value": "token, oauth2",
+      "status": "supported",
+      "reason": "Official documentation explicitly confirms Bearer token authentication via API keys created in the Developer tab under Integrations.",
+      "source_url": "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Otter.ai's public API and enterprise integrations require an Enterprise workspace subscription and contact with sales/support or an account manager to provision credentials and enable access.",
+      "agent_value": "contact_sales",
+      "status": "supported",
+      "reason": "The documentation specifies that the API is available for Enterprise workspaces and requires contacting an account manager if the feature is not visible.",
+      "source_url": "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Otter.ai provides a public REST API with medium breadth covering channels, conversations, transcripts, audio downloads, and workspace details.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "The documentation details REST endpoints for channels, conversations, audio downloads, webhooks, and workspace information, demonstrating a medium-breadth REST API.",
+      "source_url": "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Otter offers an official Model Context Protocol (MCP) server for enterprise users.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official vendor blog announcement confirms the availability of Otter's official Model Context Protocol (MCP) Server for enterprise users.",
+      "source_url": "https://otter.ai/blog/otter-for-enterprise-connect-ai-to-ai-with-otters-mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Technically buildable with a working REST API and official MCP server, but API access is gated behind an Enterprise plan and requires sales/admin enablement.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "All underlying factors (authentication, credential model, REST API surface, and official MCP status) are fully verified by official documentation.",
+      "source_url": "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

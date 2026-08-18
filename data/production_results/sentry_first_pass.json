@@ -1,0 +1,47 @@
+{
+  "app": "Sentry",
+  "category": "Developer, Infra and Data platforms",
+  "description": "An application performance monitoring and error tracking software that helps developers monitor and fix crashes in real time.",
+  "auth_methods": [
+    "oauth2",
+    "token",
+    "basic"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can create an account, sign up for a free tier, and generate internal integration tokens, personal access tokens, or set up OAuth2 applications without contacting sales."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://docs.sentry.io/api/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://github.com/getsentry/sentry-mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Sentry provides a robust and comprehensive REST API with fully self-serve free developer access, multiple authentication options (OAuth2, tokens), and an officially maintained Model Context Protocol (MCP) server."
+  },
+  "evidence": [
+    {
+      "claim": "Sentry API authentication primarily uses Bearer tokens from internal integrations or personal tokens, OAuth2 authorization code grant flow, and legacy API keys using HTTP Basic auth.",
+      "url": "https://docs.sentry.io/api/auth/",
+      "source_type": "official_docs",
+      "excerpt": "Sentry API authentication primarily uses Bearer tokens passed via the Authorization header. You can obtain these tokens by creating internal integrations for organization-level access or personal tokens for user-specific access. For third-party applications, Sentry supports the OAuth2 authorization code grant flow."
+    },
+    {
+      "claim": "Sentry provides an official Model Context Protocol (MCP) server maintained under the getsentry GitHub organization.",
+      "url": "https://github.com/getsentry/sentry-mcp",
+      "source_type": "official_github",
+      "excerpt": "getsentry/sentry-mcp"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Sentry's API is well documented, features self-serve credential creation via internal integrations or personal auth tokens, and provides an official GitHub-hosted MCP server."
+}

@@ -1,0 +1,52 @@
+{
+  "app": "Bright Data",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Bright Data uses API keys for authentication, passed via the Authorization header as a Bearer token.",
+      "agent_value": "api_key",
+      "status": "supported",
+      "reason": "Official documentation confirms that Bright Data uses API keys passed in the Authorization header as a Bearer token.",
+      "source_url": "https://docs.brightdata.com/api-reference/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Personal accounts require payment verification (adding a payment method) to unlock proxy networks and API features.",
+      "agent_value": "self_serve_trial",
+      "status": "supported",
+      "reason": "Official documentation confirms that signing up with a personal email grants free credit, but unlocking proxy networks and certain APIs requires payment verification via adding a payment method (triggering pre-authorization without upfront charges).",
+      "source_url": "https://docs.brightdata.com/general/account/billing-and-pricing/payment-verification",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Bright Data provides a broad REST API for its web data and proxy platform.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Official documentation and reference confirm the REST API surface across multiple endpoints and proxy/scraping features.",
+      "source_url": "https://docs.brightdata.com/api-reference/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Bright Data provides an official Model Context Protocol (MCP) server for integrating scraping tools into AI assistants.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official documentation confirms the existence of the official Bright Data MCP server with cloud-managed and self-hosted options.",
+      "source_url": "https://docs.brightdata.com/ai/mcp-server/overview",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Bright Data has a broad REST API and official MCP server support, but requires payment verification for personal accounts, introducing onboarding friction.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The buildability verdict follows directly from verified authentication methods, credential access requirements, broad API coverage, and official MCP support.",
+      "source_url": "https://docs.brightdata.com/general/account/billing-and-pricing/payment-verification",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

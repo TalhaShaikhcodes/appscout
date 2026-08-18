@@ -1,0 +1,47 @@
+{
+  "app": "BigCommerce",
+  "category": "Ecommerce",
+  "description": "Comprehensive e-commerce platform providing REST and GraphQL APIs for managing catalogs, customers, orders, checkouts, and storefronts.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can self-register for a free trial or sandbox store account and generate API credentials or OAuth tokens directly through the control panel."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "GraphQL"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer.bigcommerce.com/docs/start/authentication"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Fully ready with broad REST and GraphQL APIs, self-serve store creation, and well-documented OAuth 2.0 / token authentication."
+  },
+  "evidence": [
+    {
+      "claim": "BigCommerce supports OAuth 2.0 and API/store-level tokens for authentication.",
+      "url": "https://developer.bigcommerce.com/docs/start/authentication",
+      "source_type": "official_docs",
+      "excerpt": "BigCommerce API Authentication"
+    },
+    {
+      "claim": "Developers can obtain credentials by creating a trial or sandbox store.",
+      "url": "https://developer.bigcommerce.com/docs/start/about",
+      "source_type": "official_docs",
+      "excerpt": "Get started with BigCommerce APIs"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "BigCommerce provides broad REST and GraphQL support with OAuth2 and token authentication."
+}

@@ -1,0 +1,52 @@
+{
+  "app": "Asana",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Asana offers personal access tokens and OAuth 2.0 as primary authentication methods for its API.",
+      "agent_value": "[\"oauth2\", \"token\"]",
+      "status": "supported",
+      "reason": "The official documentation confirms that Asana supports Personal Access Tokens (PATs) and OAuth 2.0 (alongside Service Accounts and OpenID Connect).",
+      "source_url": "https://developers.asana.com/docs/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can create free accounts, generate personal access tokens, or set up OAuth 2.0 applications directly in the Asana developer console without contacting sales.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Developers can sign up for free and use the developer console to generate personal access tokens or register OAuth apps without sales intervention.",
+      "source_url": "https://developers.asana.com/docs/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Asana provides a comprehensive REST API.",
+      "agent_value": "[\"REST\"]",
+      "status": "supported",
+      "reason": "The documentation and developer portal confirm a broad and comprehensive REST API covering the Asana Work Graph.",
+      "source_url": "https://developers.asana.com/docs/overview",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Asana maintains an official remote Model Context Protocol (MCP) server.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official documentation explicitly documents Asana's official Model Context Protocol (MCP) server and tools reference.",
+      "source_url": "https://developers.asana.com/docs/mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Asana provides a well-documented REST API with self-serve token and OAuth credential creation, alongside an officially maintained remote Model Context Protocol (MCP) server.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying claims regarding authentication, credential access, REST API availability, and the official MCP server are fully supported by official documentation.",
+      "source_url": "https://developers.asana.com/docs/authentication",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

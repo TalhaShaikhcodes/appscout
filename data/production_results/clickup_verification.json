@@ -1,0 +1,52 @@
+{
+  "app": "ClickUp",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "ClickUp API supports personal API tokens and OAuth 2.0 authorization code flow.",
+      "agent_value": "[\"oauth2\", \"token\"]",
+      "status": "supported",
+      "reason": "Official documentation confirms support for both Personal API Tokens and OAuth 2.0 authorization code flow.",
+      "source_url": "https://clickup.com/api/clickupreference/operation/AddTaskLink/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free ClickUp account and generate personal API tokens or configure OAuth 2.0 applications directly in the platform settings without contacting sales.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Developers can freely sign up for ClickUp and generate API tokens/configure OAuth directly through the platform.",
+      "source_url": "https://clickup.com/api/clickupreference/operation/AddTaskLink/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "ClickUp provides a broad REST API for managing tasks, lists, spaces, and custom fields.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Official REST API documentation confirms broad coverage of ClickUp workspace resources.",
+      "source_url": "https://clickup.com/api/clickupreference/operation/AddTaskLink/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "ClickUp provides an official hosted Model Context Protocol server.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official help documentation confirms the availability of an official ClickUp MCP server.",
+      "source_url": "https://help.clickup.com/hc/en-us/articles/33335772678423-What-is-ClickUp-MCP",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "ClickUp provides a well-documented REST API with self-serve token/OAuth credential creation, comprehensive documentation, and an official hosted Model Context Protocol (MCP) server.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components (auth, credential access, REST API, and official MCP) are verified and supported.",
+      "source_url": "https://help.clickup.com/hc/en-us/articles/33335772678423-What-is-ClickUp-MCP",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

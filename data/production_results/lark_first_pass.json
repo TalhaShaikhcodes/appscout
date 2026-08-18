@@ -1,0 +1,46 @@
+{
+  "app": "Lark",
+  "category": "Communications and Messaging",
+  "description": "An enterprise collaboration suite combining team messenger, calendar, docs, meetings, and project management into a single platform.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Lark account and create custom apps via the Lark Open Platform developer console to obtain app ID and app secret credentials without payment or sales approval."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://open.larksuite.com/document/server-docs/api-call-guide/calling-process/get-access-token"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/mcp_introduction"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Lark provides a robust, broad REST Open API and official MCP integration documentation, but requires a token exchange flow (tenant_access_token / app_access_token) which introduces minor implementation friction."
+  },
+  "evidence": [
+    {
+      "claim": "Lark uses app and tenant access tokens passed via Bearer headers for API authentication.",
+      "url": "https://open.larksuite.com/document/server-docs/api-call-guide/calling-process/get-access-token",
+      "source_type": "official_docs",
+      "excerpt": "Access tokens are required for calling Lark Open APIs. Tenant access tokens and user access tokens are passed in the Authorization header."
+    },
+    {
+      "claim": "Lark provides official Model Context Protocol (MCP) integration documentation.",
+      "url": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/mcp_introduction",
+      "source_type": "official_docs",
+      "excerpt": "Model Context Protocol (MCP) introduction and integration guide for Lark Open Platform."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Lark's Open Platform provides thorough documentation, self-serve developer access, and first-party MCP tools, making it ready with minor friction from its custom token generation mechanisms."
+}

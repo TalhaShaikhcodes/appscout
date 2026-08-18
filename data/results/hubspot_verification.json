@@ -1,0 +1,47 @@
+{
+  "app": "HubSpot",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "HubSpot supports OAuth 2.0 and Bearer tokens for API authentication.",
+      "status": "supported",
+      "reason": "Official HubSpot authentication documentation confirms that OAuth 2.0 and static auth access tokens are supported and used with Bearer authorization headers.",
+      "source_url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free account to obtain API access and create test accounts.",
+      "status": "supported",
+      "reason": "Official HubSpot developer platform onboarding documentation explicitly states that developers can sign up for a free HubSpot account to access developer tools and APIs without a paid subscription.",
+      "source_url": "https://developers.hubspot.com/developer-platform-basics",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "HubSpot provides both REST and GraphQL APIs covering a broad range of CRM and platform resources.",
+      "status": "supported",
+      "reason": "Official API reference documentation confirms date-versioned RESTful APIs across endpoints like contacts, CRM objects, and platform resources.",
+      "source_url": "https://developers.hubspot.com/docs/api-reference/latest/overview",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "HubSpot officially provides a Model Context Protocol (MCP) server for AI tool integrations.",
+      "status": "supported",
+      "reason": "Official HubSpot developer documentation confirms two official MCP servers (Remote and Developer local MCP server).",
+      "source_url": "https://developers.hubspot.com/ai-tools/mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "HubSpot offers a robust, well-documented REST and GraphQL API, self-serve free test accounts, standard OAuth2/Bearer token authentication, and official MCP support.",
+      "status": "supported",
+      "reason": "The buildability verdict is fully verified by official documentation covering authentication, free developer tier access, comprehensive REST API coverage, and official MCP support.",
+      "source_url": "https://developers.hubspot.com/developer-platform-basics",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

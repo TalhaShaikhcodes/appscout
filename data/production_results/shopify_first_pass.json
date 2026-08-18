@@ -1,0 +1,48 @@
+{
+  "app": "Shopify",
+  "category": "Ecommerce",
+  "description": "Leading multi-channel commerce platform providing robust REST and GraphQL APIs for managing products, orders, customers, inventory, and storefronts.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can self-register for a free Shopify partner account, create development stores, and obtain API credentials or set up OAuth 2.0 integration without payment."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "GraphQL",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://shopify.dev/docs/apps/build/authentication-authorization"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://shopify.dev/docs/api/app-ui/using-mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Fully ready with comprehensive REST and GraphQL APIs, self-serve partner account creation, official MCP server support, and well-documented OAuth 2.0 and token authentication."
+  },
+  "evidence": [
+    {
+      "claim": "Shopify provides OAuth 2.0 flows and custom app access tokens for authentication.",
+      "url": "https://shopify.dev/docs/apps/build/authentication-authorization/access-tokens",
+      "source_type": "official_docs",
+      "excerpt": "access-tokens"
+    },
+    {
+      "claim": "Shopify maintains an official Model Context Protocol (MCP) server called Shopify Dev.",
+      "url": "https://shopify.dev/docs/api/app-ui/using-mcp",
+      "source_type": "official_docs",
+      "excerpt": "using-mcp"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Shopify provides rich REST and GraphQL APIs with self-serve development stores, official MCP support, and robust OAuth2/token authentication."
+}

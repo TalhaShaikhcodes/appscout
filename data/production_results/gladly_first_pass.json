@@ -1,0 +1,46 @@
+{
+  "app": "Gladly",
+  "category": "Support and Helpdesk",
+  "description": "Gladly is a customer service platform centered around people and conversations rather than traditional ticket numbers.",
+  "auth_methods": [
+    "basic",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "paid_required",
+    "details": "Gladly requires an active paid enterprise subscription plan for production account and API access."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer.gladly.com/rest/"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Gladly provides a REST API with basic authentication via API tokens, but requires a paid subscription plan and enterprise account onboarding."
+  },
+  "evidence": [
+    {
+      "claim": "The Gladly REST API uses token-based Basic Authentication, requiring all requests to be made over HTTPS.",
+      "url": "https://developer.gladly.com/rest/",
+      "source_type": "official_docs",
+      "excerpt": "The Gladly REST API uses token-based Basic Authentication, requiring all requests to be made over HTTPS. To authenticate, you must generate an API token for a user account assigned the API User permission."
+    },
+    {
+      "claim": "Gladly requires an active paid enterprise subscription plan for production account and API access.",
+      "url": "https://www.gladly.com/pricing",
+      "source_type": "official_docs",
+      "excerpt": "Customer experience AI built for LTV | Gladly (Pricing plans require paid enterprise sign-up/sales contact)."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Gladly provides REST APIs for conversations, customers, and interactions, authenticated using token-based Basic Auth. No free tier exists; access requires a paid enterprise subscription. No official or community MCP server was found."
+}

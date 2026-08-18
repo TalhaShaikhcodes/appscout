@@ -1,0 +1,52 @@
+{
+  "app": "Monday.com",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Monday.com API uses token-based and OAuth authentication for its GraphQL endpoint.",
+      "agent_value": "[\"oauth2\", \"token\"]",
+      "status": "supported",
+      "reason": "The official documentation confirms that monday.com supports personal V2 API tokens and OAuth authentication via app scopes.",
+      "source_url": "https://developer.monday.com/api-reference/docs/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free monday.com account, generate personal API tokens, and register OAuth apps directly from the developer section without contacting sales.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Getting started guides and the developer center confirm that developers can create accounts, generate personal API tokens, and set up applications directly without sales contact.",
+      "source_url": "https://developer.monday.com/api-reference/docs/getting-started",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Monday.com provides a comprehensive GraphQL API accessible via https://api.monday.com/v2.",
+      "agent_value": "{\"types\": [\"GraphQL\"], \"breadth\": \"broad\"}",
+      "status": "supported",
+      "reason": "Official docs confirm the single GraphQL endpoint at https://api.monday.com/v2 supporting boards, items, columns, users, and extensive operations.",
+      "source_url": "https://developer.monday.com/api-reference/docs/getting-started",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Monday.com provides an official Model Context Protocol (MCP) server hosted and maintained by the vendor.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official GitHub repository under the vendor organization (mondaycom/mcp) confirms the official Model Context Protocol (MCP) server implementation.",
+      "source_url": "https://github.com/mondaycom/mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Monday.com provides a comprehensive GraphQL API with self-serve token and OAuth credential access, robust documentation, and an officially maintained Model Context Protocol (MCP) server.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All required components (auth, credentials, broad GraphQL API, and official MCP) are verified by official documentation and repositories.",
+      "source_url": "https://developer.monday.com/api-reference/docs/authentication",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

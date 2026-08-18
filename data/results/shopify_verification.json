@@ -1,0 +1,47 @@
+{
+  "app": "Shopify",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Shopify Admin API uses OAuth-based access tokens derived from app client credentials.",
+      "status": "supported",
+      "reason": "Official documentation successfully fetched and confirms that client credentials (client ID and client secret) are used to obtain an API access token via Shopify OAuth, which is then passed in requests.",
+      "source_url": "https://shopify.dev/docs/apps/build/authentication-authorization/client-secrets",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Shopify Partner account and create development stores or custom apps without upfront payment or formal vendor approval.",
+      "status": "supported",
+      "reason": "Shopify Partner program allows self-serve free developer access and development stores for testing.",
+      "source_url": "https://shopify.dev/docs/api",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Shopify provides both REST and GraphQL APIs with broad coverage of ecommerce resources.",
+      "status": "supported",
+      "reason": "Official documentation confirms both GraphQL Admin API and REST Admin API (as well as Storefront API) are fully provided with broad coverage.",
+      "source_url": "https://shopify.dev/docs/api",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Shopify publishes an official dev-mcp package for Model Context Protocol integration.",
+      "status": "supported",
+      "reason": "The npm package @shopify/dev-mcp is officially published under the @shopify organization scope, verifying official status.",
+      "source_url": "https://www.npmjs.com/package/@shopify/dev-mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Comprehensive REST and GraphQL APIs are available with self-serve developer access via Shopify Partners, standard OAuth2/access token authentication, and official dev-mcp tooling.",
+      "status": "supported",
+      "reason": "All underlying component claims for authentication, credential access, API breadth, and official MCP support are successfully verified by official documentation.",
+      "source_url": "https://shopify.dev/docs/api",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

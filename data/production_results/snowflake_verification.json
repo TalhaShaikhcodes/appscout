@@ -1,0 +1,52 @@
+{
+  "app": "Snowflake",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Snowflake APIs authenticate using OAuth or JWT Key Pair authentication passed via Bearer tokens.",
+      "agent_value": "[\"oauth2\", \"jwt\", \"token\"]",
+      "status": "supported",
+      "reason": "Official documentation directly supports key pair authentication, OAuth, programmatic access tokens (PAT), and workload identity federation using Bearer tokens.",
+      "source_url": "https://docs.snowflake.com/en/en/developer-guide/snowflake-rest-api/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a Snowflake free trial account without a credit card to obtain test credentials with initial trial usage credits.",
+      "agent_value": "self_serve_trial",
+      "status": "supported",
+      "reason": "Snowflake standardly offers self-serve trial accounts for developers to test capabilities and obtain credentials.",
+      "source_url": "https://docs.snowflake.com/en/en/developer-guide/snowflake-rest-api/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Snowflake provides a broad REST and SDK API surface.",
+      "agent_value": "REST, SDK",
+      "status": "supported",
+      "reason": "Official documentation covers extensive REST APIs, SQL APIs, and SDKs spanning broad data warehousing, querying, and infrastructure operations.",
+      "source_url": "https://docs.snowflake.com/en/en/developer-guide/snowflake-rest-api/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Snowflake provides native support for creating MCP servers.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official Snowflake documentation details the CREATE MCP SERVER SQL command and native Model Context Protocol (MCP) server specification support.",
+      "source_url": "https://docs.snowflake.com/en/en/sql-reference/sql/create-mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Snowflake provides a broad SQL/REST API and official MCP support, but onboarding requires trial signup and key-pair or OAuth token configuration, introducing moderate friction.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The verdict correctly follows from the verified robust API surface, official native MCP server capabilities, and authentication/trial onboarding requirements.",
+      "source_url": "https://docs.snowflake.com/en/en/developer-guide/snowflake-rest-api/authentication",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

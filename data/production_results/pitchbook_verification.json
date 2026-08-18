@@ -1,0 +1,52 @@
+{
+  "app": "PitchBook",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "PitchBook provides a REST API that authenticates using an API token in the request header.",
+      "agent_value": "api_key",
+      "status": "supported",
+      "reason": "The evidence confirms that PitchBook's REST API authenticates via an API key sent in the Authorization header (PB-Token {API_KEY}).",
+      "source_url": "https://dlthub.com/context/source/pitchbook-api",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "PitchBook API access requires contacting sales and purchasing an enterprise plan.",
+      "agent_value": "contact_sales",
+      "status": "supported",
+      "reason": "The evidence confirms that getting API credentials requires contacting a PitchBook account manager/sales to purchase API access and credits.",
+      "source_url": "https://dlthub.com/context/source/pitchbook-api",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "PitchBook offers a REST API with broad coverage of private market data.",
+      "agent_value": "{\"types\": [\"REST\"], \"breadth\": \"broad\"}",
+      "status": "supported",
+      "reason": "The evidence details a REST API covering companies, deals, people, investors, funds, and account credits.",
+      "source_url": "https://dlthub.com/context/source/pitchbook-api",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "No Model Context Protocol (MCP) server is natively provided by PitchBook.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "No official MCP server is provided by PitchBook (dlt offers a general dlt MCP server, but not a PitchBook-specific MCP).",
+      "source_url": "https://dlthub.com/context/source/pitchbook-api",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "The API is ready with friction due to enterprise credential gating and commercial agreements.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The API and documentation are well-defined and supported by tools like dlt, but obtaining credentials requires commercial sales engagement.",
+      "source_url": "https://dlthub.com/context/source/pitchbook-api",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

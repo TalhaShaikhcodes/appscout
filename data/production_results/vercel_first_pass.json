@@ -1,0 +1,46 @@
+{
+  "app": "Vercel",
+  "category": "Developer, Infra and Data platforms",
+  "description": "Frontend cloud platform for deploying and hosting web applications, serverless functions, and frontend frameworks.",
+  "auth_methods": [
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Vercel account and generate personal access tokens directly from the dashboard or CLI without cost or approval."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://vercel.com/docs/rest-api"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://vercel.com/docs/agent-resources/vercel-mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Vercel offers a comprehensive REST API, self-serve free credential access, token authentication, and official MCP server support, making it fully ready for AI-agent toolkits."
+  },
+  "evidence": [
+    {
+      "claim": "Vercel REST API requests authenticate using Bearer tokens sent in the Authorization header.",
+      "url": "https://vercel.com/docs/rest-api/authentication",
+      "source_type": "official_docs",
+      "excerpt": "Authenticate your requests by including your personal access token in the Authorization header as a Bearer token."
+    },
+    {
+      "claim": "Vercel provides an official Model Context Protocol (MCP) server for agent integrations.",
+      "url": "https://vercel.com/docs/agent-resources/vercel-mcp",
+      "source_type": "official_docs",
+      "excerpt": "The Vercel MCP server allows AI agents to interact with deployments and projects."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Vercel's REST API and official MCP server are fully documented and easily accessible with a free developer account."
+}

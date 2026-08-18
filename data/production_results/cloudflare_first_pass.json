@@ -1,0 +1,47 @@
+{
+  "app": "Cloudflare",
+  "category": "Developer, Infra and Data platforms",
+  "description": "Cloud infrastructure and security platform providing CDN, DNS, edge computing, DDoS protection, and developer APIs.",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Cloudflare account and generate API tokens or use OAuth directly from the dashboard without cost or approval."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developers.cloudflare.com/api/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Cloudflare offers a comprehensive REST API, self-serve free credential access, OAuth and token authentication, and official MCP server support, making it fully ready for AI-agent toolkits."
+  },
+  "evidence": [
+    {
+      "claim": "Cloudflare API requests authenticate using API tokens passed via the Authorization header as a Bearer token or via API key headers.",
+      "url": "https://developers.cloudflare.com/fundamentals/api/how-to/make-api-calls/",
+      "source_type": "official_docs",
+      "excerpt": "Authenticate your API requests using API tokens passed in the Authorization header."
+    },
+    {
+      "claim": "Cloudflare provides official Model Context Protocol (MCP) servers for agent integrations.",
+      "url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+      "source_type": "official_docs",
+      "excerpt": "Cloudflare's own MCP servers allow AI agents to interact with Cloudflare services."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Cloudflare provides extensive first-party developer documentation and official MCP servers."
+}

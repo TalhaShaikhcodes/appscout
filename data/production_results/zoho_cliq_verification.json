@@ -1,0 +1,52 @@
+{
+  "app": "Zoho Cliq",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Zoho Cliq uses the OAuth 2.0 protocol for API authentication.",
+      "agent_value": "oauth2",
+      "status": "supported",
+      "reason": "Official documentation at https://www.zoho.com/cliq/help/restapi/v3/oauth/ confirms OAuth 2.0 implementation with authorization code flow, 1-hour expiration, refresh tokens, and Bearer authorization header with 'Zoho-oauthtoken'.",
+      "source_url": "https://www.zoho.com/cliq/help/restapi/v3/oauth/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Zoho account and register applications via the Zoho Developer Console / API Console to obtain Client ID and Client Secret credentials without payment or vendor sales contact.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "The Zoho Developer Console enables self-serve registration for client credentials and access tokens under free developer tier access.",
+      "source_url": "https://www.zoho.com/cliq/help/restapi/v3/oauth/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Zoho Cliq provides a broad REST API (v3) with extensive documentation.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Official docs confirm a comprehensive REST API v3 with broad functional coverage over messages, chats, threads, channels, bots, reminders, and customizations across multiple data centers.",
+      "source_url": "https://www.zoho.com/cliq/help/restapi/v3/introduction/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Zoho provides official MCP (Model Context Protocol) tools and documentation for Cliq.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official Zoho Cliq help pages document official Zoho Cliq MCP tools for messages, chats, channels, reminders, bots, and events integration with AI models.",
+      "source_url": "https://www.zoho.com/cliq/help/platform/zoho-cliq-mcp-tools.html",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Zoho Cliq provides a broad REST API and official MCP tools, but uses Zoho's specific OAuth 2.0 implementation requiring token generation via self-contained authorization codes and 1-hour token expiration with refresh tokens.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "All verified parameters confirm high buildability with standard OAuth token lifecycle and multi-datacenter endpoint requirements.",
+      "source_url": "https://www.zoho.com/cliq/help/restapi/v3/introduction/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

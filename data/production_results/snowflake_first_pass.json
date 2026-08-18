@@ -1,0 +1,48 @@
+{
+  "app": "Snowflake",
+  "category": "Developer, Infra and Data platforms",
+  "description": "Cloud-based data warehousing and analytics platform providing data storage, processing, and SQL querying capabilities.",
+  "auth_methods": [
+    "oauth2",
+    "jwt",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_trial",
+    "details": "Developers can sign up for a Snowflake free trial account without a credit card to obtain test credentials with initial trial usage credits."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://docs.snowflake.com/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://docs.snowflake.com/en/en/sql-reference/sql/create-mcp-server"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Snowflake provides a broad SQL/REST API and official MCP support, but onboarding requires trial signup and key-pair or OAuth token configuration, introducing moderate friction."
+  },
+  "evidence": [
+    {
+      "claim": "Snowflake APIs authenticate using OAuth or JWT Key Pair authentication passed via Bearer tokens.",
+      "url": "https://docs.snowflake.com/en/en/developer-guide/snowflake-rest-api/authentication",
+      "source_type": "official_docs",
+      "excerpt": "Authenticate Snowflake REST APIs using an Authorization header with a Bearer token."
+    },
+    {
+      "claim": "Snowflake provides native support for creating MCP servers.",
+      "url": "https://docs.snowflake.com/en/en/sql-reference/sql/create-mcp-server",
+      "source_type": "official_docs",
+      "excerpt": "CREATE MCP SERVER syntax and documentation in Snowflake."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Snowflake's documentation is comprehensive, supporting REST, SQL APIs, key-pair/OAuth authentication, and official MCP server creation."
+}

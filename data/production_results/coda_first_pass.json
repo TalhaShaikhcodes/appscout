@@ -1,0 +1,40 @@
+{
+  "app": "Coda",
+  "category": "Productivity and Project Management",
+  "description": "An all-in-one document doc platform that combines docs, spreadsheets, and apps, providing a REST API for reading and writing tables, rows, and docs.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Coda account and generate personal API tokens or register OAuth applications directly in account settings without contacting sales."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://coda.io/developers"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Coda provides a broad REST API with self-serve token and OAuth credential access. Although an official Model Context Protocol (MCP) server was not found, the REST API is fully ready for building custom toolkits."
+  },
+  "evidence": [
+    {
+      "claim": "The Coda API uses Bearer token authentication and OAuth2.",
+      "url": "https://coda.io/developers",
+      "source_type": "official_docs",
+      "excerpt": "The Superhuman Docs API (formerly Coda API) uses Bearer authentication for all requests. You must include your API token in the Authorization header of your HTTP request to authenticate."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Coda provides a standard REST API with token/OAuth authentication and self-serve credential generation. No official vendor-maintained MCP server was discovered."
+}

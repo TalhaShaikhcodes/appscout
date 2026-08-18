@@ -1,0 +1,45 @@
+{
+  "app": "QuickBooks",
+  "category": "Finance and Fintech",
+  "description": "Cloud-based accounting software providing comprehensive financial management, invoicing, expense tracking, and reporting capabilities via a broad REST API.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Intuit Developer account to obtain sandbox client ID and client secret credentials without any payment or upfront sales approval."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer.intuit.com/app/developer/qbo/docs/api/accounting/all-entities"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://github.com/intuit/quickbooks-online-mcp-server"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "QuickBooks Online provides a broad REST API, self-service free developer accounts with a sandbox environment, standard OAuth 2.0 authentication, and an official open-source MCP server."
+  },
+  "evidence": [
+    {
+      "claim": "QuickBooks Online API uses OAuth 2.0 for authentication and authorization.",
+      "url": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0",
+      "source_type": "official_docs",
+      "excerpt": "Intuit QuickBooks Online API uses OAuth 2.0 so users consent and your app exchanges the returned authorization code for access/refresh tokens."
+    },
+    {
+      "claim": "Intuit publishes an official open-source Model Context Protocol (MCP) server for QuickBooks Online.",
+      "url": "https://github.com/intuit/quickbooks-online-mcp-server",
+      "source_type": "official_github",
+      "excerpt": "intuit/quickbooks-online-mcp-server"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "QuickBooks has robust developer documentation, free self-service sandbox credentials, OAuth 2.0 auth, broad accounting entity coverage, and an official Intuit-maintained MCP server."
+}

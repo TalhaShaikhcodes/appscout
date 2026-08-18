@@ -1,0 +1,52 @@
+{
+  "app": "Google Ads",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "To authenticate with the Google Ads API, you must provide both an OAuth 2.0 access token and a developer token in your request headers.",
+      "agent_value": "oauth2, api_key",
+      "status": "supported",
+      "reason": "Official documentation explicitly states that every API call requires an OAuth 2.0 access token in the Authorization header and a developer token in the developer-token header.",
+      "source_url": "https://developers.google.com/google-ads/api/rest/auth",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Test Account Access is granted by default upon sign-up and is restricted to test accounts with operation limits.",
+      "agent_value": "self_serve_trial",
+      "status": "supported",
+      "reason": "Official documentation confirms that developers complete sign-up to obtain a developer token with Test Account Access level immediately.",
+      "source_url": "https://developers.google.com/google-ads/api/docs/access-levels",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Google Ads API provides broad REST and SDK support.",
+      "agent_value": "[\"REST\", \"SDK\"]",
+      "status": "supported",
+      "reason": "The documentation and endpoints support REST usage with curl and client libraries across various languages.",
+      "source_url": "https://developers.google.com/google-ads/api/docs/get-started/overview",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Google maintains an official Google Ads Model Context Protocol (MCP) server repository and integration guide.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official Google Developers documentation hosts the Google Ads MCP server developer integration guide, linking to the official googleads GitHub organization repository.",
+      "source_url": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Technically buildable with broad REST APIs and an official MCP server, but has onboarding friction due to requiring both OAuth 2.0 credentials and a Google Ads developer token with access-level rate limits.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "All required components (OAuth 2.0, developer token, REST API, official MCP server) are documented and available, with standard setup/token review friction.",
+      "source_url": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

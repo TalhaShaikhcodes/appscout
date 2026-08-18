@@ -1,0 +1,52 @@
+{
+  "app": "Plaid",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Plaid API requests are authenticated using a client_id and secret.",
+      "agent_value": "[\"api_key\"]",
+      "status": "supported",
+      "reason": "Evidence and official documentation confirm that Plaid API requests use client_id and secret credentials (api_key style).",
+      "source_url": "https://plaid.com/docs/api/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can instantly sign up for a free developer account to obtain sandbox client ID and secret credentials without any upfront payment or manual approval.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Plaid provides self-service free sandbox accounts instantly upon signup.",
+      "source_url": "https://plaid.com/docs/api/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Plaid provides a broad REST API.",
+      "agent_value": "{\"types\": [\"REST\"], \"breadth\": \"broad\", \"documentation_url\": \"https://plaid.com/docs/api/\"}",
+      "status": "supported",
+      "reason": "The API is a comprehensive REST service covering multiple financial products.",
+      "source_url": "https://plaid.com/docs/api/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Plaid offers an official MCP server for developer tools and assistant integrations.",
+      "agent_value": "{\"status\": \"official\", \"official\": true, \"url\": \"https://plaid.com/docs/resources/mcp/\"}",
+      "status": "supported",
+      "reason": "Official documentation confirms Plaid provides official MCP servers for dashboard diagnostics and sandbox coding toolkits.",
+      "source_url": "https://plaid.com/docs/resources/mcp/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Plaid offers a robust REST API, self-service free sandbox access, standard API key authentication, broad financial data coverage, and an official MCP server.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components (auth, credential access, API, MCP) are verified and fully supported, making the integration ready to build.",
+      "source_url": "https://plaid.com/docs/api/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

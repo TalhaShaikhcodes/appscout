@@ -1,0 +1,46 @@
+{
+  "app": "Linear",
+  "category": "Productivity and Project Management",
+  "description": "An issue tracking and project management tool designed for high-performance software teams, featuring a powerful GraphQL API.",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Linear account and generate personal API keys or create OAuth applications directly from their workspace settings without contacting sales."
+  },
+  "api": {
+    "types": [
+      "GraphQL"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://linear.app/developers/graphql"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://linear.app/docs/mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Linear provides a comprehensive GraphQL API with self-serve credential creation, robust documentation, and an official hosted Model Context Protocol (MCP) server."
+  },
+  "evidence": [
+    {
+      "claim": "Linear GraphQL API authenticates requests using personal API keys or OAuth 2.0.",
+      "url": "https://linear.app/developers/graphql",
+      "source_type": "official_docs",
+      "excerpt": "The Linear GraphQL API authenticates requests using personal API keys or OAuth 2.0."
+    },
+    {
+      "claim": "Linear provides an official, centrally hosted Model Context Protocol server.",
+      "url": "https://linear.app/docs/mcp",
+      "source_type": "official_docs",
+      "excerpt": "Linear provides an official, centrally hosted Model Context Protocol (MCP) server that allows AI agents to interact with your Linear workspace."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Linear has a modern, well-documented GraphQL API, completely self-serve API keys/OAuth, and an officially maintained hosted MCP server."
+}

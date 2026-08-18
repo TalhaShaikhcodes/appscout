@@ -1,0 +1,45 @@
+{
+  "app": "Clay",
+  "category": "Data, SEO and Scraping",
+  "description": "GTM and data enrichment platform that aggregates multiple data providers, web scraping, and AI to build automated prospecting workflows.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "self_serve_trial",
+    "details": "Developers can sign up for a free account on Clay to obtain API keys and test features with trial credits, though higher usage and full API access require paid subscription plans."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "medium",
+    "documentation_url": "https://developers.clay.com/public-api/authentication"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://university.clay.com/docs/connect-to-clay-mcp"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Clay provides a documented Public API and official MCP support with self-serve signup, but requires paid plans for high-volume production use and specific feature tiers."
+  },
+  "evidence": [
+    {
+      "claim": "Clay API requests are authenticated using an API key passed in the clay-api-key header.",
+      "url": "https://developers.clay.com/public-api/authentication",
+      "source_type": "official_docs",
+      "excerpt": "Authenticate your requests by including your Clay API key in the clay-api-key header."
+    },
+    {
+      "claim": "Clay provides an official Model Context Protocol (MCP) server for connecting external platforms.",
+      "url": "https://university.clay.com/docs/connect-to-clay-mcp",
+      "source_type": "official_docs",
+      "excerpt": "Connect your platform to Clay MCP using OAuth and API configurations."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Clay provides developer documentation for public APIs and MCP connectors, with self-serve trial/free account onboarding leading into paid plans."
+}

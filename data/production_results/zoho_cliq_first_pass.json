@@ -1,0 +1,45 @@
+{
+  "app": "Zoho Cliq",
+  "category": "Communications and Messaging",
+  "description": "A team collaboration and business messaging software offering chat, channels, audio/video conferencing, and developer bots.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Zoho account and register applications via the Zoho Developer Console / API Console to obtain Client ID and Client Secret credentials without payment or vendor sales contact."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://www.zoho.com/cliq/help/restapi/v3/introduction/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://www.zoho.com/cliq/help/platform/zoho-cliq-mcp-tools.html"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Zoho Cliq provides a broad REST API and official MCP tools, but uses Zoho's specific OAuth 2.0 implementation requiring token generation via self-contained authorization codes and 1-hour token expiration with refresh tokens."
+  },
+  "evidence": [
+    {
+      "claim": "Zoho Cliq uses the OAuth 2.0 protocol for API authentication.",
+      "url": "https://www.zoho.com/cliq/help/restapi/v3/oauth/",
+      "source_type": "official_docs",
+      "excerpt": "Zoho Cliq APIs use the OAuth 2.0 protocol for authentication and authorization."
+    },
+    {
+      "claim": "Zoho provides official MCP (Model Context Protocol) tools and documentation for Cliq.",
+      "url": "https://www.zoho.com/cliq/help/platform/zoho-cliq-mcp-tools.html",
+      "source_type": "official_docs",
+      "excerpt": "Zoho Cliq MCP Tools help integrate AI models with Cliq services."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Zoho Cliq has a well-documented REST API (v3) and official MCP server tools, but authentication involves Zoho's specific multi-step OAuth flow which introduces minor onboarding friction."
+}

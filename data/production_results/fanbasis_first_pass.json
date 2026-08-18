@@ -1,0 +1,39 @@
+{
+  "app": "fanbasis",
+  "category": "Ecommerce",
+  "description": "Fanbasis is a creator monetization and e-commerce platform that connects fans with creators for experiences, services, and digital products.",
+  "auth_methods": [
+    "unknown"
+  ],
+  "credential_access": {
+    "classification": "unknown",
+    "details": "No public developer documentation, API references, or public developer credential sign-up mechanisms are available for Fanbasis."
+  },
+  "api": {
+    "types": [
+      "None"
+    ],
+    "breadth": "unknown",
+    "documentation_url": null
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "blocked",
+    "blocker": "No public developer API available",
+    "reason": "Fanbasis does not provide a public developer API or documentation for external integrations, preventing the creation of an agent toolkit."
+  },
+  "evidence": [
+    {
+      "claim": "Fanbasis has no public developer API or documentation.",
+      "url": "https://fanbasis.com/",
+      "source_type": "third_party",
+      "excerpt": null
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Fanbasis is primarily a consumer-facing platform for creator bookings and monetization without any public developer API documentation."
+}

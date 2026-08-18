@@ -1,0 +1,54 @@
+{
+  "app": "Reducto",
+  "overall_status": "needs_review",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Reducto API requests authenticate using a Bearer token in the request header (API key).",
+      "agent_value": "api_key",
+      "status": "supported",
+      "reason": "Official documentation at https://docs.reducto.ai/studio-account confirms API key authentication using Authorization: Bearer <API_KEY>.",
+      "source_url": "https://docs.reducto.ai/studio-account",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can obtain API keys instantly on a self-serve basis via the Reducto Studio dashboard without paying or contacting sales.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official documentation confirms that all roles can create API keys instantly in Reducto Studio without paying or contacting sales.",
+      "source_url": "https://docs.reducto.ai/studio-account",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Reducto provides REST and SDK APIs with medium breadth.",
+      "agent_value": "REST, SDK",
+      "status": "supported",
+      "reason": "Official documentation confirms comprehensive REST and SDK support for document parsing, extraction, classification, splitting, and editing workflows.",
+      "source_url": "https://docs.reducto.ai/studio-account",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Reducto has no MCP server.",
+      "agent_value": "none_found",
+      "status": "contradicted",
+      "reason": "Official documentation explicitly provides an official Reducto MCP server (both hosted and local via uvx mcp-server-reducto), contradicting the research record's claim that none was found.",
+      "source_url": "https://docs.reducto.ai/mcp-server.md",
+      "corrected_value": "official"
+    },
+    {
+      "field": "buildability",
+      "claim": "Reducto is ready for agent toolkit integration.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "Authentication, self-serve credentials, REST/SDK APIs, and an official MCP server are all documented and fully functional.",
+      "source_url": "https://docs.reducto.ai/mcp-server.md",
+      "corrected_value": null
+    }
+  ],
+  "issues": [
+    "The research record missed the official Reducto Model Context Protocol (MCP) server documented at https://docs.reducto.ai/mcp-server.md."
+  ]
+}

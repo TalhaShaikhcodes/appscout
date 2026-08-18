@@ -1,0 +1,57 @@
+{
+  "app": "Paygent Connect",
+  "overall_status": "needs_review",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Paygent uses token and other auth methods.",
+      "agent_value": "[\"token\", \"other\"]",
+      "status": "contradicted",
+      "reason": "Documentation specifies authentication via Bearer token in the Authorization header ('Authorization: Bearer pg_live_...'), with product creation being unauthenticated.",
+      "source_url": "https://docs.paygent.to/reference/api-reference/",
+      "corrected_value": "bearer_token"
+    },
+    {
+      "field": "credential_access",
+      "claim": "Merchant accounts and API credentials require a formal merchant application, underwriting, and agreement with Paygent.",
+      "agent_value": "contact_sales",
+      "status": "contradicted",
+      "reason": "Documentation states that API credentials (API keys) are self-serve and instantly obtained via the unauthenticated POST /products endpoint.",
+      "source_url": "https://docs.paygent.to/reference/api-reference/",
+      "corrected_value": "self_serve_free"
+    },
+    {
+      "field": "api",
+      "claim": "Paygent provides REST APIs with medium breadth.",
+      "agent_value": "{\"types\": [\"REST\"], \"breadth\": \"medium\", \"documentation_url\": \"https://docs.paygent.to/reference/api-reference/\"}",
+      "status": "supported",
+      "reason": "The cited documentation directly supports a REST API covering products, configuration, plans, users, subscriptions, usage, and analytics.",
+      "source_url": "https://docs.paygent.to/reference/api-reference/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "No Model Context Protocol (MCP) server found.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "No evidence of an official or community MCP server for Paygent was found in documentation or general search.",
+      "source_url": "https://docs.paygent.to/reference/api-reference/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Build verdict is blocked due to merchant approval and underwriting requirements.",
+      "agent_value": "blocked",
+      "status": "contradicted",
+      "reason": "Since credential access is self-serve (via POST /products) and a public REST API is fully documented, integration is buildable without manual underwriting or sales contact.",
+      "source_url": "https://docs.paygent.to/reference/api-reference/",
+      "corrected_value": "ready"
+    }
+  ],
+  "issues": [
+    "The researcher hallucinated or confused Paygent Connect with a traditional Japanese payment gateway, whereas the documentation URL points to an AI agent cost-control/billing SaaS platform named Paygent (paygent.to) which has self-serve API key generation via POST /products.",
+    "Authentication was incorrectly classified as generic 'token'/'other' instead of 'bearer_token'.",
+    "Credential access was incorrectly classified as 'contact_sales' instead of 'self_serve_free'.",
+    "Buildability verdict incorrectly marked as 'blocked'."
+  ]
+}

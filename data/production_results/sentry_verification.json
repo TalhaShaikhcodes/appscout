@@ -1,0 +1,52 @@
+{
+  "app": "Sentry",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Sentry API authentication primarily uses Bearer tokens from internal integrations or personal tokens, OAuth2 authorization code grant flow, and legacy API keys using HTTP Basic auth.",
+      "agent_value": "[\"oauth2\", \"token\", \"basic\"]",
+      "status": "supported",
+      "reason": "Official documentation confirms Sentry supports authentication via bearer tokens (internal integration tokens, personal auth tokens) and OAuth2 (authorization code grant flow and device authorization flow).",
+      "source_url": "https://docs.sentry.io/api/auth/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can create an account, sign up for a free tier, and generate internal integration tokens, personal access tokens, or set up OAuth2 applications without contacting sales.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official documentation and developer portals confirm that developers can sign up for a free tier and self-serve personal tokens, internal integration tokens, and OAuth2 app registrations without contacting sales.",
+      "source_url": "https://docs.sentry.io/api/auth/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Sentry provides a broad REST API documented at https://docs.sentry.io/api/",
+      "agent_value": "[\"REST\"]",
+      "status": "supported",
+      "reason": "The official documentation URL and endpoints correspond to a comprehensive REST API covering organizations, projects, issues, and events.",
+      "source_url": "https://docs.sentry.io/api/auth/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Sentry provides an official Model Context Protocol (MCP) server maintained under the getsentry GitHub organization.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The GitHub repository under the vendor's official organization (getsentry/sentry-mcp) confirms the presence of an official Model Context Protocol server.",
+      "source_url": "https://github.com/getsentry/sentry-mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Sentry provides a robust and comprehensive REST API with fully self-serve free developer access, multiple authentication options (OAuth2, tokens), and an officially maintained Model Context Protocol (MCP) server.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components\u2014authentication, credential access, REST API, and official MCP\u2014are fully verified by documentation and vendor repositories.",
+      "source_url": "https://docs.sentry.io/api/auth/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

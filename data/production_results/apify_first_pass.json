@@ -1,0 +1,58 @@
+{
+  "app": "Apify",
+  "category": "Data, SEO and Scraping",
+  "description": "Cloud platform for web scraping and data extraction that provides an API and actor ecosystem for automating web tasks.",
+  "auth_methods": [
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Apify account without a credit card and immediately obtain a personal API token from the Apify Console under Settings > Integrations."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://docs.apify.com/api/v2"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://docs.apify.com/platform/integrations/mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Apify provides a comprehensive REST API and official SDKs, self-serve free developer access with an API token, and official MCP server integration, making it exceptionally well-suited for AI agent toolkits."
+  },
+  "evidence": [
+    {
+      "claim": "Apify API requests are authenticated using a personal API token passed via the Authorization: Bearer header or as a query parameter.",
+      "url": "https://docs.apify.com/integrations/api",
+      "source_type": "official_docs",
+      "excerpt": "You can find your Apify API authentication token on the Integrations page in the Apify Console. Use it to authenticate requests either by sending an HTTP header Authorization: Bearer <YOUR_API_TOKEN> (recommended, more secure) or by passing ?token=<YOUR_API_TOKEN> as a URL query parameter"
+    },
+    {
+      "claim": "Apify offers a free tier providing monthly credits with no credit card required, allowing developers to obtain usable credentials instantly.",
+      "url": "https://apify.com/pricing",
+      "source_type": "official_docs",
+      "excerpt": "Apify offers a free plan that provides monthly platform usage credits with no credit card required."
+    },
+    {
+      "claim": "Apify provides an official MCP server enabling AI agents to interact with the platform and run web scraping Actors.",
+      "url": "https://docs.apify.com/platform/integrations/mcp",
+      "source_type": "official_docs",
+      "excerpt": "The Apify MCP server allows AI agents to interact with the Apify platform, enabling them to discover and run over 25,000 Actors from the Apify Store, access results, and utilize documentation"
+    },
+    {
+      "claim": "Apify maintains an official repository for the Apify MCP server on GitHub.",
+      "url": "https://github.com/apify/apify-mcp-server/",
+      "source_type": "official_github",
+      "excerpt": "apify-mcp-server repository maintained by apify organization"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "All key requirements are thoroughly documented in first-party developer documentation and official GitHub repositories. The API uses static vendor-issued tokens retrieved directly from self-serve free developer accounts."
+}

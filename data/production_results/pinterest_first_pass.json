@@ -1,0 +1,51 @@
+{
+  "app": "Pinterest",
+  "category": "Marketing, Ads, Email and Social",
+  "description": "Pinterest API and developer platform enabling programmatic management of pins, boards, ad campaigns, and marketing analytics.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "admin_approval",
+    "details": "Developers must register a business account and submit an application via the Pinterest developer portal. Access is initially granted at a trial/sandbox level, requiring app review and approval for production access."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developers.pinterest.com/docs/getting-started/authentication/"
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://github.com/clugtu/pinterest-mcp"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Technically buildable using standard OAuth 2.0 and REST APIs, but has onboarding friction due to mandatory developer application review and approval requirements for production access."
+  },
+  "evidence": [
+    {
+      "claim": "Pinterest API uses OAuth 2.0 for authorization and token exchange.",
+      "url": "https://developers.pinterest.com/docs/getting-started/authentication/",
+      "source_type": "official_docs",
+      "excerpt": "Pinterest OAuth2 works by redirecting the user to www.pinterest.com/oauth"
+    },
+    {
+      "claim": "Developers must submit an application through the My Apps dashboard to receive API access.",
+      "url": "https://developers.pinterest.com/docs/getting-started/connect-app/",
+      "source_type": "official_docs",
+      "excerpt": "To obtain Pinterest API access, you must create a business account, verify your email, and submit an application through the My Apps dashboard."
+    },
+    {
+      "claim": "Community-maintained MCP servers exist for Pinterest, such as clugtu/pinterest-mcp.",
+      "url": "https://github.com/clugtu/pinterest-mcp",
+      "source_type": "community_github",
+      "excerpt": "clugtu/pinterest-mcp"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Pinterest provides broad REST APIs and sandbox environments with OAuth2 auth, but requires app review and approval for production status."
+}

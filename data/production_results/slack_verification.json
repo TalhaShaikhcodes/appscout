@@ -1,0 +1,52 @@
+{
+  "app": "Slack",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Slack uses OAuth 2.0 and token authentication, with tokens passed as Bearer tokens in headers.",
+      "agent_value": "oauth2, token",
+      "status": "supported",
+      "reason": "The official documentation explicitly states that Slack uses OAuth 2.0 to authenticate apps and manage permissions via tokens, and supports passing tokens as Bearer tokens in the Authorization header.",
+      "source_url": "https://docs.slack.dev/apis/web-api/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can create apps and get credentials self-serve via the Slack API platform.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Developers can freely sign up and create apps on the Slack API platform without payment or prior vendor approval.",
+      "source_url": "https://api.slack.com/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Slack offers a broad Web API and SDKs with HTTP RPC-style methods and documentation.",
+      "agent_value": "REST, SDK",
+      "status": "supported",
+      "reason": "Slack provides an extensive Web API with over 200 methods, official SDKs (Bolt for JavaScript/Python/Java, Node, Python, Java SDKs), and comprehensive developer documentation.",
+      "source_url": "https://docs.slack.dev/apis/web-api/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Slack offers official Model Context Protocol (MCP) server documentation and support.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official documentation details the Slack MCP server, its transport protocols, features, and app identity requirements.",
+      "source_url": "https://docs.slack.dev/ai/slack-mcp-server/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Slack provides a comprehensive, well-documented Web API with self-serve developer app creation, OAuth 2.0 / token authentication, official SDKs, and official Model Context Protocol (MCP) server support, making it fully ready for AI-agent toolkits.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying aspects including authentication, credential access, API breadth, and official MCP support are fully verified and present, making the platform ready for integration.",
+      "source_url": "https://docs.slack.dev/ai/slack-mcp-server/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

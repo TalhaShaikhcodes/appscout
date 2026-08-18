@@ -1,0 +1,54 @@
+{
+  "app": "Ahrefs",
+  "overall_status": "needs_review",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Ahrefs API V3 uses token-based authentication for requests.",
+      "agent_value": "token",
+      "status": "supported",
+      "reason": "Official documentation confirms that API requests use Bearer token authentication with an API key in the Authorization header.",
+      "source_url": "https://ahrefs.com/api",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Ahrefs API access requires a paid subscription plan.",
+      "agent_value": "paid_required",
+      "status": "supported",
+      "reason": "Official documentation confirms that API access requires a paid subscription plan (such as Lite or higher) and consumes API units.",
+      "source_url": "https://ahrefs.com/api",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Ahrefs provides broad REST APIs via API V3.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Official documentation confirms broad REST API coverage across multiple tools (Site Explorer, Keywords Explorer, Rank Tracker, Site Audit, etc.) under API V3.",
+      "source_url": "https://ahrefs.com/api",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Ahrefs has no MCP integration.",
+      "agent_value": "none_found",
+      "status": "contradicted",
+      "reason": "Official documentation confirms that Ahrefs provides an official hosted Model Context Protocol (MCP) server for connecting AI assistants and tools.",
+      "source_url": "https://ahrefs.com/api",
+      "corrected_value": "official"
+    },
+    {
+      "field": "buildability",
+      "claim": "Technically buildable using REST APIs and token authentication, but has onboarding friction because a paid Ahrefs subscription and API plan are required.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The buildability verdict is correct as the API is well-documented and available with token auth, but requires a paid subscription.",
+      "source_url": "https://ahrefs.com/api",
+      "corrected_value": null
+    }
+  ],
+  "issues": [
+    "The research record incorrectly claims that no MCP integration exists ('none_found'), whereas Ahrefs provides an official hosted MCP server."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "app": "Asana",
+  "category": "Productivity and Project Management",
+  "description": "A web and mobile work management platform designed to help teams organize, track, and manage their work via a comprehensive REST API.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can create free accounts, generate personal access tokens, or set up OAuth 2.0 applications directly in the Asana developer console without contacting sales."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developers.asana.com/docs/overview"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://developers.asana.com/docs/mcp-server"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Asana provides a well-documented REST API with self-serve token and OAuth credential creation, alongside an officially maintained remote Model Context Protocol (MCP) server."
+  },
+  "evidence": [
+    {
+      "claim": "Asana offers personal access tokens and OAuth 2.0 as primary authentication methods for its API.",
+      "url": "https://developers.asana.com/docs/authentication",
+      "source_type": "official_docs",
+      "excerpt": "Asana offers four primary authentication methods depending on your application needs. Personal Access Tokens (PATs) are the simplest method... OAuth 2.0 is the recommended standard for applications supporting multiple users"
+    },
+    {
+      "claim": "Asana maintains an official remote Model Context Protocol (MCP) server.",
+      "url": "https://developers.asana.com/docs/mcp-server",
+      "source_type": "official_docs",
+      "excerpt": "Asana's Model Context Protocol (MCP) server allows AI assistants to interact with your Asana workspace..."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Asana is fully buildable, with broad REST API coverage, self-serve free credential generation via personal access tokens or OAuth, and an official hosted MCP server."
+}

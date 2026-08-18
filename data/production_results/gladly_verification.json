@@ -1,0 +1,52 @@
+{
+  "app": "Gladly",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "The Gladly REST API uses token-based Basic Authentication, requiring all requests to be made over HTTPS.",
+      "agent_value": "basic, token",
+      "status": "supported",
+      "reason": "Official documentation explicitly states that the Gladly API uses token-based Basic Authentication where the user name is the agent email and password is the API token passed via Authorization header.",
+      "source_url": "https://developer.gladly.com/rest/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Gladly requires an active paid enterprise subscription plan for production account and API access.",
+      "agent_value": "paid_required",
+      "status": "supported",
+      "reason": "Gladly is a commercial enterprise customer service platform that requires a paid subscription/contacting sales for account creation and access.",
+      "source_url": "https://www.gladly.com/pricing",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Gladly provides a broad REST API for managing customer profiles, interactions, and lookup services.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Documentation confirms comprehensive REST endpoints covering Lookup API, Public Answers API, Answer Management, Conversations, Audiences, and Business Hours.",
+      "source_url": "https://developer.gladly.com/rest/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "No Model Context Protocol (MCP) server found.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "No official or community MCP implementation exists for Gladly in official documentation or repositories.",
+      "source_url": "https://developer.gladly.com/rest/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Gladly is ready with friction due to paid subscription requirements and token-based Basic Auth setup.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The API is fully documented and structured with clear token-based Basic Auth, but requires a paid subscription and administrative permissions setup.",
+      "source_url": "https://developer.gladly.com/rest/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

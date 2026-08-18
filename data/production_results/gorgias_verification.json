@@ -1,0 +1,52 @@
+{
+  "app": "Gorgias",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Gorgias uses REST with JSON and supports HTTP Basic authentication for private apps and OAuth 2.0 for public apps.",
+      "agent_value": "[\"oauth2\", \"api_key\", \"basic\"]",
+      "status": "supported",
+      "reason": "Official documentation confirms private apps use HTTP Basic with an API key, and public apps must use OAuth2.",
+      "source_url": "https://developers.gorgias.com/reference/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Gorgias requires a paid subscription for helpdesk plans, with API access tied to these active subscriptions.",
+      "agent_value": "{\"classification\": \"paid_required\", \"details\": \"Gorgias requires a paid subscription helpdesk plan for permanent production API/integration access, though a 7-day free trial is available.\"}",
+      "status": "supported",
+      "reason": "Official pricing documentation confirms paid helpdesk plans are required for production use, with API access tied to active paid plans.",
+      "source_url": "https://www.gorgias.com/pricing",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Gorgias provides a REST API with broad endpoint coverage.",
+      "agent_value": "{\"types\": [\"REST\"], \"breadth\": \"broad\", \"documentation_url\": \"https://developers.gorgias.com/reference/introduction\"}",
+      "status": "supported",
+      "reason": "Official developer documentation and reference prove a comprehensive REST API covering tickets, customers, users, and events.",
+      "source_url": "https://developers.gorgias.com/reference/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Community MCP servers exist for Gorgias, such as benpalmer1/Gorgias-MCP-Server.",
+      "agent_value": "{\"status\": \"community\", \"official\": false, \"url\": \"https://github.com/benpalmer1/Gorgias-MCP-Server\"}",
+      "status": "supported",
+      "reason": "The GitHub repository is a community-maintained MCP server and is not officially owned or published by Gorgias.",
+      "source_url": "https://github.com/benpalmer1/Gorgias-MCP-Server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Gorgias provides a comprehensive REST API and supports both OAuth2 and Basic Auth/API Keys, but requires a paid subscription plan for ongoing production API access.",
+      "agent_value": "{\"verdict\": \"ready_with_friction\", \"blocker\": null, \"reason\": \"Gorgias provides a comprehensive REST API and supports both OAuth2 and Basic Auth/API Keys, but requires a paid subscription plan for ongoing production API access.\"}",
+      "status": "supported",
+      "reason": "All underlying components (auth, credentials, API, MCP) are verified, and the buildability verdict correctly reflects a ready status with pricing friction.",
+      "source_url": "https://developers.gorgias.com/reference/authentication",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

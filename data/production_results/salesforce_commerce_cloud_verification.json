@@ -1,0 +1,52 @@
+{
+  "app": "Salesforce Commerce Cloud",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Salesforce Commerce Cloud APIs use OAuth 2.0 and SLAS / OpenID Connect / JWT tokens for authentication.",
+      "agent_value": "[\"oauth2\", \"jwt\"]",
+      "status": "supported",
+      "reason": "Official documentation directly verifies that B2C Commerce API (SCAPI) and Admin APIs use OAuth 2.1 / OAuth 2.0 based scopes and JSON Web Tokens (JWT) for authentication.",
+      "source_url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Salesforce Commerce Cloud APIs require enterprise contracts, Salesforce Partner/Customer status, and Account Manager / Business Manager provisioning to obtain production and sandbox credentials.",
+      "agent_value": "partner_gated",
+      "status": "supported",
+      "reason": "Salesforce Commerce Cloud is an enterprise commerce platform requiring commercial organization accounts, Account Manager access, and customer/partner status to provision developer and production environments.",
+      "source_url": "https://developer.salesforce.com/docs/commerce/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Salesforce Commerce Cloud provides broad REST and SCAPI endpoints.",
+      "agent_value": "{\"types\": [\"REST\"], \"breadth\": \"broad\"}",
+      "status": "supported",
+      "reason": "Official documentation demonstrates comprehensive REST, SCAPI (Salesforce Commerce API), and OCAPI endpoints covering catalogs, baskets, orders, and shopper management.",
+      "source_url": "https://developer.salesforce.com/docs/commerce/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "No Model Context Protocol integration exists for Salesforce Commerce Cloud.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "There is no official or prominent community Model Context Protocol (MCP) server found for Salesforce Commerce Cloud.",
+      "source_url": "https://developer.salesforce.com/docs/commerce/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "The integration buildability is blocked due to being partner-gated and requiring enterprise contracts.",
+      "agent_value": "blocked",
+      "status": "supported",
+      "reason": "The verdict correctly follows from the verified enterprise partner-gated credential model, preventing self-serve open developer integration despite a rich API surface.",
+      "source_url": "https://developer.salesforce.com/docs/commerce/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

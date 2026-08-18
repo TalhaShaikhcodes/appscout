@@ -1,0 +1,52 @@
+{
+  "app": "Telegram",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Telegram Bot API requests use an authentication token supplied via the URL path segment.",
+      "agent_value": "token",
+      "status": "supported",
+      "reason": "Official Telegram documentation explicitly confirms that requests are made via HTTPS using the URL format https://api.telegram.org/bot<token>/<method_name>.",
+      "source_url": "https://core.telegram.org/bots/api",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Bot tokens are obtained for free by messaging the BotFather on Telegram.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official tutorial documentation confirms that developers can instantly and freely generate bot tokens via the official @BotFather bot.",
+      "source_url": "https://core.telegram.org/bots/tutorial",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Telegram provides a broad REST Bot API.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "The official Telegram Bot API provides a comprehensive set of HTTP-based REST methods and objects covering messaging, updates, inline bots, stickers, payments, and rich messages.",
+      "source_url": "https://core.telegram.org/bots/api",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Community-maintained Model Context Protocol servers exist for Telegram.",
+      "agent_value": "community",
+      "status": "supported",
+      "reason": "The GitHub repository mcp-telegram/mcp-telegram is maintained by community contributors rather than official Telegram maintainers.",
+      "source_url": "https://github.com/mcp-telegram/mcp-telegram",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Telegram provides an extremely straightforward, free, self-serve Bot API with static token authentication and a very broad API surface, making it exceptionally well-suited for building an AI-agent toolkit.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying assumptions regarding authentication, self-serve free credential access, broad API breadth, and community MCP availability are fully supported by official documentation.",
+      "source_url": "https://core.telegram.org/bots/api",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

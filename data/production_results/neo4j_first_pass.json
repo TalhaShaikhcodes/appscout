@@ -1,0 +1,46 @@
+{
+  "app": "Neo4j",
+  "category": "Developer, Infra and Data platforms",
+  "description": "Leading graph database management system designed for storing and querying highly connected data using Cypher query language.",
+  "auth_methods": [
+    "basic"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can download Neo4j Community Edition or sign up for a free tier / sandbox instance to obtain credentials instantly without cost or approval."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://neo4j.com/docs/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://neo4j.com/docs/mcp/current/"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Neo4j provides broad SDK and REST API access, basic authentication, self-serve free local and cloud instances, and an official MCP server, making it fully ready for AI-agent toolkits."
+  },
+  "evidence": [
+    {
+      "claim": "Neo4j connections authenticate using basic authentication with username and password.",
+      "url": "https://neo4j.com/docs/java-manual/current/connect/",
+      "source_type": "official_docs",
+      "excerpt": "Connect to Neo4j using AuthTokens.basic(username, password)."
+    },
+    {
+      "claim": "Neo4j maintains an official Model Context Protocol (MCP) server repository.",
+      "url": "https://github.com/neo4j/mcp/",
+      "source_type": "official_github",
+      "excerpt": "Official Neo4j Model Context Protocol server repository."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Neo4j provides robust official documentation and an official MCP server package (neo4j-mcp-server)."
+}

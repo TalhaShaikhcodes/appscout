@@ -1,0 +1,52 @@
+{
+  "app": "HubSpot",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "HubSpot supports OAuth 2.0 and private app static access tokens for API authentication.",
+      "agent_value": "oauth2, token",
+      "status": "supported",
+      "reason": "Official documentation confirms that HubSpot requires OAuth 2.0 for multi-account distribution and supports static access tokens (private app tokens) for single-account installations, using the Bearer token scheme in HTTP headers.",
+      "source_url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free HubSpot developer account without payment or vendor approval to access developer tools, test accounts, and public APIs.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official developer platform onboarding documentation explicitly states that developers can sign up for a free HubSpot account without payment to access developer tools, test accounts, and public APIs.",
+      "source_url": "https://developers.hubspot.com/developer-platform-basics",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "HubSpot offers extensive REST APIs covering CRM, marketing, and sales with a broad breadth.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Official documentation details comprehensive RESTful APIs across HubSpot's Smart CRM and business objects, matching the claimed REST type and broad breadth.",
+      "source_url": "https://developers.hubspot.com/developer-platform-basics",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "HubSpot provides official Model Context Protocol (MCP) servers for remote and local integration.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official documentation explicitly details HubSpot's official Model Context Protocol (MCP) servers (both Remote for CRM access and Local for developer tooling).",
+      "source_url": "https://developers.hubspot.com/ai-tools/mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "HubSpot offers extensive REST APIs, self-serve free developer accounts, straightforward OAuth 2.0 and private app token authentication, and official MCP server support.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying foundational capabilities\u2014authentication methods, credential access model, API surface, and MCP availability\u2014are verified and fully supported by official documentation.",
+      "source_url": "https://developers.hubspot.com/developer-platform-basics",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

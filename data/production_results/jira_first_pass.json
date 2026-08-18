@@ -1,0 +1,46 @@
+{
+  "app": "Jira",
+  "category": "Productivity and Project Management",
+  "description": "An issue tracking and project management software by Atlassian providing robust REST APIs for managing issues, workflows, sprints, and projects.",
+  "auth_methods": [
+    "oauth2",
+    "basic"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Jira Cloud instance and generate API tokens or configure OAuth 2.0 applications directly through Atlassian account settings without contacting sales."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/intro/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://github.com/atlassian/atlassian-mcp-server/"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Jira provides a comprehensive REST API, fully self-serve developer credentials via API tokens and OAuth2, and an official Model Context Protocol (MCP) server maintained by Atlassian."
+  },
+  "evidence": [
+    {
+      "claim": "Jira Cloud REST APIs support OAuth 2.0 and Basic authentication using API tokens.",
+      "url": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-authentication/",
+      "source_type": "official_docs",
+      "excerpt": "Atlassian Jira Cloud REST API v3 supports OAuth 2.0, legacy OAuth 1.0a, and Basic HTTP authentication using API tokens."
+    },
+    {
+      "claim": "Atlassian provides an official remote MCP server bridging Jira, Confluence, and other products.",
+      "url": "https://github.com/atlassian/atlassian-mcp-server/",
+      "source_type": "official_github",
+      "excerpt": "atlassian/atlassian-mcp-server"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Jira Cloud is fully buildable, has broad REST API coverage, completely self-serve token/OAuth access, and an official hosted MCP server published under Atlassian's GitHub organization."
+}

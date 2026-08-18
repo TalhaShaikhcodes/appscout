@@ -1,0 +1,52 @@
+{
+  "app": "Consensus",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Consensus provides a REST API using x-api-key headers for authentication.",
+      "agent_value": "api_key",
+      "status": "supported",
+      "reason": "Official documentation under /reference and openapi definitions confirm that requests use the X-API-Key header (XApiKeyHeader) for authentication.",
+      "source_url": "https://docs.consensus.app/reference/v1_quick_search",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Consensus API access is not self-serve; developers must apply or contact sales/support to obtain API keys and establish a paid plan.",
+      "agent_value": "contact_sales",
+      "status": "supported",
+      "reason": "Official documentation instructs developers to contact Consensus for enterprise API access at consensus.app/home/api.",
+      "source_url": "https://docs.consensus.app/docs/mcp.md",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Consensus provides a REST API with narrow breadth.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Official documentation confirms a public REST API surface covering academic search and retrieval endpoints.",
+      "source_url": "https://docs.consensus.app/reference/v1_quick_search",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Consensus provides an official Model Context Protocol (MCP) server.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official documentation confirms the hosted MCP server at https://mcp.consensus.app/mcp maintained directly by Consensus.",
+      "source_url": "https://docs.consensus.app/docs/mcp.md",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Consensus provides a functioning REST API and an official MCP server, but developer credential access requires contacting sales/applying, introducing onboarding friction.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The verdict correctly accounts for available public REST and MCP integration channels alongside the required enterprise outreach for credentials.",
+      "source_url": "https://docs.consensus.app/docs/mcp.md",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

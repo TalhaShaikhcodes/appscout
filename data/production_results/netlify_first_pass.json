@@ -1,0 +1,46 @@
+{
+  "app": "Netlify",
+  "category": "Developer, Infra and Data platforms",
+  "description": "Web development and cloud platform for building, deploying, and scaling modern web applications and serverless functions.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Netlify account and generate personal access tokens or OAuth credentials instantly from the user settings without payment or approval."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://open-api.netlify.com/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://docs.netlify.com/build/build-with-ai/netlify-mcp-server/"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Netlify offers a comprehensive REST API, OAuth and token authentication, self-serve free developer access, and an official MCP server, making it fully ready for AI-agent toolkits."
+  },
+  "evidence": [
+    {
+      "claim": "Netlify API authentication uses OAuth 2.0 or personal access tokens passed in the Authorization header as a Bearer token.",
+      "url": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+      "source_type": "official_docs",
+      "excerpt": "Authenticate requests by passing your personal access token in the Authorization header as a Bearer token."
+    },
+    {
+      "claim": "Netlify maintains an official MCP server for deploying and managing sites via AI tools.",
+      "url": "https://docs.netlify.com/build/build-with-ai/netlify-mcp-server/",
+      "source_type": "official_docs",
+      "excerpt": "Netlify MCP server allows AI agents to manage sites, deploys, and builds."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Netlify provides first-party REST API documentation and an official MCP server package (@netlify/mcp)."
+}

@@ -1,0 +1,52 @@
+{
+  "app": "Sherlock",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Sherlock operates without requiring any credentials or authentication.",
+      "agent_value": "[\"none\"]",
+      "status": "supported",
+      "reason": "The GitHub repository documents Sherlock as an open-source command-line tool and Python library that makes direct HTTP requests to verify username availability without requiring authentication or API keys.",
+      "source_url": "https://github.com/sherlock-project/sherlock",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Sherlock is a free, open-source tool available on GitHub and PyPI without requiring any credentials.",
+      "agent_value": "{\"classification\": \"self_serve_free\", \"details\": \"Sherlock is a free, open-source command-line and Python library available on GitHub and PyPI without requiring any credentials or authentication.\"}",
+      "status": "supported",
+      "reason": "The repository confirms that the software is free, open-source under the MIT license, and publicly accessible on GitHub and PyPI without signup or credentials.",
+      "source_url": "https://github.com/sherlock-project/sherlock",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Sherlock provides an SDK/Python library interface with narrow breadth for username searches.",
+      "agent_value": "{\"types\": [\"SDK\"], \"breadth\": \"narrow\", \"documentation_url\": \"https://github.com/sherlock-project/sherlock\"}",
+      "status": "supported",
+      "reason": "The tool functions primarily as a CLI application and Python library/package rather than a hosted REST API service, perfectly matching the SDK classification and narrow scope.",
+      "source_url": "https://github.com/sherlock-project/sherlock",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "A community-maintained MCP server exists for Sherlock.",
+      "agent_value": "{\"status\": \"community\", \"official\": false, \"url\": \"https://github.com/Burnsedia/sherlock-mcp\"}",
+      "status": "supported",
+      "reason": "The GitHub repository 'Burnsedia/sherlock-mcp' is a community-maintained project providing FastMCP integration for Sherlock, correctly identified as community-owned.",
+      "source_url": "https://github.com/Burnsedia/sherlock-mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Sherlock is open-source, free, requires no authentication, and can be integrated as a Python library or via community MCP, making it fully ready for agent toolkits.",
+      "agent_value": "{\"verdict\": \"ready\", \"blocker\": null, \"reason\": \"Sherlock is open-source, free, requires no authentication, and can be integrated as a Python library or via community MCP, making it fully ready for agent toolkits.\"}",
+      "status": "supported",
+      "reason": "All underlying claims regarding its open-source status, absence of authentication, Python library usability, and community MCP availability are verified, supporting a ready buildability verdict.",
+      "source_url": "https://github.com/sherlock-project/sherlock",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

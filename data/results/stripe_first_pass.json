@@ -1,0 +1,53 @@
+{
+  "app": "Stripe",
+  "category": "Finance and Fintech",
+  "description": "Payment processing platform offering comprehensive REST APIs and SDKs for online payments, billing, subscriptions, and financial management.",
+  "auth_methods": [
+    "api_key",
+    "bearer_token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Stripe account and instantly generate test-mode API keys without payment or sales approval."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://docs.stripe.com/api"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://docs.stripe.com/mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Stripe provides world-class documentation, self-serve free test API keys, straightforward HTTP basic/bearer token authentication, and an official MCP server."
+  },
+  "evidence": [
+    {
+      "claim": "Stripe authenticates API requests using API keys with HTTP basic or bearer token auth.",
+      "url": "https://docs.stripe.com/api/authentication",
+      "source_type": "official_docs",
+      "excerpt": "Stripe authenticates API requests using your account’s API keys. Most requests use HTTP Basic Auth: send your API key as the basic auth username and omit a password."
+    },
+    {
+      "claim": "Stripe provides a broad and detailed REST API covering payments, customers, subscriptions, and more.",
+      "url": "https://docs.stripe.com/api",
+      "source_type": "official_docs",
+      "excerpt": "Stripe API Reference documentation."
+    },
+    {
+      "claim": "Stripe officially provides an MCP server for AI tool integrations.",
+      "url": "https://docs.stripe.com/mcp",
+      "source_type": "official_docs",
+      "excerpt": "Stripe hosts their Model Context Protocol (MCP) server code within the stripe/agent-toolkit repository on GitHub and provides a hosted remote endpoint."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "First-party documentation and official repositories confirm all key points."
+}

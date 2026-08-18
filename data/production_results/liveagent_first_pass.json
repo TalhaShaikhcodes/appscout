@@ -1,0 +1,45 @@
+{
+  "app": "LiveAgent",
+  "category": "Support and Helpdesk",
+  "description": "Help desk software and multichannel customer support platform featuring live chat, ticketing, and call center capabilities.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "self_serve_trial",
+    "details": "Users can sign up for a free trial to obtain credentials and generate API v3 keys through the admin configuration settings."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://support.liveagent.com/911737-API-v3"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "LiveAgent provides a well-documented REST API and API key authentication, but ongoing access requires a paid plan after the trial, and no official MCP server is available."
+  },
+  "evidence": [
+    {
+      "claim": "LiveAgent API v3 uses API keys passed via the apikey header.",
+      "url": "https://faq.liveagent.com/535002-LiveAgent-API-v1-vs-v3-Authentication-Differences-API-Key-Management-and-Resolving-403-Errors",
+      "source_type": "official_docs",
+      "excerpt": "LiveAgent uses API key authentication (header name apikey). Create/get your key in Configuration > System > API (API v3)"
+    },
+    {
+      "claim": "LiveAgent provides broad REST API coverage for tickets, contacts, and helpdesk functions.",
+      "url": "https://support.liveagent.com/911737-API-v3",
+      "source_type": "official_docs",
+      "excerpt": "API v3 documentation and reference."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "LiveAgent provides straightforward API key authentication and broad REST documentation, but lacks an official MCP server."
+}

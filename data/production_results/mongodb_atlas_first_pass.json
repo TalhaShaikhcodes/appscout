@@ -1,0 +1,46 @@
+{
+  "app": "MongoDB Atlas",
+  "category": "Developer, Infra and Data platforms",
+  "description": "A fully managed cloud database service that provides APIs and tools for managing database deployments, clusters, security, and data operations.",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free MongoDB Atlas tier and generate API keys or OAuth2 service credentials directly from the Atlas dashboard without requiring sales contact or approval."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://www.mongodb.com/docs/mcp-server/overview/"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "MongoDB Atlas provides a well-documented REST Admin API with self-serve free credential access, supports standard OAuth 2.0 and API keys, and even offers an official Model Context Protocol (MCP) server."
+  },
+  "evidence": [
+    {
+      "claim": "The MongoDB Atlas Administration API supports OAuth 2.0 service accounts and legacy HTTP Digest API keys.",
+      "url": "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/authentication",
+      "source_type": "official_docs",
+      "excerpt": "The MongoDB Atlas Administration API supports two authentication methods: OAuth 2.0 service accounts and legacy HTTP Digest API keys."
+    },
+    {
+      "claim": "MongoDB Atlas offers an official Model Context Protocol (MCP) server for AI agents.",
+      "url": "https://www.mongodb.com/docs/mcp-server/overview/",
+      "source_type": "official_docs",
+      "excerpt": "The MongoDB MCP Server is an official implementation of the Model Context Protocol that enables AI clients to interact with MongoDB data and deployments using natural language"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "MongoDB Atlas has extensive official documentation for both its Admin REST API and its official MCP server. Credentials are fully self-serve via the free tier."
+}

@@ -1,0 +1,52 @@
+{
+  "app": "LiveAgent",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "LiveAgent API v3 uses API keys passed via the apikey header.",
+      "agent_value": "api_key",
+      "status": "supported",
+      "reason": "Official documentation confirms that LiveAgent API v3 uses API key authentication managed in Configuration > System > API.",
+      "source_url": "https://faq.liveagent.com/535002-LiveAgent-API-v1-vs-v3-Authentication-Differences-API-Key-Management-and-Resolving-403-Errors",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Users can sign up for a free trial to obtain credentials and generate API v3 keys through the admin configuration settings.",
+      "agent_value": "self_serve_trial",
+      "status": "supported",
+      "reason": "Documentation and support resources refer to registering a free trial to test the API and access configuration settings.",
+      "source_url": "https://support.liveagent.com/911737-API-v3",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "LiveAgent provides broad REST API coverage for tickets, contacts, and helpdesk functions via API v3.",
+      "agent_value": "REST, broad",
+      "status": "supported",
+      "reason": "Official documentation details API v3 endpoints, filtering, cursor pagination, and OpenAPI/Swagger descriptors providing comprehensive coverage.",
+      "source_url": "https://support.liveagent.com/911737-API-v3",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "No official MCP server is available.",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "No official Model Context Protocol server exists for LiveAgent.",
+      "source_url": "https://support.liveagent.com/911737-API-v3",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "LiveAgent provides a well-documented REST API and API key authentication, but ongoing access requires a paid plan after the trial, and no official MCP server is available.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "All underlying claims regarding authentication, credential access, API coverage, and MCP status are fully supported by official documentation.",
+      "source_url": "https://support.liveagent.com/911737-API-v3",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

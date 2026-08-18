@@ -1,0 +1,54 @@
+{
+  "app": "Squarespace",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Squarespace APIs use static API keys/tokens passed via the Authorization header.",
+      "agent_value": "[\"token\"]",
+      "status": "contradicted",
+      "reason": "Squarespace supports both static API keys and OAuth 2.0 access tokens passed via the Authorization header.",
+      "source_url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+      "corrected_value": "[\"oauth2\", \"api_key\"]"
+    },
+    {
+      "field": "credential_access",
+      "claim": "Squarespace requires a paid website subscription or developer account plan to generate API keys and use the developer platform.",
+      "agent_value": "paid_required",
+      "status": "supported",
+      "reason": "Documentation specifies that custom applications require Squarespace's Commerce Advanced plan or appropriate paid plan to generate API keys.",
+      "source_url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Squarespace Developer Platform provides REST APIs for managing orders, inventory, products, and customer profiles on Squarespace sites.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Evidence confirms the REST APIs for Commerce (Orders, Inventory, Products, Contacts, Discounts, etc.) with medium breadth.",
+      "source_url": "https://developers.squarespace.com/commerce-apis",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "none_found",
+      "agent_value": "none_found",
+      "status": "supported",
+      "reason": "No official or community Model Context Protocol (MCP) server was found for Squarespace.",
+      "source_url": "https://developers.squarespace.com/commerce-apis",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Technically buildable using REST APIs and static API keys, but has onboarding friction due to the requirement of a paid Squarespace website plan to provision API credentials.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The verdict correctly follows from the available REST APIs, API keys/OAuth support, and paid plan requirements.",
+      "source_url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+      "corrected_value": null
+    }
+  ],
+  "issues": [
+    "Authentication methods in the research record only listed tokens, omitting OAuth 2.0 support."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "app": "Discord",
+  "category": "Communications and Messaging",
+  "description": "Discord is a voice, video, and text communication service used by tens of millions of people to talk and hang out with their communities and friends.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Discord account and create applications and bots via the Discord Developer Portal with no upfront payment or partner approval required."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://docs.discord.com/developers/reference"
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://mcp.directory/blog/discord-mcp-complete-guide-2026"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Discord provides a comprehensive, well-documented REST API and Bot/OAuth2 token authentication system with free self-serve developer portal access, making it fully ready for building an agent toolkit."
+  },
+  "evidence": [
+    {
+      "claim": "Discord API requests are authenticated using the Authorization HTTP header with Bot tokens or OAuth2 Bearer tokens.",
+      "url": "https://docs.discord.com/developers/reference",
+      "source_type": "official_docs",
+      "excerpt": "Discord API requests are authenticated using the Authorization HTTP header with the format Authorization: TOKEN_TYPE TOKEN. There are two primary methods: Bot tokens are used for server-to-server communication and automated tasks... Bearer tokens are obtained via OAuth2 for actions performed on behalf of a user."
+    },
+    {
+      "claim": "Discord provides self-serve developer access to create applications and bots via the Discord Developer Portal.",
+      "url": "https://docs.discord.com/developers/quick-start/getting-started",
+      "source_type": "official_docs",
+      "excerpt": "Welcome to the Discord Developer Portal! To get started building applications, bots, and integrations, you can create and manage your apps from the Developer Portal for free."
+    },
+    {
+      "claim": "No official MCP server exists for Discord; instead, community-maintained MCP servers provide integration.",
+      "url": "https://mcp.directory/blog/discord-mcp-complete-guide-2026",
+      "source_type": "third_party",
+      "excerpt": "No, there is no official Discord MCP server provided by Discord... the community relies on various third-party implementations that wrap the Discord bot API."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Discord's API is fully documented and robust, supporting bot tokens and OAuth2. Credentials are available via self-serve registration on the developer portal. MCP support is currently entirely community-driven."
+}

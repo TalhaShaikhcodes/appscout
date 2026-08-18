@@ -1,0 +1,45 @@
+{
+  "app": "Consensus",
+  "category": "AI, Research and Media-native",
+  "description": "AI-powered search engine and research assistant for discovering and extracting insights from peer-reviewed scientific papers.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "contact_sales",
+    "details": "Consensus API access is not self-serve; developers must apply or contact sales/support to obtain API keys and establish a paid plan."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "narrow",
+    "documentation_url": "https://docs.consensus.app/reference"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://docs.consensus.app/docs/mcp.md"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Consensus provides a functioning REST API and an official MCP server, but developer credential access requires contacting sales/applying, introducing onboarding friction."
+  },
+  "evidence": [
+    {
+      "claim": "Consensus provides a REST API using x-api-key headers for authentication.",
+      "url": "https://docs.consensus.app/reference",
+      "source_type": "official_docs",
+      "excerpt": "Consensus App’s public REST API docs are at https://docs.consensus.app/reference. It uses an x-api-key header for authentication."
+    },
+    {
+      "claim": "Consensus provides an official Model Context Protocol (MCP) server.",
+      "url": "https://docs.consensus.app/docs/mcp.md",
+      "source_type": "official_docs",
+      "excerpt": "The Consensus MCP server is an official, hosted endpoint that enables AI assistants to search over 200 million peer-reviewed academic papers. You can connect any MCP-compatible client to the server using the official URL https://mcp.consensus.app/mcp."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Official documentation covers API endpoints and the official hosted MCP server, while onboarding requires contacting sales."
+}

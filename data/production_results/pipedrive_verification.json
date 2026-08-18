@@ -1,0 +1,52 @@
+{
+  "app": "Pipedrive",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Pipedrive API supports personal API tokens via the x-api-token header and OAuth 2.0 for public apps.",
+      "agent_value": "oauth2, token",
+      "status": "supported",
+      "reason": "The official documentation explicitly details both OAuth 2.0 for public apps and personal API tokens via the x-api-token header.",
+      "source_url": "https://pipedrive.readme.io/docs/core-api-concepts-authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Pipedrive provides free developer sandbox accounts for building and testing integrations.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "The official documentation confirms that app developers can access free developer sandbox accounts via a self-serve form without payment.",
+      "source_url": "https://pipedrive.readme.io/docs/developer-sandbox-account",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Pipedrive provides a broad REST API with comprehensive documentation.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "The documentation supports the presence of a comprehensive REST API covering core CRM objects.",
+      "source_url": "https://pipedrive.readme.io/docs/core-api-concepts-about-pipedrive-api",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Pipedrive provides an official native Model Context Protocol (MCP) server.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official Pipedrive feature page confirms the official, vendor-maintained MCP server for connecting AI assistants like ChatGPT and Claude.",
+      "source_url": "https://www.pipedrive.com/en/features/mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Pipedrive offers robust REST APIs, simple API token and OAuth 2.0 authentication, free developer sandbox environments, and native official MCP server support.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components (authentication, credentials, API, MCP) are verified and fully supported, making the buildability verdict correct.",
+      "source_url": "https://pipedrive.readme.io/docs/core-api-concepts-authentication",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

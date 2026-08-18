@@ -1,0 +1,52 @@
+{
+  "app": "Meta Ads",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Meta Marketing API requires an access token on every call, obtained via Meta App configuration or the Graph API Explorer.",
+      "agent_value": "oauth2, token",
+      "status": "supported",
+      "reason": "The official authentication documentation verifies that every Marketing API call requires an access token, which can be obtained via User Access Tokens (Graph API Explorer / OAuth flows) or System User Access Tokens.",
+      "source_url": "https://developers.facebook.com/docs/marketing-api/get-started/authentication/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can self-register for a Meta Developer account, create an app, and obtain standard-access tokens for testing and managing their own ad accounts without payment.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Self-serve developer signup provides automatic Limited access (formerly Standard access) upon adding the Marketing API product, allowing developers to create apps and manage ad accounts without payment.",
+      "source_url": "https://developers.facebook.com/docs/marketing-api/get-started/authorization/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Meta Marketing API provides broad REST API endpoints to programmatically manage Facebook and Instagram ad campaigns, ad sets, creatives, insights, and targeting.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Official documentation confirms a comprehensive REST API covering campaigns, ad sets, ads, insights, and targeting across the Meta Ads ecosystem.",
+      "source_url": "https://developers.facebook.com/docs/marketing-apis/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Community MCP servers exist for Meta Ads, such as richardpowellus/meta-ads-mcp-server.",
+      "agent_value": "community",
+      "status": "supported",
+      "reason": "The GitHub repository is explicitly marked as unofficial and community-maintained, providing Model Context Protocol tool wrappers for the Meta Marketing API.",
+      "source_url": "https://github.com/richardpowellus/meta-ads-mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Technically buildable with a comprehensive REST API, but involves significant onboarding friction due to Meta's strict app review requirements, business verification, and permission scopes needed for public or cross-account production use.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "Official authorization docs detail App Review, business verification, and permission upgrade requirements (e.g., advanced access for cross-account management), making 'ready_with_friction' an accurate verdict.",
+      "source_url": "https://developers.facebook.com/docs/marketing-api/get-started/authorization/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

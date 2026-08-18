@@ -1,0 +1,46 @@
+{
+  "app": "WooCommerce",
+  "category": "Ecommerce",
+  "description": "Popular open-source e-commerce platform built on WordPress offering a robust REST API for managing products, orders, customers, and coupons.",
+  "auth_methods": [
+    "basic",
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can self-register or host a WordPress site with WooCommerce for free, enabling them to generate consumer keys and secrets directly within the plugin's REST API settings."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer.woocommerce.com/docs/apis/rest-api/"
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://github.com/woocommerce"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Fully ready with a broad REST API, self-serve free local/hosting setup, and documented consumer key/secret authentication."
+  },
+  "evidence": [
+    {
+      "claim": "The WooCommerce REST API uses consumer keys and secrets to authenticate requests.",
+      "url": "https://developer.woocommerce.com/docs/apis/rest-api/authentication/",
+      "source_type": "official_docs",
+      "excerpt": "The WooCommerce REST API uses consumer keys and secrets to authenticate requests."
+    },
+    {
+      "claim": "You can generate these credentials by navigating to WooCommerce, Settings, Advanced, and then the REST API tab.",
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/",
+      "source_type": "official_docs",
+      "excerpt": "You can generate these credentials by navigating to WooCommerce, Settings, Advanced, and then the REST API tab in your WordPress dashboard"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "WooCommerce provides broad REST API capabilities with consumer key/secret authentication (via HTTP Basic or query params) and self-serve access."
+}

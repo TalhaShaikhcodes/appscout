@@ -1,0 +1,52 @@
+{
+  "app": "HubSpot",
+  "category": "CRM and Sales",
+  "description": "HubSpot is a comprehensive customer platform providing inbound marketing, sales, customer service, and CRM software tools for businesses.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free HubSpot developer account without payment or vendor approval to access developer tools, test accounts, and public APIs."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developers.hubspot.com/docs/apps/developer-platform/overview"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://developers.hubspot.com/ai-tools/mcp"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "HubSpot offers extensive REST APIs, self-serve free developer accounts, straightforward OAuth 2.0 and private app token authentication, and official MCP server support."
+  },
+  "evidence": [
+    {
+      "claim": "HubSpot supports OAuth 2.0 and private app static access tokens for API authentication.",
+      "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview",
+      "source_type": "official_docs",
+      "excerpt": "OAuth 2.0 is required for apps distributed to multiple accounts or listed on the HubSpot Marketplace. Static access tokens are used for private apps limited to a single account."
+    },
+    {
+      "claim": "Developers can sign up for a free account to access developer tools and public APIs.",
+      "url": "https://developers.hubspot.com/developer-platform-basics",
+      "source_type": "official_docs",
+      "excerpt": "You do not need a paid subscription to develop on HubSpot. You can sign up for a free account, which provides access to developer tools and public APIs for building and testing applications."
+    },
+    {
+      "claim": "HubSpot provides official Model Context Protocol (MCP) servers for remote and local integration.",
+      "url": "https://developers.hubspot.com/ai-tools/mcp",
+      "source_type": "official_docs",
+      "excerpt": "HubSpot MCP Server | HubSpot MCP Server (Remote) acts as a secure bridge for AI agents to interact with your CRM data."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "HubSpot's developer platform is exceptionally well-documented, offering clear self-serve onboarding, robust REST APIs covering CRM, marketing, and sales, and official MCP support."
+}

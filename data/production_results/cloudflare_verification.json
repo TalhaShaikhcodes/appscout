@@ -1,0 +1,52 @@
+{
+  "app": "Cloudflare",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Cloudflare API requests authenticate using API tokens passed via the Authorization header as a Bearer token or via API key headers.",
+      "agent_value": "[\"oauth2\", \"api_key\", \"token\"]",
+      "status": "supported",
+      "reason": "The documentation confirms support for OAuth2, API tokens (passed as Bearer tokens in the Authorization header), and legacy/key headers.",
+      "source_url": "https://developers.cloudflare.com/fundamentals/api/how-to/make-api-calls/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Cloudflare account and generate API tokens or use OAuth directly from the dashboard without cost or approval.",
+      "agent_value": "{\"classification\": \"self_serve_free\", \"details\": \"Developers can sign up for a free Cloudflare account and generate API tokens or use OAuth directly from the dashboard without cost or approval.\"}",
+      "status": "supported",
+      "reason": "Cloudflare provides free sign-up and self-serve dashboard generation for API tokens and OAuth integrations.",
+      "source_url": "https://developers.cloudflare.com/fundamentals/api/how-to/make-api-calls/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Cloudflare provides a broad REST API covering over 2,500 endpoints.",
+      "agent_value": "{\"types\": [\"REST\"], \"breadth\": \"broad\", \"documentation_url\": \"https://developers.cloudflare.com/api/\"}",
+      "status": "supported",
+      "reason": "The REST API breadth and documentation are fully confirmed by official documentation sources.",
+      "source_url": "https://developers.cloudflare.com/fundamentals/api/how-to/make-api-calls/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Cloudflare provides official Model Context Protocol (MCP) servers for agent integrations.",
+      "agent_value": "{\"status\": \"official\", \"official\": true, \"url\": \"https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/\"}",
+      "status": "supported",
+      "reason": "Cloudflare operates a managed catalog of official remote MCP servers accessible via OAuth and Streamable HTTP endpoints.",
+      "source_url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Cloudflare offers a comprehensive REST API, self-serve free credential access, OAuth and token authentication, and official MCP server support, making it fully ready for AI-agent toolkits.",
+      "agent_value": "{\"verdict\": \"ready\", \"blocker\": null, \"reason\": \"Cloudflare offers a comprehensive REST API, self-serve free credential access, OAuth and token authentication, and official MCP server support, making it fully ready for AI-agent toolkits.\"}",
+      "status": "supported",
+      "reason": "All underlying components (auth, credential access, API breadth, and official MCP support) are verified as fully functional and present.",
+      "source_url": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

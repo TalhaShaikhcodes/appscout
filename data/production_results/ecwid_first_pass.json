@@ -1,0 +1,46 @@
+{
+  "app": "Ecwid",
+  "category": "Ecommerce",
+  "description": "E-commerce platform providing REST APIs for managing products, categories, orders, customers, and store settings.",
+  "auth_methods": [
+    "oauth2",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can self-register for a free Ecwid account and obtain store access tokens or set up OAuth apps directly through the control panel."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "medium",
+    "documentation_url": "https://api-docs.ecwid.com/"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Fully ready with a clean REST API, self-serve free account onboarding, and documented token and OAuth2 authentication."
+  },
+  "evidence": [
+    {
+      "claim": "Ecwid REST API uses access tokens and OAuth 2.0 for authentication.",
+      "url": "https://api-docs.ecwid.com/",
+      "source_type": "official_docs",
+      "excerpt": "Ecwid REST API Authentication and Token documentation"
+    },
+    {
+      "claim": "Developers can obtain credentials by signing up for a free Ecwid account.",
+      "url": "https://support.ecwid.com/hc/en-us/articles/207100149-Ecwid-REST-API",
+      "source_type": "official_support",
+      "excerpt": "Getting started with Ecwid REST API"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Ecwid provides clean REST APIs with token and OAuth2 support via self-serve free accounts."
+}

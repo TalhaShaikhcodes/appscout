@@ -1,0 +1,52 @@
+{
+  "app": "Pumble",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Pumble API requests require tokens passed via custom headers.",
+      "agent_value": "token",
+      "status": "supported",
+      "reason": "Evidence shows that Pumble uses OAuth2 for generating user and bot access tokens, which are passed along with an app key (x-app-token) via custom authorization headers (token and x-app-token).",
+      "source_url": "https://docs.pumble.com/#description/api-endpoints-usage",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Pumble account and obtain API tokens and app keys via the Pumble workspace settings without payment or vendor sales approval.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Developers can freely create custom apps/addons from scratch within workspace settings without payment or sales approval.",
+      "source_url": "https://pumble.com/help/integrations/automation-workflow-integrations/how-to-use-the-pumble-mcp-server/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Pumble provides a documented REST API and SDK.",
+      "agent_value": "REST, SDK",
+      "status": "supported",
+      "reason": "Pumble documents its REST API endpoints and offers an official Node SDK.",
+      "source_url": "https://docs.pumble.com/#description/api-endpoints-usage",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Pumble provides an official MCP server guide for connecting AI agents.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Pumble officially documents and hosts the Pumble MCP server at mcp.pumble.com with comprehensive setup guides and tool definitions.",
+      "source_url": "https://pumble.com/help/integrations/automation-workflow-integrations/how-to-use-the-pumble-mcp-server/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Pumble offers a documented REST API, self-serve token credentials, and an official Model Context Protocol (MCP) server, making it fully ready for AI-agent toolkit integration.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components\u2014REST API, SDK, OAuth/token auth, self-serve credential creation, and official MCP support\u2014are fully supported by documentation and evidence.",
+      "source_url": "https://pumble.com/help/integrations/automation-workflow-integrations/how-to-use-the-pumble-mcp-server/",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,46 @@
+{
+  "app": "Otter AI",
+  "category": "AI, Research and Media-native",
+  "description": "AI-powered meeting transcription, note-taking, and collaboration platform providing meeting summaries, action items, and transcripts.",
+  "auth_methods": [
+    "token",
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "contact_sales",
+    "details": "Otter.ai's public API and enterprise integrations require an Enterprise workspace subscription and contact with sales/support or an account manager to provision credentials and enable access."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "medium",
+    "documentation_url": "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://otter.ai/blog/otter-for-enterprise-connect-ai-to-ai-with-otters-mcp"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Technically buildable with a working REST API and official MCP server, but API access is gated behind an Enterprise plan and requires sales/admin enablement."
+  },
+  "evidence": [
+    {
+      "claim": "Otter.ai provides a public REST API authenticated via Bearer tokens.",
+      "url": "https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API",
+      "source_type": "official_docs",
+      "excerpt": "Otter.ai has a public (Enterprise) REST API... It uses Bearer token authentication: set Authorization: Bearer YOUR_API_KEY on every request."
+    },
+    {
+      "claim": "Otter offers an official Model Context Protocol (MCP) server for enterprise users.",
+      "url": "https://otter.ai/blog/otter-for-enterprise-connect-ai-to-ai-with-otters-mcp",
+      "source_type": "official_blog",
+      "excerpt": "Otter provides an official Model Context Protocol (MCP) server that lets MCP-compatible AI assistants access your Otter meeting transcripts, summaries, and action items."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "First-party help docs and vendor announcements confirm both the REST API and official MCP server, with the main friction being the Enterprise plan requirement for credential provisioning."
+}

@@ -1,0 +1,52 @@
+{
+  "app": "QuickBooks",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "QuickBooks Online API uses OAuth 2.0 for authentication and authorization.",
+      "agent_value": "['oauth2']",
+      "status": "supported",
+      "reason": "The official Intuit documentation confirms that the QuickBooks Online API uses OAuth 2.0 for authentication and authorization.",
+      "source_url": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free Intuit Developer account to obtain sandbox client ID and client secret credentials without any payment or upfront sales approval.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Intuit Developer portal documentation confirms self-serve free developer accounts and sandbox creation without upfront payment or sales approval.",
+      "source_url": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "QuickBooks provides a broad REST API covering accounting entities.",
+      "agent_value": "REST, broad",
+      "status": "supported",
+      "reason": "Official QuickBooks Online developer documentation and the official MCP repository confirm a broad REST API covering comprehensive accounting entities and reports.",
+      "source_url": "https://developer.intuit.com/app/developer/qbo/docs/api/accounting/all-entities",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Intuit publishes an official open-source Model Context Protocol (MCP) server for QuickBooks Online.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official GitHub repository under the intuit organization (intuit/quickbooks-online-mcp-server) confirms an official vendor-maintained MCP server.",
+      "source_url": "https://github.com/intuit/quickbooks-online-mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "QuickBooks Online provides a broad REST API, self-service free developer accounts with a sandbox environment, standard OAuth 2.0 authentication, and an official open-source MCP server.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying claims regarding authentication, credential access, API breadth, and official MCP support are fully verified by official sources.",
+      "source_url": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

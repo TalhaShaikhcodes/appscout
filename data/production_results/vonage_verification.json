@@ -1,0 +1,52 @@
+{
+  "app": "Vonage",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Vonage APIs use API key and secret pairs for Basic authentication and JWTs for application-level authentication.",
+      "agent_value": "api_key, jwt, token",
+      "status": "supported",
+      "reason": "The official documentation confirms that Vonage APIs use API Key and Secret pairs (Basic authentication) as well as JSON Web Tokens (JWT) for secure application-level interactions.",
+      "source_url": "https://developer.vonage.com/en/getting-started/concepts/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "New Vonage API accounts receive free test credit upon sign-up and start in demo mode.",
+      "agent_value": "self_serve_trial",
+      "status": "supported",
+      "reason": "Official support documentation confirms that new accounts start in a trial/demo mode with restrictions and test credits, which can be upgraded by purchasing credits.",
+      "source_url": "https://api.support.vonage.com/hc/en-us/articles/212554438-What-are-the-limitations-of-a-trial-account",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Vonage provides comprehensive REST APIs and SDKs across multiple communication domains.",
+      "agent_value": "REST, SDK",
+      "status": "supported",
+      "reason": "Documentation and developer portals confirm a broad REST API and SDK surface covering SMS, Voice, Messages, Verify, and Video.",
+      "source_url": "https://developer.vonage.com/en/getting-started/overview",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Vonage provides an official Model Context Protocol (MCP) server overview and documentation.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "The official Vonage Developer documentation hosts an MCP server section providing documentation and server bindings for AI agents.",
+      "source_url": "https://developer.vonage.com/en/mcp-server/overview",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Vonage provides comprehensive REST APIs and SDKs, self-serve developer account signup with test credits, and documented API key and JWT authentication mechanisms.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components\u2014authentication methods, self-serve trial access, broad API surface, and official MCP support\u2014are fully verified and supported.",
+      "source_url": "https://developer.vonage.com/en/getting-started/overview",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

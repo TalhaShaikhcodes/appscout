@@ -1,0 +1,52 @@
+{
+  "app": "Smartsheet",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Smartsheet supports token-based authentication via personal access tokens and 3-legged OAuth 2.0.",
+      "agent_value": "oauth2, token",
+      "status": "supported",
+      "reason": "Official documentation confirms that the Smartsheet API uses access tokens and supports 3-legged OAuth 2.0 flows.",
+      "source_url": "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can generate personal access tokens directly from the Smartsheet UI under Personal Settings or implement standard 3-legged OAuth 2.0 without requiring prior vendor approval or payment.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Official support and documentation confirm that users on supported plans can self-generate access tokens from their personal settings and use OAuth without explicit vendor gatekeeping or approval.",
+      "source_url": "https://help.smartsheet.com/articles/2482389-generate-API-key",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Smartsheet provides a well-documented REST API with broad breadth.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Official documentation and OpenAPI references confirm a comprehensive REST API covering project and sheet management.",
+      "source_url": "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Smartsheet provides an official MCP server for connecting AI clients to Smartsheet data.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official developer documentation explicitly publishes and maintains the Smartsheet MCP server for integration with AI clients like Claude, ChatGPT, and Cursor.",
+      "source_url": "https://developers.smartsheet.com/ai-mcp/smartsheet/mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Smartsheet provides a ready buildability status backed by REST API, token/OAuth auth, and an official MCP server.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All foundational components including auth methods, self-service tokens, comprehensive REST API, and official MCP support are verified and operational.",
+      "source_url": "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

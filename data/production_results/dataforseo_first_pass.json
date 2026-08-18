@@ -1,0 +1,45 @@
+{
+  "app": "DataForSEO",
+  "category": "Data, SEO and Scraping",
+  "description": "Comprehensive SEO and digital marketing data provider offering broad REST APIs for SERP data, keyword research, backlinks, and on-page auditing.",
+  "auth_methods": [
+    "basic"
+  ],
+  "credential_access": {
+    "classification": "paid_required",
+    "details": "DataForSEO requires a paid account balance/deposit to obtain and use API credentials, as requests are billed on a pay-per-use basis."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://docs.dataforseo.com/v3/"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Technically buildable using standard HTTP Basic Authentication and broad REST APIs, but has onboarding friction because a paid funds deposit is required before generating usable API credentials."
+  },
+  "evidence": [
+    {
+      "claim": "DataForSEO APIs use HTTP Basic Authentication with login and password credentials.",
+      "url": "https://docs.dataforseo.com/v3/#getting-started",
+      "source_type": "official_docs",
+      "excerpt": "DataForSEO API Getting Started and Basic Authentication"
+    },
+    {
+      "claim": "API access requires funding your account balance to make requests.",
+      "url": "https://docs.dataforseo.com/v3/#pricing",
+      "source_type": "official_docs",
+      "excerpt": "DataForSEO Pricing and Balance Information"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "DataForSEO provides robust REST APIs authenticated via HTTP Basic Auth, requiring a paid account deposit."
+}

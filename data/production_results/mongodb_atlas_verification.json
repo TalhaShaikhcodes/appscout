@@ -1,0 +1,52 @@
+{
+  "app": "MongoDB Atlas",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "The MongoDB Atlas Administration API supports OAuth 2.0 service accounts and legacy HTTP Digest API keys.",
+      "agent_value": "[\"oauth2\", \"api_key\"]",
+      "status": "supported",
+      "reason": "Official documentation confirms that the Atlas Admin API v2 supports both Digest auth (http) and Service accounts (oauth2).",
+      "source_url": "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can sign up for a free MongoDB Atlas tier and generate API keys or OAuth2 service credentials directly from the Atlas dashboard without requiring sales contact or approval.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "MongoDB Atlas provides a fully self-serve free tier where developers can sign up and create API credentials without sales contact.",
+      "source_url": "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "MongoDB Atlas provides a broad REST API for administration.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Official documentation verifies the MongoDB Atlas Administration API v2 as a comprehensive REST API.",
+      "source_url": "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/authentication",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "MongoDB Atlas offers an official Model Context Protocol (MCP) server for AI agents.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official MongoDB documentation and repository references confirm the official MongoDB MCP Server implementation.",
+      "source_url": "https://www.mongodb.com/docs/mcp-server/overview/",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "MongoDB Atlas provides a well-documented REST Admin API with self-serve free credential access, supports standard OAuth 2.0 and API keys, and even offers an official Model Context Protocol (MCP) server.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All underlying components (authentication, credentials, API, and official MCP support) are verified and supported.",
+      "source_url": "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/authentication",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

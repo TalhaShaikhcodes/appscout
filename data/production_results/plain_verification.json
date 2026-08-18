@@ -1,0 +1,52 @@
+{
+  "app": "Plain",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "To authenticate, generate an API key from Settings in your Plain workspace and include this key as a Bearer token in the Authorization header.",
+      "agent_value": "api_key",
+      "status": "supported",
+      "reason": "Official API quickstart documentation confirms that authentication is done using API keys generated from workspace settings and included as a Bearer token in the Authorization header.",
+      "source_url": "https://help.plain.com/article/api-quickstart",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Plain requires a paid subscription for full features/production usage. A trial is available, but there is no permanently free plan.",
+      "agent_value": "paid_required",
+      "status": "supported",
+      "reason": "Official support/pricing documentation confirms that Plain does not offer a free tier and requires a paid subscription.",
+      "source_url": "https://help.plain.com/article/pricing",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Plain provides a GraphQL API that exposes its functionality through a single endpoint.",
+      "agent_value": "GraphQL",
+      "status": "supported",
+      "reason": "Official documentation explicitly states that Plain uses a single GraphQL endpoint for its API.",
+      "source_url": "https://help.plain.com/article/api-quickstart",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Community MCP servers exist for Plain, such as rembaumann/plain-mcp-server.",
+      "agent_value": "community",
+      "status": "supported",
+      "reason": "GitHub repository inspection confirms the existence of a community-maintained read-only MCP server for Plain.",
+      "source_url": "https://github.com/rembaumann/plain-mcp-server",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Plain provides a well-documented GraphQL API and self-serve credential generation from workspace settings, but requires a paid subscription plan, creating onboarding friction.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The buildability verdict is fully supported by the verified availability of a well-documented GraphQL API, self-serve API key creation, and the paid subscription requirement.",
+      "source_url": "https://help.plain.com/article/api-quickstart",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

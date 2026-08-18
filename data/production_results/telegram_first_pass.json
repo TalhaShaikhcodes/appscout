@@ -1,0 +1,51 @@
+{
+  "app": "Telegram",
+  "category": "Communications and Messaging",
+  "description": "Telegram is a cloud-based mobile and desktop instant messaging service with a rich Bot API for automated interactions.",
+  "auth_methods": [
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can obtain a bot token for free instantly by interacting with the @BotFather official bot on Telegram without needing vendor approval or payment."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://core.telegram.org/bots/api"
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://github.com/mcp-telegram/mcp-telegram"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Telegram provides an extremely straightforward, free, self-serve Bot API with static token authentication and a very broad API surface, making it exceptionally well-suited for building an AI-agent toolkit."
+  },
+  "evidence": [
+    {
+      "claim": "Telegram Bot API requests use an authentication token supplied via the URL path segment.",
+      "url": "https://core.telegram.org/bots/api",
+      "source_type": "official_docs",
+      "excerpt": "All queries to the Telegram Bot API must be served over HTTPS and need to be presented in this form: https://api.telegram.org/bot<token>/<method_name>"
+    },
+    {
+      "claim": "Bot tokens are obtained for free by messaging the BotFather on Telegram.",
+      "url": "https://core.telegram.org/bots/tutorial",
+      "source_type": "official_docs",
+      "excerpt": "To create a new bot, message @BotFather and use the /newbot command. You will be asked for a name and a username, after which the bot token will be generated."
+    },
+    {
+      "claim": "Community-maintained Model Context Protocol servers exist for Telegram.",
+      "url": "https://github.com/mcp-telegram/mcp-telegram",
+      "source_type": "community_github",
+      "excerpt": "mcp-telegram/mcp-telegram: A Model Context Protocol server for Telegram."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Telegram's Bot API is completely free and self-serve via BotFather. Authentication relies on a static token. MCP support is handled by community projects rather than official Telegram maintainers."
+}

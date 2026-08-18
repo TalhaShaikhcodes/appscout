@@ -1,0 +1,52 @@
+{
+  "app": "Shopify",
+  "overall_status": "verified",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "Shopify provides OAuth 2.0 flows and custom app access tokens for authentication.",
+      "agent_value": "oauth2, token",
+      "status": "supported",
+      "reason": "Official documentation confirms Shopify uses OAuth 2.0 token exchange and authorization code grant flows to issue access tokens.",
+      "source_url": "https://shopify.dev/docs/apps/build/authentication-authorization/access-tokens",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "Developers can self-register for a free Shopify partner account, create development stores, and obtain API credentials or set up OAuth 2.0 integration without payment.",
+      "agent_value": "self_serve_free",
+      "status": "supported",
+      "reason": "Shopify partner program and development stores provide self-serve free access for developers to build and test apps.",
+      "source_url": "https://shopify.dev/docs/apps/build/authentication-authorization/access-tokens",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "Shopify provides robust REST and GraphQL APIs for managing products, orders, customers, inventory, and storefronts.",
+      "agent_value": "REST, GraphQL, SDK",
+      "status": "supported",
+      "reason": "Shopify widely documents comprehensive REST and GraphQL Admin and Storefront APIs along with developer SDKs.",
+      "source_url": "https://shopify.dev/docs/apps/build/authentication-authorization/access-tokens",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "Shopify maintains an official Model Context Protocol (MCP) server called Shopify Dev.",
+      "agent_value": "official",
+      "status": "supported",
+      "reason": "Official documentation details the Shopify dev MCP server (@shopify/dev-mcp) maintained by Shopify.",
+      "source_url": "https://shopify.dev/docs/api/app-ui/using-mcp",
+      "corrected_value": null
+    },
+    {
+      "field": "buildability",
+      "claim": "Fully ready with comprehensive REST and GraphQL APIs, self-serve partner account creation, official MCP server support, and well-documented OAuth 2.0 and token authentication.",
+      "agent_value": "ready",
+      "status": "supported",
+      "reason": "All verified components (OAuth 2.0, self-serve partner access, robust APIs, and official MCP support) confirm the app buildability verdict is ready.",
+      "source_url": "https://shopify.dev/docs/apps/build/authentication-authorization/access-tokens",
+      "corrected_value": null
+    }
+  ],
+  "issues": []
+}

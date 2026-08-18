@@ -1,0 +1,46 @@
+{
+  "app": "Copper",
+  "category": "CRM and Sales",
+  "description": "Copper is a CRM designed specifically for Google Workspace, offering deep integration with Gmail, Google Calendar, and Drive alongside a comprehensive REST API.",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "self_serve_trial",
+    "details": "Developers can sign up for a 14-day free trial without a credit card to obtain API keys or set up OAuth 2.0 credentials, but a paid subscription is required for ongoing API access."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer.copper.com/introduction/authentication.html"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Copper provides a robust REST API and free trial credentials with standard API key and OAuth 2.0 support, but requires a paid plan for continued access."
+  },
+  "evidence": [
+    {
+      "claim": "Copper API supports API keys via custom request headers and OAuth 2.0.",
+      "url": "https://developer.copper.com/introduction/authentication.html",
+      "source_type": "official_docs",
+      "excerpt": "The Copper Developer API supports two authentication methods: API keys for individual users and OAuth 2.0 for partner integrations."
+    },
+    {
+      "claim": "Copper offers a 14-day free trial that grants access to features including the Developer API.",
+      "url": "https://www.copper.com/pricing-starter",
+      "source_type": "official_docs",
+      "excerpt": "Copper offers a 14-day free trial that requires no credit card and grants access to the Business plan, allowing you to test features including the Developer API."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Copper is fully buildable with standard REST endpoints, API key/OAuth headers, and trial onboarding, though production use requires a paid subscription."
+}

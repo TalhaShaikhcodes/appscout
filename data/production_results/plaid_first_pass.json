@@ -1,0 +1,45 @@
+{
+  "app": "Plaid",
+  "category": "Finance and Fintech",
+  "description": "Financial technology platform that builds developer-friendly products and services that make it easy to connect applications to bank accounts.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can instantly sign up for a free developer account to obtain sandbox client ID and secret credentials without any upfront payment or manual approval."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://plaid.com/docs/api/"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://plaid.com/docs/resources/mcp/"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Plaid offers a robust REST API, self-service free sandbox access, standard API key authentication, broad financial data coverage, and an official MCP server."
+  },
+  "evidence": [
+    {
+      "claim": "Plaid API requests are authenticated using a client_id and secret.",
+      "url": "https://plaid.com/docs/api/",
+      "source_type": "official_docs",
+      "excerpt": "Plaid API authentication uses a client_id and secret, which you can obtain from the Developers section of the Plaid Dashboard."
+    },
+    {
+      "claim": "Plaid provides an official MCP server for developer tools and assistant integrations.",
+      "url": "https://plaid.com/docs/resources/mcp/",
+      "source_type": "official_docs",
+      "excerpt": "Plaid offers an official Dashboard MCP server for production diagnostics, analytics, and usage metrics."
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Plaid provides instant self-service sandbox access, clear API documentation, API key credential mechanism, and official MCP support."
+}

@@ -1,0 +1,53 @@
+{
+  "app": "Salesforce",
+  "category": "CRM and Sales",
+  "description": "Salesforce is a leading customer relationship management (CRM) platform providing enterprise cloud-based software solutions for sales, service, marketing, and custom application development.",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Developers can sign up for a free Salesforce Developer Edition account without payment or vendor approval to obtain client credentials (Connected App) for testing and development."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "GraphQL",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/sforce_rest_api.htm"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/overview"
+  },
+  "buildability": {
+    "verdict": "ready_with_friction",
+    "blocker": null,
+    "reason": "Salesforce provides robust REST and GraphQL APIs and free Developer Edition environments with official MCP support, but requires configuring OAuth 2.0 Connected Apps and dealing with enterprise token management workflows."
+  },
+  "evidence": [
+    {
+      "claim": "Salesforce REST API uses OAuth 2.0 for authentication via Connected Apps.",
+      "url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/sforce_rest_api.htm",
+      "source_type": "official_docs",
+      "excerpt": "Salesforce REST API uses OAuth 2.0 for authentication. You must create a Connected App in Salesforce to obtain a client ID (consumer key) and client secret."
+    },
+    {
+      "claim": "Salesforce Developer Edition is a free environment for building and testing APIs.",
+      "url": "https://developer.salesforce.com/signup?d=70130000000EjH",
+      "source_type": "official_docs",
+      "excerpt": "Salesforce Developer Edition is a free, full-featured environment for building, testing, and experimenting with the Salesforce platform."
+    },
+    {
+      "claim": "Salesforce provides official Hosted Model Context Protocol (MCP) servers and documentation.",
+      "url": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/overview",
+      "source_type": "official_docs",
+      "excerpt": "Salesforce Hosted MCP Servers | Hosted MCP Servers | Salesforce Developers"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Salesforce is fully documented with extensive REST and GraphQL APIs, supports official MCP servers, and offers self-serve free Developer Edition orgs. OAuth 2.0 configuration introduces minor friction compared to simple API keys."
+}

@@ -1,0 +1,46 @@
+{
+  "app": "Salesforce Commerce Cloud",
+  "category": "Ecommerce",
+  "description": "Enterprise cloud commerce platform providing broad REST and SCAPI (Salesforce Commerce API) endpoints for catalogs, baskets, orders, and shopper management.",
+  "auth_methods": [
+    "oauth2",
+    "jwt"
+  ],
+  "credential_access": {
+    "classification": "partner_gated",
+    "details": "Salesforce Commerce Cloud APIs require enterprise contracts, Salesforce Partner/Customer status, and Account Manager / Business Manager provisioning to obtain production and sandbox credentials."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer.salesforce.com/docs/commerce/"
+  },
+  "mcp": {
+    "status": "none_found",
+    "official": false,
+    "url": null
+  },
+  "buildability": {
+    "verdict": "blocked",
+    "blocker": "Partner-gated / Enterprise contract required",
+    "reason": "While a comprehensive REST/SCAPI architecture exists, obtaining credentials is partner-gated and restricted to active Salesforce Commerce enterprise customers or partners, preventing self-serve open developer integration."
+  },
+  "evidence": [
+    {
+      "claim": "Salesforce Commerce Cloud APIs use OAuth 2.0 and SLAS / OpenID Connect / JWT tokens for authentication.",
+      "url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+      "source_type": "official_docs",
+      "excerpt": "Salesforce Commerce API Authorization"
+    },
+    {
+      "claim": "Accessing Salesforce Commerce Cloud developer and sandbox resources requires organizational account provisioning and partner/customer status.",
+      "url": "https://developer.salesforce.com/docs/commerce/",
+      "source_type": "official_docs",
+      "excerpt": "Salesforce Commerce Developer Center"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Salesforce Commerce Cloud provides a broad REST API and SCAPI using OAuth2/JWT, but credential access is strictly partner/enterprise-gated."
+}

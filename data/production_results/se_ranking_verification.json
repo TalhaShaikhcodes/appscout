@@ -1,0 +1,54 @@
+{
+  "app": "SE Ranking",
+  "overall_status": "needs_review",
+  "checks": [
+    {
+      "field": "authentication",
+      "claim": "SE Ranking API uses API key authentication for requests.",
+      "agent_value": "api_key",
+      "status": "supported",
+      "reason": "Official documentation and MCP/API docs verify that API key authentication (along with OAuth) is supported.",
+      "source_url": "https://seranking.com/api/",
+      "corrected_value": null
+    },
+    {
+      "field": "credential_access",
+      "claim": "SE Ranking API access requires a paid subscription or separate API plan add-on to generate and use API keys.",
+      "agent_value": "paid_required",
+      "status": "supported",
+      "reason": "Official pricing and API details confirm that API access is tied to active plans or subscription tiers (with trial/credit options).",
+      "source_url": "https://seranking.com/api/",
+      "corrected_value": null
+    },
+    {
+      "field": "api",
+      "claim": "SE Ranking provides a broad REST API for keyword rank tracking, competitor analysis, website auditing, and backlink monitoring.",
+      "agent_value": "REST",
+      "status": "supported",
+      "reason": "Official documentation confirms a broad REST API covering comprehensive SEO data and endpoints.",
+      "source_url": "https://seranking.com/api/",
+      "corrected_value": null
+    },
+    {
+      "field": "mcp",
+      "claim": "SE Ranking does not have an MCP server.",
+      "agent_value": "none_found",
+      "status": "contradicted",
+      "reason": "SE Ranking provides an official hosted Model Context Protocol (MCP) server for querying live data inside AI assistants like Claude and ChatGPT.",
+      "source_url": "https://seranking.com/mcp.html",
+      "corrected_value": "official"
+    },
+    {
+      "field": "buildability",
+      "claim": "Technically buildable with a broad REST API and standard API key authentication, but has onboarding friction because a paid subscription plan is required to access API credentials.",
+      "agent_value": "ready_with_friction",
+      "status": "supported",
+      "reason": "The buildability verdict is accurate given the availability of a broad REST API and official MCP, though credential acquisition requires an active account/plan.",
+      "source_url": "https://seranking.com/api/",
+      "corrected_value": null
+    }
+  ],
+  "issues": [
+    "The research record incorrectly stated that no MCP server was found ('none_found'), but SE Ranking offers an official hosted MCP server."
+  ]
+}

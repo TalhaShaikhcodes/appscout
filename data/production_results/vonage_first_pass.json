@@ -1,0 +1,54 @@
+{
+  "app": "Vonage",
+  "category": "Communications and Messaging",
+  "description": "Cloud communications platform providing APIs for SMS, Voice, Messages, Verify, and Video communications.",
+  "auth_methods": [
+    "api_key",
+    "jwt",
+    "token"
+  ],
+  "credential_access": {
+    "classification": "self_serve_trial",
+    "details": "Developers can self-register for a free developer account which includes test credits and demo mode. Paid top-up is required to exit demo mode and access full production features."
+  },
+  "api": {
+    "types": [
+      "REST",
+      "SDK"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developer.vonage.com/en/getting-started/overview"
+  },
+  "mcp": {
+    "status": "official",
+    "official": true,
+    "url": "https://developer.vonage.com/en/mcp-server/overview"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Vonage provides comprehensive REST APIs and SDKs, self-serve developer account signup with test credits, and documented API key and JWT authentication mechanisms."
+  },
+  "evidence": [
+    {
+      "claim": "Vonage APIs use API key and secret pairs for Basic authentication and JWTs for application-level authentication.",
+      "url": "https://developer.vonage.com/en/getting-started/concepts/authentication",
+      "source_type": "official_docs",
+      "excerpt": "Vonage APIs primarily use API Key and Secret pairs for Basic authentication or JSON Web Tokens (JWT) for secure, application-level interactions."
+    },
+    {
+      "claim": "New Vonage API accounts receive free test credit upon sign-up and start in demo mode.",
+      "url": "https://api.support.vonage.com/hc/en-us/articles/212554438-What-are-the-limitations-of-a-trial-account",
+      "source_type": "official_support",
+      "excerpt": "New Vonage API accounts receive 2 Euro of free test credit upon sign-up and are placed in demo mode."
+    },
+    {
+      "claim": "Vonage provides an official Model Context Protocol (MCP) server overview and documentation.",
+      "url": "https://developer.vonage.com/en/mcp-server/overview",
+      "source_type": "official_docs",
+      "excerpt": "Vonage MCP Server Overview"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Vonage offers robust REST APIs across multiple domains (SMS, Voice, Verify, Messages) with straightforward developer onboarding and official MCP support."
+}

@@ -1,0 +1,45 @@
+{
+  "app": "Binance",
+  "category": "Finance and Fintech",
+  "description": "Global cryptocurrency exchange providing comprehensive REST and WebSocket APIs for spot, futures, and margin trading.",
+  "auth_methods": [
+    "api_key"
+  ],
+  "credential_access": {
+    "classification": "self_serve_free",
+    "details": "Users can generate API keys directly through their Binance account dashboard for testnet or live trading without requiring sales contact or payment."
+  },
+  "api": {
+    "types": [
+      "REST"
+    ],
+    "breadth": "broad",
+    "documentation_url": "https://developers.binance.com/"
+  },
+  "mcp": {
+    "status": "community",
+    "official": false,
+    "url": "https://github.com/nirholas/Binance-MCP"
+  },
+  "buildability": {
+    "verdict": "ready",
+    "blocker": null,
+    "reason": "Binance provides extensive REST APIs with self-service API keys, though private endpoint requests require cryptographic signatures (HMAC or RSA) which adds minor implementation friction."
+  },
+  "evidence": [
+    {
+      "claim": "Binance API requires an API key in the header and a cryptographic signature for authenticated endpoints.",
+      "url": "https://github.com/binance/binance-spot-api-docs/blob/master/rest-api.md",
+      "source_type": "official_github",
+      "excerpt": "API-keys are passed into the X-MBX-APIKEY header... Signature is required for Signed endpoints."
+    },
+    {
+      "claim": "Community-maintained MCP servers exist for Binance integration.",
+      "url": "https://github.com/nirholas/Binance-MCP",
+      "source_type": "community_github",
+      "excerpt": "nirholas/Binance-MCP"
+    }
+  ],
+  "confidence": "high",
+  "research_notes": "Binance API is extremely broad, requiring API keys with cryptographic signatures. Credentials are self-serve via user accounts."
+}
